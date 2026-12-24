@@ -75,21 +75,17 @@ for (const [day, readings] of PLAN_DAYS) {
   }
 }
 
-const chapterShare = (key, isRead) => {
-  if (isRead(key)) return 1
-  const parts = [...(chapterReadings.get(key)?.parts.keys() ?? [])]
-  return parts.length ? parts.filter(isRead).length / parts.length : 0
+const chapterShare = (key, day) => {
+  const { whole, parts } = chapterReadings.get(key)
+  if (whole && whole <= day) return 1
+  const partDays = [...parts.values()]
+  return partDays.length ? partDays.filter((partDay) => partDay <= day).length / partDays.length : 0
 }
 
-/**
- * How much of a testament is read, for the bookshelf.
- * readRefs is a Set of readings such as "Acts 5:12-23" and "2 Kings 1".
- */
-export function testamentProgress(testament, readRefs) {
-  const isRead = (ref) => readRefs.has(ref)
-
+/** How much of a testament the plan has covered from its first day up to and including this one */
+export function testamentProgress(testament, day) {
   const books = BIBLE_BOOKS.filter((book) => book.testament === testament).map(({ name, words }) => {
-    const shares = words.map((_, index) => chapterShare(`${name} ${index + 1}`, isRead))
+    const shares = words.map((_, index) => chapterShare(`${name} ${index + 1}`, day))
     return {
       name,
       chapters: words.length,

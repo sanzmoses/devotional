@@ -3,6 +3,7 @@ import { computed } from 'vue'
 import { useRoute } from 'vue-router'
 import { BookOpen, CalendarDays, Library } from 'lucide-vue-next'
 import { nearestPlanDay, readingsOn } from '../data/reading-plan.js'
+import { isWide } from '../composables/screen.js'
 import { today } from '../composables/today.js'
 import { usePlayerStore } from '../stores/player.js'
 import { useProgressStore } from '../stores/progress.js'
@@ -22,7 +23,8 @@ const readLink = computed(() => {
 const tabs = computed(() => [
   { name: 'today', label: 'Today', to: '/', icon: CalendarDays },
   { name: 'read', label: 'Read', to: readLink.value, icon: BookOpen },
-  { name: 'journey', label: 'Journey', to: '/journey', icon: Library },
+  // A wide screen shows the bookshelves on Today
+  ...(isWide.value ? [] : [{ name: 'journey', label: 'Journey', to: '/journey', icon: Library }]),
 ])
 </script>
 
@@ -44,7 +46,7 @@ const tabs = computed(() => [
 <style scoped>
 .tabs {
   display: flex;
-  padding-bottom: env(safe-area-inset-bottom);
+  padding: 0 calc(var(--edge) - 18px) env(safe-area-inset-bottom);
   border-top: 1px solid var(--line);
   background: var(--bg);
 }
@@ -65,5 +67,41 @@ const tabs = computed(() => [
 .tabs a.current {
   color: var(--action);
   font-weight: 700;
+}
+
+/* In the header */
+@media (min-width: 1000px) {
+  .tabs {
+    align-self: stretch;
+    padding: 0;
+    border: 0;
+    background: none;
+  }
+
+  .tabs a {
+    position: relative;
+    flex: none;
+    display: flex;
+    gap: 8px;
+    min-height: 0;
+    padding: 0 18px;
+    color: var(--cover-soft);
+    font-size: 18px;
+  }
+
+  .tabs a:hover,
+  .tabs a.current { color: white; }
+
+  /* A ribbon marks the page you are on */
+  .tabs a.current::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 21px;
+    width: 14px;
+    height: 17px;
+    background: var(--gilt);
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 72%, 0 100%);
+  }
 }
 </style>

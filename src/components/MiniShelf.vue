@@ -1,9 +1,6 @@
 <script setup>
 import { TESTAMENTS } from '../data/bible-books.js'
-
-defineProps({
-  shelves: { type: Object, required: true }, // { OT, NT } from testamentProgress()
-})
+import { shelves } from '../composables/shelves.js'
 </script>
 
 <template>

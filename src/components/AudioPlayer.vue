@@ -97,4 +97,24 @@ input {
   background: var(--action);
   color: var(--on-action);
 }
+
+@media (hover: hover) {
+  .controls button:not(.play):hover { color: var(--action); }
+}
+
+/* One row across the window */
+@media (min-width: 1000px) {
+  .player {
+    display: grid;
+    grid-template-columns: 190px minmax(0, 1fr) auto;
+    align-items: center;
+    column-gap: 32px;
+    min-height: var(--player);
+  }
+
+  .player > p { grid-column: 1 / -1; grid-row: 1; }
+  .status { flex-direction: column; gap: 0; font-size: 16px; }
+  .status a { font: 700 20px/1.2 var(--serif); }
+  .controls { gap: 8px; }
+}
 </style>

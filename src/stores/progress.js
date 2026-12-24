@@ -1,6 +1,6 @@
 import { computed, ref } from 'vue'
 import { defineStore } from 'pinia'
-import { FIRST_DAY, addDays, readingsOn, testamentProgress } from '../data/reading-plan.js'
+import { readingsOn } from '../data/reading-plan.js'
 import { today } from '../composables/today.js'
 import { RefusedError, canShare, joinGroup, startGroup, syncGroup } from '../services/sharing.js'
 
@@ -10,13 +10,10 @@ const SYNC_DELAY = 1500
 const SYNC_INTERVAL = 30_000
 
 const tickKey = (day, reading) => `${day}|${reading}`
-
-const readRefs = (ticks) =>
-  new Set(Object.entries(ticks).filter(([, tick]) => tick.done).map(([key]) => key.split('|')[1]))
+const isTicked = (ticks, day, reading) => Boolean(ticks[tickKey(day, reading)]?.done)
 
 const emptyProgress = () => ({
   ticks: {}, // "2027-01-01|2 Kings 1" -> { done, at }
-  introSeen: false,
   group: null, // { code, readerId, name }
   pending: {}, // tick keys that still have to be sent
   since: null, // server time of the last sync
@@ -31,10 +28,10 @@ function loadSaved() {
   }
 }
 
+/** Ticks of this reader and their reading group. The bookshelves don't use them, see composables/shelves.js. */
 export const useProgressStore = defineStore('progress', () => {
   const saved = ref(loadSaved())
   const saveFailed = ref(false)
-  const lastBulk = ref([]) // keys ticked by the last "mark all", so it can be undone
   const syncState = ref('idle') // idle, syncing, offline
   const syncMessage = ref('')
 
@@ -49,83 +46,32 @@ export const useProgressStore = defineStore('progress', () => {
 
   // ---- Ticks ----
 
-  const isRead = (day, reading) => Boolean(saved.value.ticks[tickKey(day, reading)]?.done)
+  // The app trusts its readers: every day before today counts as read, ticked or not
+  const isRead = (day, reading) => day < today.value || isTicked(saved.value.ticks, day, reading)
   const isDayRead = (day) => readingsOn(day).every(({ ref: reading }) => isRead(day, reading))
   const readByOthers = (day, reading) =>
-    saved.value.others.filter(({ ticks }) => ticks[tickKey(day, reading)]?.done).map(({ name }) => name)
+    saved.value.others.filter(({ ticks }) => isTicked(ticks, day, reading)).map(({ name }) => name)
 
-  function setTicks(keys, done) {
-    for (const key of keys) {
-      saved.value.ticks[key] = { done, at: Date.now() }
-      if (saved.value.group) saved.value.pending[key] = true
-    }
+  function setRead(day, reading, done = true) {
+    const key = tickKey(day, reading)
+    saved.value.ticks[key] = { done, at: Date.now() }
+    if (saved.value.group) saved.value.pending[key] = true
     save()
     syncSoon()
   }
 
-  function setRead(day, reading, done = true) {
-    lastBulk.value = []
-    setTicks([tickKey(day, reading)], done)
-  }
-
-  const shelves = computed(() => {
-    const refs = readRefs(saved.value.ticks)
-    return { OT: testamentProgress('OT', refs), NT: testamentProgress('NT', refs) }
-  })
-
-  const othersProgress = computed(() => saved.value.others.map(({ id, name, ticks }) => {
-    const refs = readRefs(ticks)
-    return { id, name, OT: testamentProgress('OT', refs), NT: testamentProgress('NT', refs) }
-  }))
-
-  // ---- Catching up ----
-
-  // The first day this reader ticked, or today if they have no earlier ticks
-  const startDay = computed(() => {
-    const firstTicked = Object.entries(saved.value.ticks)
-      .filter(([, { done }]) => done)
-      .map(([key]) => key.split('|')[0])
-      .sort()[0]
-    return firstTicked < today.value ? firstTicked : today.value
-  })
-
-  // Ask whether this reader already followed the plan, until they answer or have earlier ticks
-  const needsIntro = computed(() =>
-    !saved.value.introSeen && startDay.value === today.value && today.value > FIRST_DAY)
-
-  const unreadBetween = (from, until) => {
-    const unread = []
-    for (let day = from; day < until; day = addDays(day, 1)) {
-      readingsOn(day).forEach((reading, index) => {
-        if (!isRead(day, reading.ref)) unread.push({ day, index, reading })
-      })
-    }
-    return unread
-  }
-
-  // Readings to catch up on, and what the plan assigned before this reader started
-  const missed = computed(() => unreadBetween(startDay.value, today.value))
-  const beforeStart = computed(() => unreadBetween(FIRST_DAY, startDay.value))
-
-  /** Tick a list from "missed" or "beforeStart". undoBulk() takes it back. */
-  function markAllRead(list) {
-    const keys = list.map(({ day, reading }) => tickKey(day, reading.ref))
-    saved.value.introSeen = true
-    setTicks(keys, true)
-    lastBulk.value = keys
-  }
-
-  function undoBulk() {
-    setTicks(lastBulk.value, false)
-    lastBulk.value = []
-  }
-
-  function skipIntro() {
-    saved.value.introSeen = true
-    save()
-  }
-
   // ---- Sharing between phones ----
+
+  // Everyone in the group, with how many of today's readings they ticked
+  const members = computed(() => {
+    const { group, ticks, others } = saved.value
+    if (!group) return []
+    return [{ id: group.readerId, name: `${group.name} (you)`, ticks }, ...others].map((member) => ({
+      id: member.id,
+      name: member.name,
+      readToday: readingsOn(today.value).filter(({ ref: reading }) => isTicked(member.ticks, today.value, reading)).length,
+    }))
+  })
 
   let syncTimer
   function syncSoon() {
@@ -184,7 +130,7 @@ export const useProgressStore = defineStore('progress', () => {
       syncState.value = 'offline'
       syncMessage.value = error instanceof RefusedError
         ? error.message
-        : 'Not synced yet. Your ticks are saved on this phone.'
+        : 'Not synced yet. Your ticks are saved on this device.'
     }
   }
 
@@ -226,7 +172,6 @@ export const useProgressStore = defineStore('progress', () => {
 
   return {
     group: computed(() => saved.value.group),
-    saveFailed, syncState, syncMessage, lastBulk, shelves, othersProgress, startDay, needsIntro, missed, beforeStart,
-    isRead, isDayRead, readByOthers, setRead, markAllRead, undoBulk, skipIntro, start, join, leave, sync,
+    saveFailed, syncState, syncMessage, members, isRead, isDayRead, readByOthers, setRead, start, join, leave, sync,
   }
 })

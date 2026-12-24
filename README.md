@@ -1,6 +1,6 @@
 # devotional
 
-Daily Devotional: a Bible reading plan for phones, with text, audio, ticks and a bookshelf that fills as you read. Built with Vue 3 and Vite.
+Daily Devotional: a Bible reading plan with text, audio, notes on every book and a bookshelf that fills as the year goes on. Made for phones first, with its own layout from 1000 pixels wide. Built with Vue 3 and Vite.
 
 ## Reading plan
 
@@ -8,9 +8,22 @@ Each year has its own folder of month files in `src/data`, and `src/data/plans.j
 
 Text and audio come from the [Free Use Bible API](https://bible.helloao.org), which needs no key.
 
-## Shared progress
+The bookshelves follow the calendar, not the ticks. Every reading from the first day of the plan up to today counts as read (`src/composables/shelves.js`).
 
-Ticks are saved on the phone. Readers who share a code also sync them through Supabase.
+## Notes on the books
+
+`src/data/book-notes.json` holds what the app tells about each of the 66 books: who wrote it, when, for whom, what was happening, some trivia and the references. The app loads the file when a reader opens the first book.
+
+The notes are our own summaries of three sources:
+
+- The introductions in the [ESV Global Study Bible](https://www.esv.org/resources/esv-global-study-bible/). They are under copyright, so the notes only cite and link them. Don't copy their text.
+- Tyndale Open Study Notes and the Tyndale Open Bible Dictionary, both [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Adapted from Tyndale Open Study Notes. The original work by Tyndale House Publishers is available for free at http://www.tyndaleopenresources.com.
+
+Because of that license, `book-notes.json` is also CC BY-SA 4.0. Keep the credit in the pop-up when you change the notes.
+
+## Shared ticks
+
+Ticks are saved in the browser. Readers who share a code also sync them through Supabase.
 
 - `supabase/devotional_progress.sql` creates the tables and the three functions the app calls. It is safe to run again, for example in the Supabase SQL editor.
 - `.env.production` holds the two public Supabase values. Vite builds them into the site, so the web host needs no env file and no PHP.

@@ -7,8 +7,9 @@ export const TRANSLATION_NAME = 'Berean Standard Bible'
 // Built without asking the API first, because phones only allow play() directly after a tap
 export const audioUrl = ({ bookId, chapter }) => `${AUDIO_URL}/${bookId}/${chapter}/audio/souer.mp3`
 
-export const esvUrl = ({ ref }) =>
-  `https://www.biblegateway.com/passage/?search=${encodeURIComponent(ref)}&version=ESV`
+/** Address of a passage such as "Acts 5:12-23" in the English Standard Version */
+export const esvUrl = (passage) =>
+  `https://www.biblegateway.com/passage/?search=${encodeURIComponent(passage)}&version=ESV`
 
 const TIMEOUT = 20_000
 const chapters = new Map()

@@ -1,6 +1,8 @@
 <script setup>
 import { computed, ref, watch } from 'vue'
 import { useRoute } from 'vue-router'
+import { readingsOn } from '../data/reading-plan.js'
+import { today } from '../composables/today.js'
 import { useProgressStore } from '../stores/progress.js'
 import { RefusedError } from '../services/sharing.js'
 
@@ -21,6 +23,7 @@ watch(() => route.query.join, (invitedCode) => {
   isJoining.value = true
 }, { immediate: true })
 
+const todayCount = computed(() => readingsOn(today.value).length)
 const isInvitedElsewhere = computed(() => route.query.join && route.query.join !== progress.group?.code)
 const shownCode = computed(() => progress.group?.code.match(/.{4}/g).join('-'))
 const joinLink = computed(() => `${location.origin}${location.pathname}#/journey?join=${progress.group?.code}`)
@@ -53,7 +56,7 @@ async function invite() {
 }
 
 function leave() {
-  if (window.confirm('Stop sharing on this phone? Your ticks stay here.')) progress.leave()
+  if (window.confirm('Stop sharing on this device? Your ticks stay here.')) progress.leave()
 }
 </script>
 
@@ -61,23 +64,22 @@ function leave() {
   <section class="box">
     <template v-if="progress.group">
       <h2>Reading together</h2>
-      <p v-if="isInvitedElsewhere">This invitation is for another group. To join it, stop sharing on this phone first.</p>
+      <p v-if="isInvitedElsewhere">This invitation is for another group. To join it, stop sharing on this device first.</p>
       <ul>
-        <li><b>{{ progress.group.name }} (you)</b><span>{{ progress.shelves.OT.percent }}% Old, {{ progress.shelves.NT.percent }}% New</span></li>
-        <li v-for="reader in progress.othersProgress" :key="reader.id">
-          <b>{{ reader.name }}</b><span>{{ reader.OT.percent }}% Old, {{ reader.NT.percent }}% New</span>
+        <li v-for="member in progress.members" :key="member.id">
+          <b>{{ member.name }}</b><span v-if="todayCount">{{ member.readToday }} of {{ todayCount }} today</span>
         </li>
       </ul>
       <p>Code <strong class="code">{{ shownCode }}</strong></p>
-      <p class="soft small">Anyone with this code can join, so share it only with people you read with. On a new phone, join with the same name to get your ticks back.</p>
+      <p class="soft small">Anyone with this code can join, so share it only with people you read with. On your other phone or computer, join with the same name to see your own ticks there.</p>
       <button type="button" class="button button-main" @click="invite">{{ copied ? 'Link copied' : 'Invite someone' }}</button>
-      <button type="button" class="text-button" @click="leave">Stop sharing on this phone</button>
+      <button type="button" class="text-button" @click="leave">Stop sharing on this device</button>
       <p v-if="progress.syncMessage" class="small" role="status">{{ progress.syncMessage }}</p>
     </template>
 
     <form v-else @submit.prevent="submit">
       <h2>Read together</h2>
-      <p>See each other's ticks on two phones. No account needed.</p>
+      <p>See each other's ticks. No account needed.</p>
       <label>Your name<input v-model="name" type="text" required maxlength="30" pattern=".*\S.*" autocomplete="given-name"></label>
       <label v-if="isJoining">Code<input v-model="code" type="text" required maxlength="20" autocomplete="off" autocapitalize="characters" spellcheck="false"></label>
       <button type="submit" class="button button-main" :disabled="isBusy">{{ isBusy ? 'One moment' : isJoining ? 'Join' : 'Start sharing' }}</button>

@@ -1,41 +1,32 @@
 <script setup>
 import { computed } from 'vue'
 import { useRoute } from 'vue-router'
-import AppHeader from '../components/AppHeader.vue'
-import BookShelf from '../components/BookShelf.vue'
-import CatchUp from '../components/CatchUp.vue'
-import ReadTogether from '../components/ReadTogether.vue'
-import { dayDate, finishDay } from '../data/reading-plan.js'
-import { canShare } from '../services/sharing.js'
-import { useProgressStore } from '../stores/progress.js'
+import Bookcase from '../components/Bookcase.vue'
+import JourneyCards from '../components/JourneyCards.vue'
+import { isWide } from '../composables/screen.js'
 
-const progress = useProgressStore()
 const route = useRoute()
 
-// Someone who opens an invitation link sees the form to join first, without the shelves above it
-const isInvitation = computed(() => canShare && Boolean(route.query.join))
-
-const format = (key) => dayDate(key).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' })
+// On a phone, the shelves would push the form of an invitation off the screen
+const showShelves = computed(() => isWide.value || !route.query.join)
 </script>
 
 <template>
-  <AppHeader>
-    <template v-if="!isInvitation">
-      <BookShelf testament="OT" :progress="progress.shelves.OT" />
-      <BookShelf testament="NT" :progress="progress.shelves.NT" />
-    </template>
-  </AppHeader>
-  <main class="page journey">
-    <ReadTogether v-if="isInvitation" />
-    <CatchUp />
-    <ReadTogether v-if="canShare && !isInvitation" />
-    <section class="box">
-      <h2>Finish lines</h2>
-      <p>The plan completes the Old Testament on {{ format(finishDay('OT')) }} and the New Testament on {{ format(finishDay('NT')) }}.</p>
-    </section>
+  <main class="split">
+    <div v-if="showShelves" class="shelves"><Bookcase /></div>
+    <div class="page"><JourneyCards /></div>
   </main>
 </template>
 
 <style scoped>
-.journey { display: grid; gap: 16px; }
+/* Overlaps the header by a pixel, so that no light line can show between them */
+.shelves {
+  margin-top: -1px;
+  padding: 7px var(--edge) 18px;
+  background: var(--cover);
+}
+
+@media (min-width: 1000px) {
+  .shelves { order: 1; margin: 0; padding: 0; }
+}
 </style>
