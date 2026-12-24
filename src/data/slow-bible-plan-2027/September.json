@@ -1,0 +1,379 @@
+{
+  "month": "September",
+  "days": [
+    {
+      "day": 1,
+      "readings": [
+        {
+          "book": "2 Timothy",
+          "verses": "4:1-8"
+        },
+        {
+          "book": "Zephaniah",
+          "verses": "3"
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "readings": [
+        {
+          "book": "2 Timothy",
+          "verses": "4:9-22"
+        },
+        {
+          "book": "Ezra",
+          "verses": "1"
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "readings": [
+        {
+          "book": "Titus",
+          "verses": "1"
+        },
+        {
+          "book": "Ezra",
+          "verses": "2"
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "readings": [
+        {
+          "book": "Titus",
+          "verses": "2"
+        },
+        {
+          "book": "Ezra",
+          "verses": "3"
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "readings": [
+        {
+          "book": "Psalms",
+          "verses": "100"
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "readings": [
+        {
+          "book": "Titus",
+          "verses": "3"
+        },
+        {
+          "book": "Ezra",
+          "verses": "4"
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "readings": [
+        {
+          "book": "Philemon",
+          "verses": "1:1-7"
+        },
+        {
+          "book": "Ezra",
+          "verses": "5"
+        }
+      ]
+    },
+    {
+      "day": 8,
+      "readings": [
+        {
+          "book": "Philemon",
+          "verses": "1:8-25"
+        },
+        {
+          "book": "Ezra",
+          "verses": "6"
+        }
+      ]
+    },
+    {
+      "day": 9,
+      "readings": [
+        {
+          "book": "Hebrews",
+          "verses": "1"
+        },
+        {
+          "book": "Ezra",
+          "verses": "7"
+        }
+      ]
+    },
+    {
+      "day": 10,
+      "readings": [
+        {
+          "book": "Hebrews",
+          "verses": "2"
+        },
+        {
+          "book": "Ezra",
+          "verses": "8"
+        }
+      ]
+    },
+    {
+      "day": 11,
+      "readings": [
+        {
+          "book": "Hebrews",
+          "verses": "3"
+        },
+        {
+          "book": "Ezra",
+          "verses": "9"
+        }
+      ]
+    },
+    {
+      "day": 12,
+      "readings": [
+        {
+          "book": "Psalms",
+          "verses": "103"
+        }
+      ]
+    },
+    {
+      "day": 13,
+      "readings": [
+        {
+          "book": "Hebrews",
+          "verses": "4"
+        },
+        {
+          "book": "Ezra",
+          "verses": "10"
+        }
+      ]
+    },
+    {
+      "day": 14,
+      "readings": [
+        {
+          "book": "Hebrews",
+          "verses": "5"
+        },
+        {
+          "book": "Haggai",
+          "verses": "1"
+        }
+      ]
+    },
+    {
+      "day": 15,
+      "readings": [
+        {
+          "book": "Hebrews",
+          "verses": "6"
+        },
+        {
+          "book": "Haggai",
+          "verses": "2"
+        }
+      ]
+    },
+    {
+      "day": 16,
+      "readings": [
+        {
+          "book": "Hebrews",
+          "verses": "7:1-10"
+        },
+        {
+          "book": "Zechariah",
+          "verses": "1"
+        }
+      ]
+    },
+    {
+      "day": 17,
+      "readings": [
+        {
+          "book": "Hebrews",
+          "verses": "7:11-28"
+        },
+        {
+          "book": "Zechariah",
+          "verses": "2"
+        }
+      ]
+    },
+    {
+      "day": 18,
+      "readings": [
+        {
+          "book": "Hebrews",
+          "verses": "8"
+        },
+        {
+          "book": "Zechariah",
+          "verses": "3"
+        }
+      ]
+    },
+    {
+      "day": 19,
+      "readings": [
+        {
+          "book": "Psalms",
+          "verses": "111"
+        }
+      ]
+    },
+    {
+      "day": 20,
+      "readings": [
+        {
+          "book": "Hebrews",
+          "verses": "9:1-14"
+        },
+        {
+          "book": "Zechariah",
+          "verses": "4"
+        }
+      ]
+    },
+    {
+      "day": 21,
+      "readings": [
+        {
+          "book": "Hebrews",
+          "verses": "9:15-28"
+        },
+        {
+          "book": "Zechariah",
+          "verses": "5"
+        }
+      ]
+    },
+    {
+      "day": 22,
+      "readings": [
+        {
+          "book": "Hebrews",
+          "verses": "10:1-18"
+        },
+        {
+          "book": "Zechariah",
+          "verses": "6"
+        }
+      ]
+    },
+    {
+      "day": 23,
+      "readings": [
+        {
+          "book": "Hebrews",
+          "verses": "10:19-39"
+        },
+        {
+          "book": "Zechariah",
+          "verses": "7"
+        }
+      ]
+    },
+    {
+      "day": 24,
+      "readings": [
+        {
+          "book": "Hebrews",
+          "verses": "11:1-10"
+        },
+        {
+          "book": "Zechariah",
+          "verses": "8"
+        }
+      ]
+    },
+    {
+      "day": 25,
+      "readings": [
+        {
+          "book": "Hebrews",
+          "verses": "11:11-22"
+        },
+        {
+          "book": "Zechariah",
+          "verses": "9"
+        }
+      ]
+    },
+    {
+      "day": 26,
+      "readings": [
+        {
+          "book": "Psalms",
+          "verses": "112"
+        }
+      ]
+    },
+    {
+      "day": 27,
+      "readings": [
+        {
+          "book": "Hebrews",
+          "verses": "11:23-40"
+        },
+        {
+          "book": "Zechariah",
+          "verses": "10"
+        }
+      ]
+    },
+    {
+      "day": 28,
+      "readings": [
+        {
+          "book": "Hebrews",
+          "verses": "12:1-13"
+        },
+        {
+          "book": "Zechariah",
+          "verses": "11"
+        }
+      ]
+    },
+    {
+      "day": 29,
+      "readings": [
+        {
+          "book": "Hebrews",
+          "verses": "12:14-29"
+        },
+        {
+          "book": "Zechariah",
+          "verses": "12"
+        }
+      ]
+    },
+    {
+      "day": 30,
+      "readings": [
+        {
+          "book": "Hebrews",
+          "verses": "13:1-16"
+        },
+        {
+          "book": "Zechariah",
+          "verses": "13"
+        }
+      ]
+    }
+  ]
+}

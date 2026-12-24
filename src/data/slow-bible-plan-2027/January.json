@@ -1,0 +1,388 @@
+{
+  "month": "January",
+  "days": [
+    {
+      "day": 1,
+      "readings": [
+        {
+          "book": "Acts",
+          "verses": "5:12-23"
+        },
+        {
+          "book": "2 Kings",
+          "verses": "1"
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "readings": [
+        {
+          "book": "Acts",
+          "verses": "5:24-32"
+        },
+        {
+          "book": "2 Kings",
+          "verses": "2"
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "readings": [
+        {
+          "book": "Psalms",
+          "verses": "90"
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "readings": [
+        {
+          "book": "Acts",
+          "verses": "5:33-42"
+        },
+        {
+          "book": "2 Kings",
+          "verses": "3"
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "readings": [
+        {
+          "book": "Acts",
+          "verses": "6"
+        },
+        {
+          "book": "2 Kings",
+          "verses": "4"
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "readings": [
+        {
+          "book": "Acts",
+          "verses": "7:1-14"
+        },
+        {
+          "book": "2 Kings",
+          "verses": "5"
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "readings": [
+        {
+          "book": "Acts",
+          "verses": "7:15-29"
+        },
+        {
+          "book": "2 Kings",
+          "verses": "6"
+        }
+      ]
+    },
+    {
+      "day": 8,
+      "readings": [
+        {
+          "book": "Acts",
+          "verses": "7:30-43"
+        },
+        {
+          "book": "2 Kings",
+          "verses": "7"
+        }
+      ]
+    },
+    {
+      "day": 9,
+      "readings": [
+        {
+          "book": "Acts",
+          "verses": "7:44-60"
+        },
+        {
+          "book": "2 Kings",
+          "verses": "8"
+        }
+      ]
+    },
+    {
+      "day": 10,
+      "readings": [
+        {
+          "book": "Psalms",
+          "verses": "1"
+        }
+      ]
+    },
+    {
+      "day": 11,
+      "readings": [
+        {
+          "book": "Acts",
+          "verses": "8:1-13"
+        },
+        {
+          "book": "2 Kings",
+          "verses": "9"
+        }
+      ]
+    },
+    {
+      "day": 12,
+      "readings": [
+        {
+          "book": "Acts",
+          "verses": "8:14-25"
+        },
+        {
+          "book": "2 Kings",
+          "verses": "10"
+        }
+      ]
+    },
+    {
+      "day": 13,
+      "readings": [
+        {
+          "book": "Acts",
+          "verses": "8:26-40"
+        },
+        {
+          "book": "2 Kings",
+          "verses": "11"
+        }
+      ]
+    },
+    {
+      "day": 14,
+      "readings": [
+        {
+          "book": "Acts",
+          "verses": "9:1-19"
+        },
+        {
+          "book": "2 Kings",
+          "verses": "12"
+        }
+      ]
+    },
+    {
+      "day": 15,
+      "readings": [
+        {
+          "book": "Acts",
+          "verses": "9:20-31"
+        },
+        {
+          "book": "2 Kings",
+          "verses": "13"
+        }
+      ]
+    },
+    {
+      "day": 16,
+      "readings": [
+        {
+          "book": "Acts",
+          "verses": "9:32-43"
+        },
+        {
+          "book": "2 Kings",
+          "verses": "14"
+        }
+      ]
+    },
+    {
+      "day": 17,
+      "readings": [
+        {
+          "book": "Psalms",
+          "verses": "8"
+        }
+      ]
+    },
+    {
+      "day": 18,
+      "readings": [
+        {
+          "book": "Acts",
+          "verses": "10:1-16"
+        },
+        {
+          "book": "2 Kings",
+          "verses": "15"
+        }
+      ]
+    },
+    {
+      "day": 19,
+      "readings": [
+        {
+          "book": "Acts",
+          "verses": "10:17-33"
+        },
+        {
+          "book": "2 Kings",
+          "verses": "16"
+        }
+      ]
+    },
+    {
+      "day": 20,
+      "readings": [
+        {
+          "book": "Acts",
+          "verses": "10:34-48"
+        },
+        {
+          "book": "2 Kings",
+          "verses": "17"
+        }
+      ]
+    },
+    {
+      "day": 21,
+      "readings": [
+        {
+          "book": "Acts",
+          "verses": "11:1-18"
+        },
+        {
+          "book": "2 Kings",
+          "verses": "18"
+        }
+      ]
+    },
+    {
+      "day": 22,
+      "readings": [
+        {
+          "book": "Acts",
+          "verses": "11:19-30"
+        },
+        {
+          "book": "2 Kings",
+          "verses": "19"
+        }
+      ]
+    },
+    {
+      "day": 23,
+      "readings": [
+        {
+          "book": "Acts",
+          "verses": "12:1-11"
+        },
+        {
+          "book": "2 Kings",
+          "verses": "20"
+        }
+      ]
+    },
+    {
+      "day": 24,
+      "readings": [
+        {
+          "book": "Psalms",
+          "verses": "15"
+        }
+      ]
+    },
+    {
+      "day": 25,
+      "readings": [
+        {
+          "book": "Acts",
+          "verses": "12:12-25"
+        },
+        {
+          "book": "2 Kings",
+          "verses": "21"
+        }
+      ]
+    },
+    {
+      "day": 26,
+      "readings": [
+        {
+          "book": "Acts",
+          "verses": "13:1-12"
+        },
+        {
+          "book": "2 Kings",
+          "verses": "22"
+        }
+      ]
+    },
+    {
+      "day": 27,
+      "readings": [
+        {
+          "book": "Acts",
+          "verses": "13:13-25"
+        },
+        {
+          "book": "2 Kings",
+          "verses": "23"
+        }
+      ]
+    },
+    {
+      "day": 28,
+      "readings": [
+        {
+          "book": "Acts",
+          "verses": "13:26-41"
+        },
+        {
+          "book": "2 Kings",
+          "verses": "24"
+        }
+      ]
+    },
+    {
+      "day": 29,
+      "readings": [
+        {
+          "book": "Acts",
+          "verses": "13:42-52"
+        },
+        {
+          "book": "2 Kings",
+          "verses": "25"
+        }
+      ]
+    },
+    {
+      "day": 30,
+      "readings": [
+        {
+          "book": "Acts",
+          "verses": "14:1-18"
+        },
+        {
+          "book": "Jeremiah",
+          "verses": "46"
+        }
+      ]
+    },
+    {
+      "day": 31,
+      "readings": [
+        {
+          "book": "Psalms",
+          "verses": "16"
+        }
+      ]
+    }
+  ]
+}

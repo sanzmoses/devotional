@@ -1,6 +1,14 @@
 import { defineStore } from 'pinia'
 import plansConfig from '../data/plans.json'
 
+const MONTH_NAMES = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
+
+// Readings are kept per year and month, because each year of a plan can differ
+const monthKey = (date) => `${date.getFullYear()}-${MONTH_NAMES[date.getMonth()]}`
+
+// A plan can have its own folder per year; other years use its default folder
+const planDirectory = (plan, date) => plan.years?.[date.getFullYear()] ?? plan.directory
+
 export const useReadingStore = defineStore('reading', {
   state: () => ({
     currentDate: new Date(),
@@ -15,10 +23,7 @@ export const useReadingStore = defineStore('reading', {
      * Get the current month's readings data
      */
     currentMonthData: (state) => {
-      const monthIndex = state.currentDate.getMonth()
-      const monthNames = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
-      const monthName = monthNames[monthIndex]
-      return state.readings[monthName] || null
+      return state.readings[monthKey(state.currentDate)] || null
     },
 
     /**
@@ -26,9 +31,7 @@ export const useReadingStore = defineStore('reading', {
      */
     currentDayReadings: (state) => {
       const day = state.currentDate.getDate()
-      const monthNames = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
-      const monthName = monthNames[state.currentDate.getMonth()]
-      const monthData = state.readings[monthName]
+      const monthData = state.readings[monthKey(state.currentDate)]
       
       if (!monthData || !monthData.days) {
         return null
@@ -46,8 +49,7 @@ export const useReadingStore = defineStore('reading', {
      * Get the current month name
      */
     currentMonth: (state) => {
-      const monthNames = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
-      return monthNames[state.currentDate.getMonth()]
+      return MONTH_NAMES[state.currentDate.getMonth()]
     },
 
     /**
@@ -67,17 +69,21 @@ export const useReadingStore = defineStore('reading', {
 
   actions: {
     /**
-     * Load a month's reading data
+     * Load the reading data for the month that contains the given date
      */
-    async loadMonth(monthName) {
-      if (this.loadedMonths.has(monthName)) {
+    async loadMonth(date) {
+      const key = monthKey(date)
+      const directory = planDirectory(this.currentPlan, date)
+      const monthName = MONTH_NAMES[date.getMonth()]
+
+      if (this.loadedMonths.has(key)) {
         return
       }
 
       try {
-        const module = await import(`../data/${this.currentPlan.directory}/${monthName}.json`)
-        this.readings[monthName] = module.default
-        this.loadedMonths.add(monthName)
+        const module = await import(`../data/${directory}/${monthName}.json`)
+        this.readings[key] = module.default
+        this.loadedMonths.add(key)
       } catch (error) {
         console.error(`Failed to load ${monthName} data:`, error)
       }
@@ -94,9 +100,7 @@ export const useReadingStore = defineStore('reading', {
         this.loadedMonths.clear()
         
         // Load current month data
-        const monthNames = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
-        const currentMonth = monthNames[this.currentDate.getMonth()]
-        await this.loadMonth(currentMonth)
+        await this.loadMonth(this.currentDate)
       }
     },
 
@@ -105,11 +109,9 @@ export const useReadingStore = defineStore('reading', {
      */
     async setDate(date) {
       const newDate = new Date(date)
-      const monthNames = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
-      const newMonth = monthNames[newDate.getMonth()]
       
       // Load the month data if not already loaded
-      await this.loadMonth(newMonth)
+      await this.loadMonth(newDate)
       
       this.currentDate = newDate
     },
@@ -121,13 +123,10 @@ export const useReadingStore = defineStore('reading', {
       const nextDate = new Date(this.currentDate)
       nextDate.setDate(nextDate.getDate() + 1)
       
-      const monthNames = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
-      const nextMonth = monthNames[nextDate.getMonth()]
-      
       // Load next month data if needed
-      await this.loadMonth(nextMonth)
+      await this.loadMonth(nextDate)
       
-      const nextMonthData = this.readings[nextMonth]
+      const nextMonthData = this.readings[monthKey(nextDate)]
       if (nextMonthData && nextMonthData.days.some(d => d.day === nextDate.getDate())) {
         this.currentDate = nextDate
       }
@@ -140,13 +139,10 @@ export const useReadingStore = defineStore('reading', {
       const prevDate = new Date(this.currentDate)
       prevDate.setDate(prevDate.getDate() - 1)
       
-      const monthNames = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
-      const prevMonth = monthNames[prevDate.getMonth()]
-      
       // Load previous month data if needed
-      await this.loadMonth(prevMonth)
+      await this.loadMonth(prevDate)
       
-      const prevMonthData = this.readings[prevMonth]
+      const prevMonthData = this.readings[monthKey(prevDate)]
       if (prevMonthData && prevMonthData.days.some(d => d.day === prevDate.getDate())) {
         this.currentDate = prevDate
       }
@@ -157,13 +153,11 @@ export const useReadingStore = defineStore('reading', {
      */
     async setToday() {
       const today = new Date()
-      const monthNames = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
-      const currentMonth = monthNames[today.getMonth()]
       
       // Load current month data
-      await this.loadMonth(currentMonth)
+      await this.loadMonth(today)
       
-      const monthData = this.readings[currentMonth]
+      const monthData = this.readings[monthKey(today)]
       if (monthData && monthData.days.some(d => d.day === today.getDate())) {
         this.currentDate = today
       } else if (monthData) {
@@ -187,9 +181,7 @@ export const useReadingStore = defineStore('reading', {
      * Initialize the store with default plan and current month
      */
     async initialize() {
-      const monthNames = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
-      const currentMonth = monthNames[this.currentDate.getMonth()]
-      await this.loadMonth(currentMonth)
+      await this.loadMonth(this.currentDate)
     }
   }
 })

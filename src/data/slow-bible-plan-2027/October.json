@@ -1,0 +1,388 @@
+{
+  "month": "October",
+  "days": [
+    {
+      "day": 1,
+      "readings": [
+        {
+          "book": "Hebrews",
+          "verses": "13:17-25"
+        },
+        {
+          "book": "Zechariah",
+          "verses": "14"
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "readings": [
+        {
+          "book": "James",
+          "verses": "1:1-12"
+        },
+        {
+          "book": "Esther",
+          "verses": "1"
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "readings": [
+        {
+          "book": "Psalms",
+          "verses": "113"
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "readings": [
+        {
+          "book": "James",
+          "verses": "1:13-27"
+        },
+        {
+          "book": "Esther",
+          "verses": "2"
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "readings": [
+        {
+          "book": "James",
+          "verses": "2:1-13"
+        },
+        {
+          "book": "Esther",
+          "verses": "3"
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "readings": [
+        {
+          "book": "James",
+          "verses": "2:14-26"
+        },
+        {
+          "book": "Esther",
+          "verses": "4"
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "readings": [
+        {
+          "book": "James",
+          "verses": "3"
+        },
+        {
+          "book": "Esther",
+          "verses": "5"
+        }
+      ]
+    },
+    {
+      "day": 8,
+      "readings": [
+        {
+          "book": "James",
+          "verses": "4"
+        },
+        {
+          "book": "Esther",
+          "verses": "6"
+        }
+      ]
+    },
+    {
+      "day": 9,
+      "readings": [
+        {
+          "book": "James",
+          "verses": "5:1-12"
+        },
+        {
+          "book": "Esther",
+          "verses": "7"
+        }
+      ]
+    },
+    {
+      "day": 10,
+      "readings": [
+        {
+          "book": "Psalms",
+          "verses": "116"
+        }
+      ]
+    },
+    {
+      "day": 11,
+      "readings": [
+        {
+          "book": "James",
+          "verses": "5:13-20"
+        },
+        {
+          "book": "Esther",
+          "verses": "8"
+        }
+      ]
+    },
+    {
+      "day": 12,
+      "readings": [
+        {
+          "book": "1 Peter",
+          "verses": "1:1-12"
+        },
+        {
+          "book": "Esther",
+          "verses": "9"
+        }
+      ]
+    },
+    {
+      "day": 13,
+      "readings": [
+        {
+          "book": "1 Peter",
+          "verses": "1:13-25"
+        },
+        {
+          "book": "Esther",
+          "verses": "10"
+        }
+      ]
+    },
+    {
+      "day": 14,
+      "readings": [
+        {
+          "book": "1 Peter",
+          "verses": "2:1-12"
+        },
+        {
+          "book": "Nehemiah",
+          "verses": "1"
+        }
+      ]
+    },
+    {
+      "day": 15,
+      "readings": [
+        {
+          "book": "1 Peter",
+          "verses": "2:13-25"
+        },
+        {
+          "book": "Nehemiah",
+          "verses": "2"
+        }
+      ]
+    },
+    {
+      "day": 16,
+      "readings": [
+        {
+          "book": "1 Peter",
+          "verses": "3:1-12"
+        },
+        {
+          "book": "Nehemiah",
+          "verses": "3"
+        }
+      ]
+    },
+    {
+      "day": 17,
+      "readings": [
+        {
+          "book": "Psalms",
+          "verses": "119:1-16"
+        }
+      ]
+    },
+    {
+      "day": 18,
+      "readings": [
+        {
+          "book": "1 Peter",
+          "verses": "3:13-22"
+        },
+        {
+          "book": "Nehemiah",
+          "verses": "4"
+        }
+      ]
+    },
+    {
+      "day": 19,
+      "readings": [
+        {
+          "book": "1 Peter",
+          "verses": "4:1-11"
+        },
+        {
+          "book": "Nehemiah",
+          "verses": "5"
+        }
+      ]
+    },
+    {
+      "day": 20,
+      "readings": [
+        {
+          "book": "1 Peter",
+          "verses": "4:12-19"
+        },
+        {
+          "book": "Nehemiah",
+          "verses": "6"
+        }
+      ]
+    },
+    {
+      "day": 21,
+      "readings": [
+        {
+          "book": "1 Peter",
+          "verses": "5"
+        },
+        {
+          "book": "Nehemiah",
+          "verses": "7"
+        }
+      ]
+    },
+    {
+      "day": 22,
+      "readings": [
+        {
+          "book": "2 Peter",
+          "verses": "1:1-11"
+        },
+        {
+          "book": "Nehemiah",
+          "verses": "8"
+        }
+      ]
+    },
+    {
+      "day": 23,
+      "readings": [
+        {
+          "book": "2 Peter",
+          "verses": "1:12-21"
+        },
+        {
+          "book": "Nehemiah",
+          "verses": "9"
+        }
+      ]
+    },
+    {
+      "day": 24,
+      "readings": [
+        {
+          "book": "Psalms",
+          "verses": "121"
+        }
+      ]
+    },
+    {
+      "day": 25,
+      "readings": [
+        {
+          "book": "2 Peter",
+          "verses": "2:1-11"
+        },
+        {
+          "book": "Nehemiah",
+          "verses": "10"
+        }
+      ]
+    },
+    {
+      "day": 26,
+      "readings": [
+        {
+          "book": "2 Peter",
+          "verses": "2:12-22"
+        },
+        {
+          "book": "Nehemiah",
+          "verses": "11"
+        }
+      ]
+    },
+    {
+      "day": 27,
+      "readings": [
+        {
+          "book": "2 Peter",
+          "verses": "3:1-10"
+        },
+        {
+          "book": "Nehemiah",
+          "verses": "12"
+        }
+      ]
+    },
+    {
+      "day": 28,
+      "readings": [
+        {
+          "book": "2 Peter",
+          "verses": "3:11-18"
+        },
+        {
+          "book": "Nehemiah",
+          "verses": "13"
+        }
+      ]
+    },
+    {
+      "day": 29,
+      "readings": [
+        {
+          "book": "1 John",
+          "verses": "1"
+        },
+        {
+          "book": "Malachi",
+          "verses": "1"
+        }
+      ]
+    },
+    {
+      "day": 30,
+      "readings": [
+        {
+          "book": "1 John",
+          "verses": "2:1-14"
+        },
+        {
+          "book": "Malachi",
+          "verses": "2"
+        }
+      ]
+    },
+    {
+      "day": 31,
+      "readings": [
+        {
+          "book": "Psalms",
+          "verses": "126"
+        }
+      ]
+    }
+  ]
+}

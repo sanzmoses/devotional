@@ -5,6 +5,10 @@
       "name": "Slow Bible Plan",
       "description": "A slower-paced Bible reading plan",
       "directory": "slow-bible-plan",
+      "years": {
+        "2026": "slow-bible-plan",
+        "2027": "slow-bible-plan-2027"
+      },
       "isDefault": true
     },
     {

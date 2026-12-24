@@ -1,0 +1,379 @@
+{
+  "month": "April",
+  "days": [
+    {
+      "day": 1,
+      "readings": [
+        {
+          "book": "Romans",
+          "verses": "7:13-25"
+        },
+        {
+          "book": "Ezekiel",
+          "verses": "41"
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "readings": [
+        {
+          "book": "Romans",
+          "verses": "8:1-11"
+        },
+        {
+          "book": "Ezekiel",
+          "verses": "42"
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "readings": [
+        {
+          "book": "Romans",
+          "verses": "8:12-27"
+        },
+        {
+          "book": "Ezekiel",
+          "verses": "43"
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "readings": [
+        {
+          "book": "Psalms",
+          "verses": "30"
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "readings": [
+        {
+          "book": "Romans",
+          "verses": "8:28-39"
+        },
+        {
+          "book": "Ezekiel",
+          "verses": "44"
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "readings": [
+        {
+          "book": "Romans",
+          "verses": "9:1-18"
+        },
+        {
+          "book": "Ezekiel",
+          "verses": "45"
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "readings": [
+        {
+          "book": "Romans",
+          "verses": "9:19-33"
+        },
+        {
+          "book": "Ezekiel",
+          "verses": "46"
+        }
+      ]
+    },
+    {
+      "day": 8,
+      "readings": [
+        {
+          "book": "Romans",
+          "verses": "10:1-13"
+        },
+        {
+          "book": "Ezekiel",
+          "verses": "47"
+        }
+      ]
+    },
+    {
+      "day": 9,
+      "readings": [
+        {
+          "book": "Romans",
+          "verses": "10:14-21"
+        },
+        {
+          "book": "Ezekiel",
+          "verses": "48"
+        }
+      ]
+    },
+    {
+      "day": 10,
+      "readings": [
+        {
+          "book": "Romans",
+          "verses": "11:1-10"
+        },
+        {
+          "book": "Daniel",
+          "verses": "1"
+        }
+      ]
+    },
+    {
+      "day": 11,
+      "readings": [
+        {
+          "book": "Psalms",
+          "verses": "33"
+        }
+      ]
+    },
+    {
+      "day": 12,
+      "readings": [
+        {
+          "book": "Romans",
+          "verses": "11:11-24"
+        },
+        {
+          "book": "Daniel",
+          "verses": "2"
+        }
+      ]
+    },
+    {
+      "day": 13,
+      "readings": [
+        {
+          "book": "Romans",
+          "verses": "11:25-36"
+        },
+        {
+          "book": "Daniel",
+          "verses": "3"
+        }
+      ]
+    },
+    {
+      "day": 14,
+      "readings": [
+        {
+          "book": "Romans",
+          "verses": "12"
+        },
+        {
+          "book": "Daniel",
+          "verses": "4"
+        }
+      ]
+    },
+    {
+      "day": 15,
+      "readings": [
+        {
+          "book": "Romans",
+          "verses": "13"
+        },
+        {
+          "book": "Daniel",
+          "verses": "5"
+        }
+      ]
+    },
+    {
+      "day": 16,
+      "readings": [
+        {
+          "book": "Romans",
+          "verses": "14:1-12"
+        },
+        {
+          "book": "Daniel",
+          "verses": "6"
+        }
+      ]
+    },
+    {
+      "day": 17,
+      "readings": [
+        {
+          "book": "Romans",
+          "verses": "14:13-23"
+        },
+        {
+          "book": "Daniel",
+          "verses": "7"
+        }
+      ]
+    },
+    {
+      "day": 18,
+      "readings": [
+        {
+          "book": "Psalms",
+          "verses": "34"
+        }
+      ]
+    },
+    {
+      "day": 19,
+      "readings": [
+        {
+          "book": "Romans",
+          "verses": "15:1-13"
+        },
+        {
+          "book": "Daniel",
+          "verses": "8"
+        }
+      ]
+    },
+    {
+      "day": 20,
+      "readings": [
+        {
+          "book": "Romans",
+          "verses": "15:14-22"
+        },
+        {
+          "book": "Daniel",
+          "verses": "9"
+        }
+      ]
+    },
+    {
+      "day": 21,
+      "readings": [
+        {
+          "book": "Romans",
+          "verses": "15:23-33"
+        },
+        {
+          "book": "Daniel",
+          "verses": "10"
+        }
+      ]
+    },
+    {
+      "day": 22,
+      "readings": [
+        {
+          "book": "Romans",
+          "verses": "16:1-16"
+        },
+        {
+          "book": "Daniel",
+          "verses": "11"
+        }
+      ]
+    },
+    {
+      "day": 23,
+      "readings": [
+        {
+          "book": "Romans",
+          "verses": "16:17-27"
+        },
+        {
+          "book": "Daniel",
+          "verses": "12"
+        }
+      ]
+    },
+    {
+      "day": 24,
+      "readings": [
+        {
+          "book": "1 Corinthians",
+          "verses": "1:1-17"
+        },
+        {
+          "book": "1 Chronicles",
+          "verses": "1"
+        }
+      ]
+    },
+    {
+      "day": 25,
+      "readings": [
+        {
+          "book": "Psalms",
+          "verses": "40"
+        }
+      ]
+    },
+    {
+      "day": 26,
+      "readings": [
+        {
+          "book": "1 Corinthians",
+          "verses": "1:18-31"
+        },
+        {
+          "book": "1 Chronicles",
+          "verses": "2"
+        }
+      ]
+    },
+    {
+      "day": 27,
+      "readings": [
+        {
+          "book": "1 Corinthians",
+          "verses": "2"
+        },
+        {
+          "book": "1 Chronicles",
+          "verses": "3"
+        }
+      ]
+    },
+    {
+      "day": 28,
+      "readings": [
+        {
+          "book": "1 Corinthians",
+          "verses": "3:1-9"
+        },
+        {
+          "book": "1 Chronicles",
+          "verses": "4"
+        }
+      ]
+    },
+    {
+      "day": 29,
+      "readings": [
+        {
+          "book": "1 Corinthians",
+          "verses": "3:10-23"
+        },
+        {
+          "book": "1 Chronicles",
+          "verses": "5"
+        }
+      ]
+    },
+    {
+      "day": 30,
+      "readings": [
+        {
+          "book": "1 Corinthians",
+          "verses": "4:1-13"
+        },
+        {
+          "book": "1 Chronicles",
+          "verses": "6"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,353 @@
+{
+  "month": "February",
+  "days": [
+    {
+      "day": 1,
+      "readings": [
+        {
+          "book": "Acts",
+          "verses": "14:19-28"
+        },
+        {
+          "book": "Jeremiah",
+          "verses": "47"
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "readings": [
+        {
+          "book": "Acts",
+          "verses": "15:1-11"
+        },
+        {
+          "book": "Jeremiah",
+          "verses": "48"
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "readings": [
+        {
+          "book": "Acts",
+          "verses": "15:12-21"
+        },
+        {
+          "book": "Jeremiah",
+          "verses": "49"
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "readings": [
+        {
+          "book": "Acts",
+          "verses": "15:22-41"
+        },
+        {
+          "book": "Jeremiah",
+          "verses": "50"
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "readings": [
+        {
+          "book": "Acts",
+          "verses": "16:1-15"
+        },
+        {
+          "book": "Jeremiah",
+          "verses": "51"
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "readings": [
+        {
+          "book": "Acts",
+          "verses": "16:16-24"
+        },
+        {
+          "book": "Jeremiah",
+          "verses": "52"
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "readings": [
+        {
+          "book": "Psalms",
+          "verses": "19"
+        }
+      ]
+    },
+    {
+      "day": 8,
+      "readings": [
+        {
+          "book": "Acts",
+          "verses": "16:25-40"
+        },
+        {
+          "book": "Lamentations",
+          "verses": "1"
+        }
+      ]
+    },
+    {
+      "day": 9,
+      "readings": [
+        {
+          "book": "Acts",
+          "verses": "17:1-9"
+        },
+        {
+          "book": "Lamentations",
+          "verses": "2"
+        }
+      ]
+    },
+    {
+      "day": 10,
+      "readings": [
+        {
+          "book": "Acts",
+          "verses": "17:10-21"
+        },
+        {
+          "book": "Lamentations",
+          "verses": "3"
+        }
+      ]
+    },
+    {
+      "day": 11,
+      "readings": [
+        {
+          "book": "Acts",
+          "verses": "17:22-34"
+        },
+        {
+          "book": "Lamentations",
+          "verses": "4"
+        }
+      ]
+    },
+    {
+      "day": 12,
+      "readings": [
+        {
+          "book": "Acts",
+          "verses": "18:1-17"
+        },
+        {
+          "book": "Lamentations",
+          "verses": "5"
+        }
+      ]
+    },
+    {
+      "day": 13,
+      "readings": [
+        {
+          "book": "Acts",
+          "verses": "18:18-28"
+        },
+        {
+          "book": "Ezekiel",
+          "verses": "1"
+        }
+      ]
+    },
+    {
+      "day": 14,
+      "readings": [
+        {
+          "book": "Psalms",
+          "verses": "23"
+        }
+      ]
+    },
+    {
+      "day": 15,
+      "readings": [
+        {
+          "book": "Acts",
+          "verses": "19:1-10"
+        },
+        {
+          "book": "Ezekiel",
+          "verses": "2"
+        }
+      ]
+    },
+    {
+      "day": 16,
+      "readings": [
+        {
+          "book": "Acts",
+          "verses": "19:11-22"
+        },
+        {
+          "book": "Ezekiel",
+          "verses": "3"
+        }
+      ]
+    },
+    {
+      "day": 17,
+      "readings": [
+        {
+          "book": "Acts",
+          "verses": "19:23-41"
+        },
+        {
+          "book": "Ezekiel",
+          "verses": "4"
+        }
+      ]
+    },
+    {
+      "day": 18,
+      "readings": [
+        {
+          "book": "Acts",
+          "verses": "20:1-12"
+        },
+        {
+          "book": "Ezekiel",
+          "verses": "5"
+        }
+      ]
+    },
+    {
+      "day": 19,
+      "readings": [
+        {
+          "book": "Acts",
+          "verses": "20:13-24"
+        },
+        {
+          "book": "Ezekiel",
+          "verses": "6"
+        }
+      ]
+    },
+    {
+      "day": 20,
+      "readings": [
+        {
+          "book": "Acts",
+          "verses": "20:25-38"
+        },
+        {
+          "book": "Ezekiel",
+          "verses": "7"
+        }
+      ]
+    },
+    {
+      "day": 21,
+      "readings": [
+        {
+          "book": "Psalms",
+          "verses": "25"
+        }
+      ]
+    },
+    {
+      "day": 22,
+      "readings": [
+        {
+          "book": "Acts",
+          "verses": "21:1-16"
+        },
+        {
+          "book": "Ezekiel",
+          "verses": "8"
+        }
+      ]
+    },
+    {
+      "day": 23,
+      "readings": [
+        {
+          "book": "Acts",
+          "verses": "21:17-26"
+        },
+        {
+          "book": "Ezekiel",
+          "verses": "9"
+        }
+      ]
+    },
+    {
+      "day": 24,
+      "readings": [
+        {
+          "book": "Acts",
+          "verses": "21:27-40"
+        },
+        {
+          "book": "Ezekiel",
+          "verses": "10"
+        }
+      ]
+    },
+    {
+      "day": 25,
+      "readings": [
+        {
+          "book": "Acts",
+          "verses": "22:1-21"
+        },
+        {
+          "book": "Ezekiel",
+          "verses": "11"
+        }
+      ]
+    },
+    {
+      "day": 26,
+      "readings": [
+        {
+          "book": "Acts",
+          "verses": "22:22-30"
+        },
+        {
+          "book": "Ezekiel",
+          "verses": "12"
+        }
+      ]
+    },
+    {
+      "day": 27,
+      "readings": [
+        {
+          "book": "Acts",
+          "verses": "23:1-11"
+        },
+        {
+          "book": "Ezekiel",
+          "verses": "13"
+        }
+      ]
+    },
+    {
+      "day": 28,
+      "readings": [
+        {
+          "book": "Psalms",
+          "verses": "27"
+        }
+      ]
+    }
+  ]
+}
