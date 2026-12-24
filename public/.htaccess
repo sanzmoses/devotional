@@ -1,0 +1,8 @@
+# Phones must check for a new version every time they open the app.
+# Files in /assets have a fingerprint in their name, so those can be kept for good.
+<IfModule mod_headers.c>
+  Header set Cache-Control "no-cache"
+  <FilesMatch "-[A-Za-z0-9_-]{8}\.(js|css|png)$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+</IfModule>

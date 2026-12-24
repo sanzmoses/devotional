@@ -1,0 +1,138 @@
+/* Colours: burgundy leather and gilt, like a Bible cover */
+:root {
+  color-scheme: light dark;
+  --bg: #fff;
+  --backdrop: #f3e9ec;
+  --ink: #2a1219;
+  --soft: #6d525a;
+  --line: #e6d9dd;
+  --tint: #f8eef1;
+  --action: #8a1436;
+  --on-action: #fff;
+  --red: #a3173f;
+  --gold: #d98a00;
+  --blue: #2b6cb8;
+
+  /* Same in light and dark */
+  --cover: #5b1029;
+  --cover-soft: #f3dde3;
+  --spine: #7b2743;
+  --board: #3a0819;
+  --gilt: #f0b43c;
+
+  --serif: Alegreya, Georgia, serif;
+  --sans: 'Alegreya Sans', system-ui, sans-serif;
+  --edge: 18px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #1c0f14;
+    --backdrop: #12080c;
+    --ink: #f6e9ec;
+    --soft: #c5a9b1;
+    --line: #45303a;
+    --tint: #2a1820;
+    --action: #f0b43c;
+    --on-action: #2a1219;
+    --red: #e0527a;
+    --gold: #c98a14;
+    --blue: #4a8fdc;
+  }
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  min-width: 0;
+}
+
+html { scroll-padding-bottom: 200px; } /* keeps focused controls clear of the player and tabs */
+
+body {
+  margin: 0;
+  background: var(--backdrop);
+  color: var(--ink);
+  font: 17px/1.5 var(--sans);
+  font-variant-numeric: lining-nums;
+  -webkit-text-size-adjust: 100%;
+}
+
+h1, h2, h3, p { margin: 0; }
+
+h1, h2 {
+  font-family: var(--serif);
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+h1 { font-size: 32px; }
+h2 { font-size: 24px; }
+
+button, input { font: inherit; color: inherit; }
+
+button {
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+button:disabled { opacity: 0.35; cursor: default; }
+
+a { color: var(--action); }
+
+:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 2px;
+}
+
+.soft { color: var(--soft); }
+.small { font-size: 15px; }
+
+.page { padding: 20px var(--edge) 28px; }
+
+.box {
+  display: grid;
+  gap: 10px;
+  padding: 16px;
+  border-radius: 14px;
+  background: var(--tint);
+}
+
+.button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  min-height: 52px;
+  padding: 6px 14px;
+  border: 1.5px solid var(--action);
+  border-radius: 14px;
+  color: var(--action);
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.2;
+  text-align: center;
+  text-decoration: none;
+}
+
+.button-main {
+  background: var(--action);
+  color: var(--on-action);
+}
+
+.text-button {
+  min-height: 44px;
+  color: var(--action);
+  text-decoration: underline;
+}
+
+.icon-button {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 44px;
+  height: 44px;
+}
