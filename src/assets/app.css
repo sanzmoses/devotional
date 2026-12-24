@@ -1,0 +1,182 @@
+/* Colours: burgundy leather and gilt, like a Bible cover */
+:root {
+  color-scheme: light dark;
+  --bg: #fff;
+  --ink: #2a1219;
+  --soft: #6d525a;
+  --line: #e6d9dd;
+  --tint: #f8eef1;
+  --action: #8a1436;
+  --on-action: #fff;
+  --red: #a3173f;
+  --gold: #d98a00;
+  --blue: #2b6cb8;
+
+  /* Same in light and dark */
+  --cover: #5b1029;
+  --cover-soft: #f3dde3;
+  --spine: #7b2743;
+  --board: #3a0819;
+  --gilt: #f0b43c;
+
+  --serif: Alegreya, Georgia, serif;
+  --sans: 'Alegreya Sans', system-ui, sans-serif;
+  --edge: max(18px, (100vw - 600px) / 2); /* keeps the phone layout in the middle of a tablet */
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #1c0f14;
+    --ink: #f6e9ec;
+    --soft: #c5a9b1;
+    --line: #45303a;
+    --tint: #2a1820;
+    --action: #f0b43c;
+    --on-action: #2a1219;
+    --red: #e0527a;
+    --gold: #c98a14;
+    --blue: #4a8fdc;
+  }
+}
+
+/* The desktop layout starts at 1000px; composables/screen.js uses the same width */
+@media (min-width: 1000px) {
+  :root {
+    --edge: 40px;
+    --header: 64px;
+    --player: 76px;
+  }
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  min-width: 0;
+}
+
+/* Keeps focused controls clear of the header, player and tabs */
+html { scroll-padding-bottom: 200px; }
+@media (min-width: 1000px) {
+  html { scroll-padding: 90px 0 110px; }
+}
+
+/* The page behind a pop-up stays where it is */
+html:has(dialog[open]) {
+  padding-right: var(--scroll-bar);
+  overflow: hidden;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 17px/1.5 var(--sans);
+  font-variant-numeric: lining-nums;
+  -webkit-text-size-adjust: 100%;
+}
+
+h1, h2, h3, p { margin: 0; }
+
+h1, h2 {
+  font-family: var(--serif);
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+h1 { font-size: 32px; }
+h2 { font-size: 24px; }
+
+button, input, select { font: inherit; color: inherit; }
+
+button {
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+button:disabled { opacity: 0.35; cursor: default; }
+
+a { color: var(--action); }
+
+:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 2px;
+}
+
+/* See App.vue. A text field keeps its mark. */
+[data-input='pointer'] :focus-visible:not(input) { outline: none; }
+
+.soft { color: var(--soft); }
+.small { font-size: 15px; }
+
+.page { padding: 20px var(--edge) 28px; }
+
+.box {
+  display: grid;
+  gap: 10px;
+  padding: 16px;
+  border-radius: 14px;
+  background: var(--tint);
+}
+
+.button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  min-height: 52px;
+  padding: 6px 14px;
+  border: 1.5px solid var(--action);
+  border-radius: 14px;
+  color: var(--action);
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.2;
+  text-align: center;
+  text-decoration: none;
+}
+
+.button-main {
+  background: var(--action);
+  color: var(--on-action);
+}
+
+.text-button {
+  min-height: 44px;
+  color: var(--action);
+  text-decoration: underline;
+}
+
+.icon-button {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+}
+
+@media (hover: hover) {
+  .button:not(.button-main):hover,
+  .icon-button:not(:disabled):hover { background: var(--tint); }
+  .box .button:not(.button-main):hover { background: var(--bg); }
+  .button-main:hover { filter: brightness(1.12); }
+}
+
+/* Desktop: the day on the left, and the bookshelves or the text on the right */
+@media (min-width: 1000px) {
+  h1 { font-size: 40px; }
+
+  .split {
+    display: grid;
+    grid-template-columns: clamp(400px, 30vw, 540px) minmax(0, 1fr);
+  }
+
+  /* The bookcase stays in view while the left side scrolls */
+  .shelves { background: var(--cover); }
+  .shelves > * { position: sticky; top: var(--header); }
+
+  .page { padding-block: 32px 40px; }
+}

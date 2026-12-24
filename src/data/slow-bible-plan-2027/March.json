@@ -1,0 +1,392 @@
+{
+  "month": "March",
+  "days": [
+    {
+      "day": 1,
+      "readings": [
+        {
+          "book": "Acts",
+          "verses": "23:12-22"
+        },
+        {
+          "book": "Ezekiel",
+          "verses": "14"
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "readings": [
+        {
+          "book": "Acts",
+          "verses": "23:23-35"
+        },
+        {
+          "book": "Ezekiel",
+          "verses": "15"
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "readings": [
+        {
+          "book": "Acts",
+          "verses": "24:1-9"
+        },
+        {
+          "book": "Ezekiel",
+          "verses": "16"
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "readings": [
+        {
+          "book": "Acts",
+          "verses": "24:10-27"
+        },
+        {
+          "book": "Ezekiel",
+          "verses": "17"
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "readings": [
+        {
+          "book": "Acts",
+          "verses": "25:1-12"
+        },
+        {
+          "book": "Ezekiel",
+          "verses": "18"
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "readings": [
+        {
+          "book": "Acts",
+          "verses": "25:13-27"
+        },
+        {
+          "book": "Ezekiel",
+          "verses": "19"
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "readings": [
+        {
+          "book": "Psalms",
+          "verses": "32"
+        }
+      ]
+    },
+    {
+      "day": 8,
+      "readings": [
+        {
+          "book": "Acts",
+          "verses": "26:1-11"
+        },
+        {
+          "book": "Ezekiel",
+          "verses": "20"
+        }
+      ]
+    },
+    {
+      "day": 9,
+      "readings": [
+        {
+          "book": "Acts",
+          "verses": "26:12-23"
+        },
+        {
+          "book": "Ezekiel",
+          "verses": "21"
+        }
+      ]
+    },
+    {
+      "day": 10,
+      "readings": [
+        {
+          "book": "Acts",
+          "verses": "26:24-32"
+        },
+        {
+          "book": "Ezekiel",
+          "verses": "22"
+        }
+      ]
+    },
+    {
+      "day": 11,
+      "readings": [
+        {
+          "book": "Acts",
+          "verses": "27:1-12"
+        },
+        {
+          "book": "Ezekiel",
+          "verses": "23"
+        }
+      ]
+    },
+    {
+      "day": 12,
+      "readings": [
+        {
+          "book": "Acts",
+          "verses": "27:13-26"
+        },
+        {
+          "book": "Ezekiel",
+          "verses": "24"
+        }
+      ]
+    },
+    {
+      "day": 13,
+      "readings": [
+        {
+          "book": "Acts",
+          "verses": "27:27-44"
+        },
+        {
+          "book": "Ezekiel",
+          "verses": "25"
+        }
+      ]
+    },
+    {
+      "day": 14,
+      "readings": [
+        {
+          "book": "Psalms",
+          "verses": "51"
+        }
+      ]
+    },
+    {
+      "day": 15,
+      "readings": [
+        {
+          "book": "Acts",
+          "verses": "28:1-15"
+        },
+        {
+          "book": "Ezekiel",
+          "verses": "26"
+        }
+      ]
+    },
+    {
+      "day": 16,
+      "readings": [
+        {
+          "book": "Acts",
+          "verses": "28:16-31"
+        },
+        {
+          "book": "Ezekiel",
+          "verses": "27"
+        }
+      ]
+    },
+    {
+      "day": 17,
+      "readings": [
+        {
+          "book": "Romans",
+          "verses": "1:1-17"
+        },
+        {
+          "book": "Ezekiel",
+          "verses": "28"
+        }
+      ]
+    },
+    {
+      "day": 18,
+      "readings": [
+        {
+          "book": "Romans",
+          "verses": "1:18-32"
+        },
+        {
+          "book": "Ezekiel",
+          "verses": "29"
+        }
+      ]
+    },
+    {
+      "day": 19,
+      "readings": [
+        {
+          "book": "Romans",
+          "verses": "2:1-16"
+        },
+        {
+          "book": "Ezekiel",
+          "verses": "30"
+        }
+      ]
+    },
+    {
+      "day": 20,
+      "readings": [
+        {
+          "book": "Romans",
+          "verses": "2:17-29"
+        },
+        {
+          "book": "Ezekiel",
+          "verses": "31"
+        }
+      ]
+    },
+    {
+      "day": 21,
+      "readings": [
+        {
+          "book": "Psalms",
+          "verses": "24"
+        }
+      ]
+    },
+    {
+      "day": 22,
+      "readings": [
+        {
+          "book": "Romans",
+          "verses": "3:1-20"
+        },
+        {
+          "book": "Ezekiel",
+          "verses": "32"
+        }
+      ]
+    },
+    {
+      "day": 23,
+      "readings": [
+        {
+          "book": "Romans",
+          "verses": "3:21-31"
+        },
+        {
+          "book": "Ezekiel",
+          "verses": "33"
+        }
+      ]
+    },
+    {
+      "day": 24,
+      "readings": [
+        {
+          "book": "Romans",
+          "verses": "4:1-12"
+        },
+        {
+          "book": "Ezekiel",
+          "verses": "34"
+        }
+      ]
+    },
+    {
+      "day": 25,
+      "readings": [
+        {
+          "book": "Romans",
+          "verses": "4:13-25"
+        },
+        {
+          "book": "Ezekiel",
+          "verses": "35"
+        }
+      ]
+    },
+    {
+      "day": 26,
+      "readings": [
+        {
+          "book": "Romans",
+          "verses": "5:1-11"
+        },
+        {
+          "book": "Ezekiel",
+          "verses": "36"
+        }
+      ]
+    },
+    {
+      "day": 27,
+      "readings": [
+        {
+          "book": "Romans",
+          "verses": "5:12-21"
+        },
+        {
+          "book": "Ezekiel",
+          "verses": "37"
+        }
+      ]
+    },
+    {
+      "day": 28,
+      "readings": [
+        {
+          "book": "Psalms",
+          "verses": "118"
+        }
+      ]
+    },
+    {
+      "day": 29,
+      "readings": [
+        {
+          "book": "Romans",
+          "verses": "6:1-14"
+        },
+        {
+          "book": "Ezekiel",
+          "verses": "38"
+        }
+      ]
+    },
+    {
+      "day": 30,
+      "readings": [
+        {
+          "book": "Romans",
+          "verses": "6:15-23"
+        },
+        {
+          "book": "Ezekiel",
+          "verses": "39"
+        }
+      ]
+    },
+    {
+      "day": 31,
+      "readings": [
+        {
+          "book": "Romans",
+          "verses": "7:1-12"
+        },
+        {
+          "book": "Ezekiel",
+          "verses": "40"
+        }
+      ]
+    }
+  ]
+}

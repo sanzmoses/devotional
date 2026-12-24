@@ -1,0 +1,1584 @@
+{
+  "GEN": {
+    "group": "Law",
+    "writer": "Traditionally Moses",
+    "writerNote": "The book doesn’t name its writer. Other parts of the Bible and old tradition point to Moses, but many scholars think later editors joined several sources.",
+    "date": "1400s or 1200s BC, if by Moses",
+    "dateNote": "Scholars don’t agree on when Moses lived. Those who see several sources date them from the 800s to the 400s BC, or perhaps even later.",
+    "audience": "The people of Israel, as Moses led them through the desert",
+    "context": "In the traditional view, Israel had just been freed after 400 years as slaves in Egypt. After so long, the people shared many Egyptian ideas about gods and the world. Now they were about to enter Canaan, the land God had promised to Abraham. Genesis was meant to show them who God is, how the world began, and where they came from.",
+    "trivia": [
+      "“Genesis” comes from a Greek word for “beginning.” The Hebrew title is the first word of the book, which means “in the beginning.”",
+      "The six days of creation form pairs. Day one brings light, and day four the lights in the sky. Day three brings dry land, and day six the animals and people who live on it.",
+      "The Garden of Eden story names four rivers. Only two of them are known for certain today, the Tigris and the Euphrates."
+    ],
+    "verses": [
+      "Exodus 17:14",
+      "John 5:46",
+      "Genesis 1:3-31",
+      "Genesis 2:10-14"
+    ],
+    "esv": {
+      "title": "Introduction to Genesis",
+      "url": "https://www.esv.org/resources/esv-global-study-bible/introduction-to-genesis/"
+    }
+  },
+  "EXO": {
+    "group": "Law",
+    "writer": "Traditionally Moses",
+    "writerNote": "The book says that Moses wrote down words from God, and Jesus spoke of Moses as the writer. Some scholars think an editor joined several texts long after Moses died.",
+    "date": "1400s or 1200s BC, if by Moses",
+    "dateNote": "The Bible’s own count of years puts Israel’s escape from Egypt in about 1446 BC. The city of Rameses, built by Israelite slaves and named after a pharaoh, suggests about 1290–1260 BC.",
+    "audience": "The people of Israel, and the generations after them",
+    "context": "Egypt was perhaps the strongest power in the world, and the Israelites were its slaves. At Mount Sinai the freed tribes became a nation with God as its ruler. Most of the rules God gave there are about how people treat each other. Exodus was written to keep the record of all this, and to teach the people who God is.",
+    "trivia": [
+      "“Exodus” comes from a Greek word for “way out.” In Hebrew the book is called “these are the names,” after its opening words.",
+      "Outside the Bible, Israel is first clearly mentioned on an Egyptian monument from about 1209 BC. It tells of a clash with the Israelites.",
+      "The book gives small details, such as 12 springs and 70 palm trees at Elim. Some take this as a sign that the writer was there."
+    ],
+    "verses": [
+      "Exodus 34:27",
+      "Mark 12:26",
+      "1 Kings 6:1",
+      "Exodus 1:11"
+    ],
+    "esv": {
+      "title": "Introduction to Exodus",
+      "url": "https://www.esv.org/resources/esv-global-study-bible/introduction-to-exodus/"
+    }
+  },
+  "LEV": {
+    "group": "Law",
+    "writer": "Traditionally Moses",
+    "writerNote": "Jewish tradition and the early church named Moses. The book says many times that God gave him these laws, but never that he wrote them down.",
+    "date": "1400s or 1200s BC, if by Moses",
+    "dateNote": "The setting is about a year after Israel left Egypt, and scholars debate when that was. Some think the book was written much later, during the exile in Babylon, about 586–539 BC.",
+    "audience": "The people of Israel, especially the priests from the tribe of Levi",
+    "context": "Israel was camped at the foot of Mount Sinai, where God had made an agreement with the people. The holy tent for worship was finished, but the people did not know yet how to use it. It was also unclear if Aaron’s family could still serve as priests after the people worshiped a golden calf. Leviticus answers these questions and explains how a sinful people could live close to a holy God.",
+    "trivia": [
+      "The laws in Leviticus were all given in about one month, right after the holy tent was set up.",
+      "“Clean” and “unclean” in Leviticus are not mainly about dirt. They say what people may do and where they may go.",
+      "The command to love one’s neighbor is in Leviticus. The very next verse bans clothes made from two kinds of cloth."
+    ],
+    "verses": [
+      "Leviticus 1:1",
+      "Leviticus 27:34",
+      "Exodus 40:17",
+      "Leviticus 19:18-19"
+    ],
+    "esv": {
+      "title": "Introduction to Leviticus",
+      "url": "https://www.esv.org/resources/esv-global-study-bible/introduction-to-leviticus/"
+    }
+  },
+  "NUM": {
+    "group": "Law",
+    "writer": "Traditionally Moses",
+    "writerNote": "The book says that Moses wrote down the stages of the journey. Until the 1800s, nearly all Jews and Christians called him the writer, but many scholars now think of later editors.",
+    "date": "1400s or 1200s BC, if by Moses",
+    "dateNote": "Places, customs, and language in the book fit either date for Israel’s journey. People who copied or edited it later may have changed some parts.",
+    "audience": "The new generation of Israelites, in their camp east of the Jordan River",
+    "context": "Israel had finally come to the edge of Canaan, the land God had promised to Abraham. The journey had taken 40 years because the people would not trust God, not because they had lost their way. Nearly all the adults who had left Egypt had died in the desert. The book was written so that their children would know the story and not repeat the same mistakes.",
+    "trivia": [
+      "The name comes from two counts of Israel’s men in the book. The Hebrew title is different and means “in the wilderness.”",
+      "The first count found 603,550 men who could fight, not counting women and children. Jacob’s family had only 70 people when it came to Egypt.",
+      "Pieces of Numbers from 150 BC to AD 125 were found among the Dead Sea Scrolls. The Hebrew text from the AD 900s, hundreds of years later, is almost the same."
+    ],
+    "verses": [
+      "Numbers 33:1-2",
+      "Numbers 1:45-46",
+      "Genesis 46:27",
+      "Numbers 26:63-65"
+    ],
+    "esv": {
+      "title": "Introduction to Numbers",
+      "url": "https://www.esv.org/resources/esv-global-study-bible/introduction-to-numbers/"
+    }
+  },
+  "DEU": {
+    "group": "Law",
+    "writer": "Traditionally Moses",
+    "writerNote": "Old Jewish and Christian tradition names Moses, though the story of his death was added later. Others think an unknown writer wrote it hundreds of years after him.",
+    "date": "About 1400–1200 BC, or the 600s BC",
+    "dateNote": "If these are Moses’ own speeches, they come from the end of his life. Others connect the book with a scroll found in the temple about 621 BC, when Josiah was king.",
+    "audience": "The new generation of Israelites, who had grown up in the desert",
+    "context": "The book is set 40 years after Israel left Egypt, across the Jordan River from Jericho. Moses knew that he would soon die, and Joshua, the next leader, was not yet fully tested. Strong enemies lived in the land ahead, and Israel had failed to win it once before. The speeches remind the people of their agreement with God, so that they would not fail again.",
+    "trivia": [
+      "“Deuteronomy” means “second law.” In the book, Moses repeats laws that God had first given at Mount Sinai.",
+      "The book is built like a treaty between a great king and a weaker nation. Archaeologists have found similar treaties of the Hittites, an ancient people, made about 1500–1200 BC.",
+      "The New Testament quotes Deuteronomy more than 80 times. Jesus used three of its lines when he was tempted."
+    ],
+    "verses": [
+      "Deuteronomy 1:1-5",
+      "Deuteronomy 34:5-12",
+      "2 Kings 22:8-20",
+      "Matthew 4:4-10"
+    ],
+    "esv": {
+      "title": "Introduction to Deuteronomy",
+      "url": "https://www.esv.org/resources/esv-global-study-bible/introduction-to-deuteronomy/"
+    }
+  },
+  "JOS": {
+    "group": "History",
+    "writer": "Unknown",
+    "writerNote": "The book never says who wrote it. Old Jewish tradition names Joshua, and in some places the Hebrew text says “we,” perhaps from people who were there.",
+    "date": "About 1375–1045 BC, or later",
+    "dateNote": "The words “to this day” suggest that the writer lived some time after the events. Views range from before Israel had kings to the exile in Babylon in the 500s BC.",
+    "audience": "The people of Israel, from their first years in Canaan onward",
+    "context": "Canaan was split into many small cities, and each had its own king. Israel had spent 40 years in the desert and still had no land of its own. The book explains how the people settled in Canaan, and shows this as God keeping his promise to Abraham. It also calls on later generations to stay true to their agreement with God.",
+    "trivia": [
+      "On its way into the land, Israel crossed the deep Jordan valley. The lowest dry land on earth is there, on the shore of the Dead Sea.",
+      "English Bibles put Joshua first among the history books. The Hebrew Bible puts it first in a group called the Former Prophets.",
+      "The writer points to an even older work, the Book of Jashar, as a source."
+    ],
+    "verses": [
+      "Joshua 24:26",
+      "Joshua 4:9",
+      "Joshua 10:13",
+      "Genesis 12:1-3"
+    ],
+    "esv": {
+      "title": "Introduction to Joshua",
+      "url": "https://www.esv.org/resources/esv-global-study-bible/introduction-to-joshua/"
+    }
+  },
+  "JDG": {
+    "group": "History",
+    "writer": "Unknown",
+    "writerNote": "The Bible never says who wrote it. Samuel is the traditional answer, but it may be by someone later who used older written sources.",
+    "date": "By King David’s time, about 1010–970 BC",
+    "dateNote": "The book knows of no capital or central temple in Jerusalem, which suggests an early date. It may have been finished later, during the exile in Babylon.",
+    "audience": "The people of Israel, probably in the time of their first kings",
+    "context": "After Joshua died, Israel had no king, and each judge led only a few tribes. Enemies such as the Philistines attacked from almost every side. The book was written to show what happened when the people left God for the gods of Canaan. It also argues that Israel needed a good king, and may support David’s rule over that of Saul.",
+    "trivia": [
+      "The book has 12 judges, six with long stories and six with short ones. They seem to stand for the 12 tribes of Israel.",
+      "The Hebrew word for “judge” means more than a person in a court. It also covers ruling and leading in war.",
+      "Adding up all the years in the book gives too many for this period. The likely reason is that some judges led different regions at the same time."
+    ],
+    "verses": [
+      "Judges 2:16-19",
+      "Judges 10:7",
+      "Judges 21:25"
+    ],
+    "esv": {
+      "title": "Introduction to Judges",
+      "url": "https://www.esv.org/resources/esv-global-study-bible/introduction-to-judges/"
+    }
+  },
+  "RUT": {
+    "group": "History",
+    "writer": "Unknown",
+    "writerNote": "The book doesn’t name its writer. One guess is someone close to King David, perhaps Samuel, Nathan, or Abiathar.",
+    "date": "After about 1010 BC",
+    "dateNote": "It ends with a family list that reaches David, so it was written after he became king. One view puts it close to David’s lifetime, before Solomon began to marry foreign women.",
+    "audience": "The people of Israel, perhaps in the time of King David",
+    "context": "The story shows the quiet, everyday side of the violent time of the judges, about 1100 BC. Most families lived from their own crops and animals, so a few dry years could mean hunger. Ruth, a foreigner from Moab, was the great-grandmother of David, who was on good terms with Moab. The book may have been written to explain this link and to show that Ruth belonged to Israel.",
+    "trivia": [
+      "In the book, a man takes off his shoe to give up his right to a piece of land. The shoe stood for that right.",
+      "The word used when Ruth “clung” to Naomi is the same one Genesis uses for marriage. It has the sense of being glued to something.",
+      "After she lost her husband and two sons, Naomi asked people to call her Mara, which means “bitter.”"
+    ],
+    "verses": [
+      "Ruth 1:1",
+      "Ruth 1:14",
+      "Ruth 4:7-8",
+      "Ruth 4:17-22"
+    ],
+    "esv": {
+      "title": "Introduction to Ruth",
+      "url": "https://www.esv.org/resources/esv-global-study-bible/introduction-to-ruth/"
+    }
+  },
+  "1SA": {
+    "group": "History",
+    "writer": "Unknown",
+    "writerNote": "The book is named after Samuel, who may have written parts of it, but it goes on after his death. The prophets Nathan and Gad may have added more.",
+    "date": "About 970–930 BC, or later",
+    "dateNote": "It speaks of “kings of Judah,” which points to a time after the kingdom split in about 930 BC. Others put it soon after David’s reign, or much later, around the time of the exile in Babylon.",
+    "audience": "The people of Israel under their kings, and later those in exile in Babylon",
+    "context": "Israel was a loose group of tribes, with enemies around it and quarrels inside. The judges who led it had brought only short times of safety, and the people wanted a king. The book explains how Israel came to have kings, first Saul and then David. It also makes clear that God would only accept a king who obeyed him.",
+    "trivia": [
+      "First and Second Samuel were one book in Hebrew, which was written without vowels. Greek does write vowels, so the translation was longer and was probably split to fit on two scrolls.",
+      "Samuel’s name is a play on Hebrew words for “heard of God.” His mother Hannah had prayed for a son after a long time without children.",
+      "In the Middle Ages, Latin Bibles called this book First Kings. Protestant reformers gave it today’s name in the 1500s."
+    ],
+    "verses": [
+      "1 Samuel 25:1",
+      "1 Chronicles 29:29",
+      "1 Samuel 27:6",
+      "1 Samuel 1:20"
+    ],
+    "esv": {
+      "title": "Introduction to 1–2 Samuel",
+      "url": "https://www.esv.org/resources/esv-global-study-bible/introduction-to-1-2-samuel/"
+    }
+  },
+  "2SA": {
+    "group": "History",
+    "writer": "Unknown",
+    "writerNote": "It is probably by the same person as First Samuel. Samuel had already died, so some suggest people from David’s time, such as Ahimaaz or Hushai.",
+    "date": "About 970–930 BC, or later",
+    "dateNote": "One view is that it was written soon after David’s reign ended in 971 BC. Another is that it was finished after the kingdom split in two in about 930 BC.",
+    "audience": "The people of Israel, living under the kings who followed David",
+    "context": "Under King Saul, people still thought of themselves as twelve tribes more than as one nation. David ruled only Judah for seven and a half years, and part of that time was civil war. Later he brought all the tribes together, and the danger from the Philistines mostly ended. The book was written to show that God chose David’s family to rule, and Jerusalem for the temple.",
+    "trivia": [
+      "Until 1993, David’s name had never been found in any ancient text outside the Bible. Then archaeologists in northern Israel found an old inscription that mentions the “house of David.”",
+      "Second Samuel tells of more murders and executions than any other book of the Bible.",
+      "Near the end of the book, David builds an altar in Jerusalem. The temple was later built on the same spot."
+    ],
+    "verses": [
+      "1 Samuel 25:1",
+      "2 Samuel 5:4-5",
+      "2 Samuel 7:16",
+      "2 Samuel 24:18-25"
+    ],
+    "esv": {
+      "title": "Introduction to 1–2 Samuel",
+      "url": "https://www.esv.org/resources/esv-global-study-bible/introduction-to-1-2-samuel/"
+    }
+  },
+  "1KI": {
+    "group": "History",
+    "writer": "Unknown",
+    "writerNote": "Old Jewish tradition names the prophet Jeremiah. The writer seems to have seen Jerusalem fall, and could use palace and temple records.",
+    "date": "After 586 BC, perhaps 561–539 BC",
+    "dateNote": "First and Second Kings were one work, which ends with events of about 561 BC. It doesn’t mention the return from Babylon, so it was probably finished before 539 BC.",
+    "audience": "The people of Judah who had been taken away to Babylon",
+    "context": "Babylon had destroyed Jerusalem and its temple in 586 BC, and people asked if God was really in control. The writer looked back for the reasons, starting with Solomon, who ruled when Egypt and Assyria were weak. After Solomon died in 931 BC, his rich kingdom split into Israel in the north and Judah in the south. The book blames these disasters on the worship of other gods.",
+    "trivia": [
+      "The writer names three older books as sources. One was called the Book of the Acts of Solomon.",
+      "In power and wealth, Omri was one of the greatest kings of the north. The book gives him only eight verses.",
+      "King Ahab joined other kings to fight Assyria at the Battle of Qarqar in 853 BC. They stopped its army for a time."
+    ],
+    "verses": [
+      "1 Kings 11:41",
+      "1 Kings 16:21-28",
+      "1 Kings 11:9-13",
+      "2 Kings 25:27-30"
+    ],
+    "esv": {
+      "title": "Introduction to 1–2 Kings",
+      "url": "https://www.esv.org/resources/esv-global-study-bible/introduction-to-1-2-kings/"
+    }
+  },
+  "2KI": {
+    "group": "History",
+    "writer": "Unknown",
+    "writerNote": "First and Second Kings don’t name their writer, though Jewish tradition says it was the prophet Jeremiah. The writer may have seen some of the events that led to Jerusalem’s fall.",
+    "date": "After 586 BC, perhaps 561–539 BC",
+    "dateNote": "The last event in it dates to about 561 BC, and it says nothing about the later return from Babylon. Some think most of it was written soon after 586 BC and the ending was added later.",
+    "audience": "The people of Judah living in exile in Babylon",
+    "context": "In 586 BC Babylon destroyed Jerusalem and its temple, and Judah’s royal family almost came to an end. People asked whether God had lost control of history. The book answers that God was punishing the nation and its kings for their sins. It also offers hope, because the royal family had not died out.",
+    "trivia": [
+      "In 841 BC the thrones of both kingdoms, Israel and Judah, were taken by force. Jehu killed two kings, and Athaliah ruled Judah for six years.",
+      "A long section about King Hezekiah appears again in the book of Isaiah, in almost exactly the same words.",
+      "Israel, the northern kingdom, had five kings in its last 30 years, from 752 to 722 BC."
+    ],
+    "verses": [
+      "2 Kings 9:21-27",
+      "2 Kings 17:7-23",
+      "2 Kings 25:27-30",
+      "Isaiah 36:1"
+    ],
+    "esv": {
+      "title": "Introduction to 1–2 Kings",
+      "url": "https://www.esv.org/resources/esv-global-study-bible/introduction-to-1-2-kings/"
+    }
+  },
+  "1CH": {
+    "group": "History",
+    "writer": "Unknown, traditionally Ezra",
+    "writerNote": "The book gives no name, so the writer is simply called “the Chronicler.” He was probably a priest or another temple worker who could use the temple’s records.",
+    "date": "About 400 BC",
+    "dateNote": "Its list of David’s family runs down to about 400 BC. It also contains a Persian word, which fits the time when Persia ruled Judea.",
+    "audience": "Jews in and around Jerusalem after the exile in Babylon",
+    "context": "The Jews were back from Babylon and had rebuilt the temple, but they were poor and their neighbors disliked them. Judea was a small part of the Persian Empire and had no king of its own. People asked what God’s promises to David still meant. The writer traced their story from Adam to David to show that they were still God’s people.",
+    "trivia": [
+      "Its Hebrew title means “the events of the days.” The old Greek translation called it “the left-over things.”",
+      "Nearly half of the book, 14 of its 29 chapters, is mostly lists of names.",
+      "The two books of Chronicles name King David more than 250 times."
+    ],
+    "verses": [
+      "1 Chronicles 1:1",
+      "1 Chronicles 3:17-24",
+      "1 Chronicles 17:10-14",
+      "1 Chronicles 29:7"
+    ],
+    "esv": {
+      "title": "Introduction to 1–2 Chronicles",
+      "url": "https://www.esv.org/resources/esv-global-study-bible/introduction-to-1-2-chronicles/"
+    }
+  },
+  "2CH": {
+    "group": "History",
+    "writer": "Unknown, traditionally Ezra",
+    "writerNote": "First and Second Chronicles are a single book in the Hebrew Bible. Many scholars support the old tradition that Ezra wrote it, but others don’t.",
+    "date": "About 400 BC",
+    "dateNote": "It ends with King Cyrus letting the Jews go home in 538 BC, so it can’t be older than that. It has no Greek words, which fits the years of Persian rule, before 331 BC.",
+    "audience": "Jews under Persian rule who already knew the older books of Samuel and Kings",
+    "context": "Babylon had conquered Judah about two centuries earlier. The Jews were home again, but their future was uncertain and no descendant of David was king. The writer retold the story of Judah’s kings to explain why the kingdom had fallen. He also showed that God helps people who turn back to him, which gave his readers hope.",
+    "trivia": [
+      "Writing found in the Siloam Tunnel describes a water project of King Hezekiah, one of the kings in this book.",
+      "In the Hebrew Bible, Chronicles comes last. Its final two verses nearly match the first three verses of Ezra.",
+      "Wicked King Manasseh was exiled, turned back to God, and came home. Chronicles tells this, but Kings leaves it out."
+    ],
+    "verses": [
+      "2 Chronicles 7:14",
+      "2 Chronicles 32:30",
+      "2 Chronicles 33:11-13",
+      "2 Chronicles 36:22-23"
+    ],
+    "esv": {
+      "title": "Introduction to 1–2 Chronicles",
+      "url": "https://www.esv.org/resources/esv-global-study-bible/introduction-to-1-2-chronicles/"
+    }
+  },
+  "EZR": {
+    "group": "History",
+    "writer": "Traditionally Ezra, a priest and teacher",
+    "writerNote": "Part of the book is in Ezra’s own words, with “I” and “me.” He may have put the whole book together, or a historian may have done it later.",
+    "date": "Probably in the 400s BC",
+    "dateNote": "Parts of its language closely match Jewish texts from Egypt written in the 400s BC. Ezra is usually said to have reached Jerusalem in 458 BC, but some scholars put him later.",
+    "audience": "Jews who had come home to Judah after the exile in Babylon",
+    "context": "Persia conquered Babylon in 539 BC, and King Cyrus soon let the Jews go home. Other peoples had settled in the land by then, and they opposed the returning Jews. The Jews had to rebuild their temple and learn again to live by the law of Moses. The book was written to encourage them, and to warn them not to turn to other gods again.",
+    "trivia": [
+      "Ezra himself doesn’t appear until chapter 7. The first six chapters end in 515 BC, more than 50 years before he comes to Jerusalem.",
+      "Two sections aren’t in Hebrew but in Aramaic, the language shared across the Persian Empire. They include six official documents, mostly letters to or from Persian kings.",
+      "Only small pieces of this book, from around chapters 4 and 5, have turned up among the Dead Sea Scrolls."
+    ],
+    "verses": [
+      "Ezra 1:1-4",
+      "Ezra 4:1-5",
+      "Ezra 7:6-10",
+      "Ezra 7:27-28"
+    ],
+    "esv": {
+      "title": "Introduction to Ezra",
+      "url": "https://www.esv.org/resources/esv-global-study-bible/introduction-to-ezra/"
+    }
+  },
+  "NEH": {
+    "group": "History",
+    "writer": "Traditionally Ezra, using Nehemiah’s records",
+    "writerNote": "The book doesn’t name its writer. Much of it is Nehemiah’s own account, and many scholars think one person wrote both Ezra and Nehemiah.",
+    "date": "After about 432 BC",
+    "dateNote": "Its events run from 445 BC until some time after 432 BC, so it was finished later than that. Scholars have argued about which man reached Jerusalem first, Ezra or Nehemiah.",
+    "audience": "The same people as the book of Ezra, Jews who had resettled in Judea",
+    "context": "Jews had been coming home from Babylon since 538 BC, but Jerusalem’s walls still lay in ruins. The people were discouraged, and enemies around them didn’t want them there. They had no country of their own, and their faith was all they had left. The book shows how God protected them, and calls them to worship him and keep his law.",
+    "trivia": [
+      "The people rebuilt Jerusalem’s walls in only 52 days.",
+      "Writings from the 400s BC, found on an island in the Nile, name Nehemiah’s enemy Sanballat as governor of Samaria.",
+      "Ezra and Nehemiah were once a single book. The oldest Hebrew copy that separates them was made in AD 1448."
+    ],
+    "verses": [
+      "Nehemiah 1:1-3",
+      "Nehemiah 2:10",
+      "Nehemiah 6:15",
+      "Nehemiah 13:6-7"
+    ],
+    "esv": {
+      "title": "Introduction to Nehemiah",
+      "url": "https://www.esv.org/resources/esv-global-study-bible/introduction-to-nehemiah/"
+    }
+  },
+  "EST": {
+    "group": "History",
+    "writer": "Unknown",
+    "writerNote": "The writer knew life at the Persian court well. Some in the early church suggested Ezra, and others Mordecai, Esther’s cousin, who writes down events in the story.",
+    "date": "About 460–331 BC",
+    "dateNote": "It has many Persian words and no sign of Greek influence, so it probably comes from before Alexander the Great. Many scholars today prefer a later date.",
+    "audience": "The Jewish people, including all later generations",
+    "context": "The story takes place under King Xerxes of Persia, who ruled from 486 to about 465 BC. Some Jews had gone home to Judea, but many families, like Esther’s, had stayed behind. They were a minority whom others distrusted and sometimes threatened. The book was written to explain how the feast of Purim began, after a plot to kill the Jews failed.",
+    "trivia": [
+      "God is never mentioned in the Hebrew text. An old Greek version has 107 extra verses, and these additions name him many times.",
+      "The name Purim probably comes from an Assyrian word for a small stone, thrown to decide things by chance.",
+      "An ancient carving shows King Darius on his throne. Standing behind him is his son Xerxes, the king in this book."
+    ],
+    "verses": [
+      "Esther 1:1",
+      "Esther 2:5-7",
+      "Esther 9:20",
+      "Esther 9:26-28"
+    ],
+    "esv": {
+      "title": "Introduction to Esther",
+      "url": "https://www.esv.org/resources/esv-global-study-bible/introduction-to-esther/"
+    }
+  },
+  "JOB": {
+    "group": "Poetry and wisdom",
+    "writer": "Unknown, probably an Israelite",
+    "writerNote": "The writer was skilled with proverbs and knew a lot about nature and other cultures. Some scholars think the book brings together the work of several people.",
+    "date": "Uncertain",
+    "dateNote": "Most modern scholars suggest about the 400s BC, after the exile in Babylon. Others prefer the time of Israel’s kings, and some an even earlier one.",
+    "audience": "People who ask how God can be good in a world so full of suffering",
+    "context": "The story is set around 2000 BC, in the time of Abraham, before Israel was a nation. Job’s friends stand for the belief that all trouble is a punishment for doing wrong. The writer shows that this is too simple, because Job suffers without being guilty. The book never explains suffering, but it shows that people can stay faithful without knowing the reason.",
+    "trivia": [
+      "An old Babylonian work has the same pattern as Job. A suffering man complains, and his friends answer by scolding him.",
+      "If part of the book was written in Job’s own time, it may be the oldest writing in the Bible.",
+      "The money in the story is called kesitah, a kind used in the days of Abraham, Isaac, and Jacob."
+    ],
+    "verses": [
+      "Job 1:1-3",
+      "Job 4:7-9",
+      "Job 42:7",
+      "Job 42:11"
+    ],
+    "esv": {
+      "title": "Introduction to Job",
+      "url": "https://www.esv.org/resources/esv-global-study-bible/introduction-to-job/"
+    }
+  },
+  "PSA": {
+    "group": "Poetry and wisdom",
+    "writer": "David and many others",
+    "writerNote": "The titles link 73 of the 150 psalms to David, and others to Asaph, Korah’s family, Solomon, and Moses. “Of David” can also mean “for David,” so some may not be his own.",
+    "date": "Over about 1,000 years",
+    "dateNote": "Many psalms come from the time of Israel’s kings. The collection was finished after the exile in Babylon, and before its translation into Greek around 200 BC.",
+    "audience": "The people of Israel, for singing and praying in worship",
+    "context": "These songs come from many periods of Israel’s history, and worship at the temple helped to bring them together. Some were sung at Passover, others on the way to festivals in Jerusalem. During the exile in Babylon God’s promises to David seemed to have failed, and several psalms wrestle with this. Editors later joined five collections into one book, which was meant to teach people how to live.",
+    "trivia": [
+      "The word Selah appears 71 times. It is probably a note for musicians or readers, but nobody knows exactly what it means.",
+      "Some psalms have odd notes at the top, such as “Lilies” or “The Hind of the Dawn.” These may be the names of tunes.",
+      "The Hebrew title means “praises,” yet up to a third of the psalms are sad prayers asking God for help."
+    ],
+    "verses": [
+      "Psalm 72:20",
+      "Psalm 89:49",
+      "Psalm 90:1",
+      "Psalm 137:1"
+    ],
+    "esv": {
+      "title": "Introduction to The Psalms",
+      "url": "https://www.esv.org/resources/esv-global-study-bible/introduction-to-the-psalms/"
+    }
+  },
+  "PRO": {
+    "group": "Poetry and wisdom",
+    "writer": "Solomon and other wise teachers",
+    "writerNote": "The book names Solomon, a group called “the wise,” Agur, and Lemuel. Scholars don’t agree on whether Solomon wrote the first nine chapters.",
+    "date": "About 970–700 BC",
+    "dateNote": "It was begun under Solomon, who ruled from about 970 to 930 BC. King Hezekiah’s men added to it about 200 years later, and it was finished around 700 BC or after.",
+    "audience": "A young man starting out in life, and anyone else who wants to be wise",
+    "context": "Israel’s neighbors collected wise sayings to teach the young how to live well. Schools in Egypt and Babylon seem to have used such collections. Israel had its own, with sayings about the royal court, family life, farming, and trade. The goal was to teach wisdom for everyday life, based on deep respect for God.",
+    "trivia": [
+      "One section has as many as 30 links with an Egyptian book called Amenemope. Most scholars think Proverbs borrowed from it, but some think the opposite.",
+      "The last poem, about an excellent wife, follows the order of the Hebrew alphabet.",
+      "Two of the writers, Agur and Lemuel, weren’t Israelites. Agur probably came from the north of Arabia."
+    ],
+    "verses": [
+      "Proverbs 1:1-7",
+      "Proverbs 22:17",
+      "Proverbs 25:1",
+      "Proverbs 30:1"
+    ],
+    "esv": {
+      "title": "Introduction to Proverbs",
+      "url": "https://www.esv.org/resources/esv-global-study-bible/introduction-to-proverbs/"
+    }
+  },
+  "ECC": {
+    "group": "Poetry and wisdom",
+    "writer": "“The Teacher,” perhaps King Solomon",
+    "writerNote": "The Teacher is called a king and a son of David, which points to Solomon. Some scholars think a later writer spoke in Solomon’s role to present his own ideas.",
+    "date": "About 940 BC, or centuries later",
+    "dateNote": "If Solomon wrote it, it probably comes from his last years as king. Others date it to the 400s or 200s BC, partly because of its unusual Hebrew.",
+    "audience": "Leaders and ordinary people in Israel, perhaps at a public gathering",
+    "context": "If Solomon is the speaker, Israel was enjoying years of peace, wealth, and culture. Even so, the Teacher saw injustice, frustrating work, and death. He asks whether anything in life has lasting meaning. The book shows that life without God is empty, but that people can enjoy his gifts.",
+    "trivia": [
+      "The Hebrew word often translated “meaningless” is hebel, which is the word for “vapor.”",
+      "Pieces of the book from the 100s BC were found at Qumran, near the Dead Sea.",
+      "The title Ecclesiastes comes from a Greek word for an assembly. The Hebrew name, Qoheleth, means someone who gathers people together."
+    ],
+    "verses": [
+      "Ecclesiastes 1:1-2",
+      "Ecclesiastes 1:12",
+      "Ecclesiastes 5:18-20",
+      "Ecclesiastes 12:9-14"
+    ],
+    "esv": {
+      "title": "Introduction to Ecclesiastes",
+      "url": "https://www.esv.org/resources/esv-global-study-bible/introduction-to-ecclesiastes/"
+    }
+  },
+  "SNG": {
+    "group": "Poetry and wisdom",
+    "writer": "Unknown, traditionally Solomon",
+    "writerNote": "The first line can mean that Solomon wrote it, or that it was written for him. Some scholars think he wrote only part of it, or none.",
+    "date": "About 960–931 BC, or later",
+    "dateNote": "The early date fits Solomon’s time. Others think the poems come from different times and were collected not long before the kingdom ended in 586 BC.",
+    "audience": "The people of ancient Israel, as poems about love and marriage",
+    "context": "Other ancient nations, above all Egypt, had similar songs in which lovers praised each other. The writer apparently wanted to celebrate the love of a man and a woman as God’s good gift. For many centuries, most Jews and Christians read it as a picture of God and his people. Since the 1800s more and more readers have taken it simply as love poetry.",
+    "trivia": [
+      "The title “Song of Songs” means “the best song of all.”",
+      "The young man compares the woman to one of Pharaoh’s horses, and her hair to a flock of goats. He means it as high praise.",
+      "About AD 100, the Jewish teacher Aqiba warned against singing it like a common song at feasts. He said people who did so would have no place in the life to come."
+    ],
+    "verses": [
+      "Song of Songs 1:1",
+      "Song of Songs 1:9",
+      "Song of Songs 4:1",
+      "Song of Songs 8:11-12"
+    ],
+    "esv": {
+      "title": "Introduction to The Song of Solomon",
+      "url": "https://www.esv.org/resources/esv-global-study-bible/introduction-to-the-song-of-solomon/"
+    }
+  },
+  "ISA": {
+    "group": "Major prophets",
+    "writer": "Isaiah, a prophet in Jerusalem",
+    "writerNote": "Jesus and the New Testament writers quote the book as Isaiah’s words. Many scholars think that unknown authors wrote chapters 40–66 much later, in connection with the exile in Babylon.",
+    "date": "About 740–681 BC, parts maybe later",
+    "dateNote": "Isaiah was called to be a prophet in the year King Uzziah died. The book also reports the death of the Assyrian king Sennacherib in 681 BC, but it gives few other dates.",
+    "audience": "The people of Judah, first in Isaiah’s time, then during and after the exile in Babylon",
+    "context": "Assyria was a growing empire, and small countries like Judah stood in its way. While Judah’s kings switched between pleasing and resisting it, Isaiah told them to trust God instead of other nations. Assyria conquered the northern kingdom of Israel in 722 BC and invaded Judah in 701 BC, but Jerusalem survived. The later chapters bring hope to the defeated people in exile in Babylon.",
+    "trivia": [
+      "The name Isaiah means “the Lord saves.” His sons’ names were signs for the nation, and one of them was called Maher-shalal-hash-baz.",
+      "The book calls God “the Holy One of Israel” 26 times. All the other Old Testament books together use this title fewer than ten times.",
+      "The book names Cyrus, the king of Persia who defeated Babylon in 539 BC and freed the Jews. That was long after Isaiah’s lifetime."
+    ],
+    "verses": [
+      "Isaiah 6:1",
+      "Isaiah 8:3",
+      "Isaiah 37:38",
+      "Isaiah 44:28"
+    ],
+    "esv": {
+      "title": "Introduction to Isaiah",
+      "url": "https://www.esv.org/resources/esv-global-study-bible/introduction-to-isaiah/"
+    }
+  },
+  "JER": {
+    "group": "Major prophets",
+    "writer": "Jeremiah, with his secretary Baruch",
+    "writerNote": "Jeremiah spoke his messages aloud, and Baruch wrote them on a scroll. Few people doubt that most of the book is his, but some parts are debated, above all chapter 52.",
+    "date": "About 627–580 BC",
+    "dateNote": "Jeremiah became a prophet in about 627 BC, and the first scroll was written in 605 BC. More was added later, until about 586 BC in one view and 580 BC in another.",
+    "audience": "The kings and people of Judah, and later also the Jews in Babylon and Egypt",
+    "context": "Assyria was losing power, and Babylon was becoming the new great empire. King Josiah had ordered Judah’s idols to be destroyed, but idol worship returned after his death in 609 BC. Few listened when Jeremiah warned of disaster, and Babylon destroyed Jerusalem in 586 BC. The book is Jeremiah and Baruch’s record of those hard times and of God’s message.",
+    "trivia": [
+      "King Jehoiakim destroyed the first scroll of Jeremiah’s messages. Jeremiah and Baruch wrote everything again and added much more.",
+      "The old Greek version of Jeremiah is over 2,000 words shorter than the Hebrew, and parts are in another order. The Dead Sea Scrolls include both versions.",
+      "Jeremiah preached for more than 40 years, but he seems to have won over only two people. They were Baruch and Ebed-melech, an Ethiopian who served the king."
+    ],
+    "verses": [
+      "Jeremiah 1:1-3",
+      "Jeremiah 36:32",
+      "Jeremiah 39:15-18",
+      "Jeremiah 43:5-7"
+    ],
+    "esv": {
+      "title": "Introduction to Jeremiah",
+      "url": "https://www.esv.org/resources/esv-global-study-bible/introduction-to-jeremiah/"
+    }
+  },
+  "LAM": {
+    "group": "Major prophets",
+    "writer": "Unknown, traditionally Jeremiah",
+    "writerNote": "Tradition points to Jeremiah, who also wrote songs of mourning for King Josiah. Many scholars doubt it, because the book names no writer and its style differs from the book of Jeremiah.",
+    "date": "Probably soon after 586 BC",
+    "dateNote": "The writer describes the fall of Jerusalem like an eyewitness. A date as late as 516 BC is possible, and some scholars think of a much later writer.",
+    "audience": "Jews mourning the loss of Jerusalem, probably for use in their worship services",
+    "context": "After surrounding Jerusalem for many months, the army of Babylon took the city and destroyed the temple. Many people were taken to Babylon, and only a few stayed behind. God had chosen this city to reveal himself, so its fall made many doubt his promises. The poems gave them words for their grief and pointed to hope in God’s mercy.",
+    "trivia": [
+      "In Hebrew, the first four poems follow the alphabet: each new part starts with the next of the 22 letters. The last poem has 22 verses but not this pattern.",
+      "The Lachish letters, which are not part of the Bible, also tell of Babylon’s attack. In one, a soldier writes that he cannot see the signals from the city of Azekah.",
+      "In later times, the book was read and sung every year to remember the destruction of the temple."
+    ],
+    "verses": [
+      "2 Chronicles 35:25",
+      "Lamentations 2:11",
+      "Lamentations 3:22-23",
+      "Jeremiah 34:7"
+    ],
+    "esv": {
+      "title": "Introduction to Lamentations",
+      "url": "https://www.esv.org/resources/esv-global-study-bible/introduction-to-lamentations/"
+    }
+  },
+  "EZK": {
+    "group": "Major prophets",
+    "writer": "Ezekiel, a priest taken to Babylon",
+    "writerNote": "The opening verses present the book as Ezekiel’s own words. It says he lived in Babylon, but many scholars think he taught in Judah until Jerusalem fell.",
+    "date": "About 593–571 BC",
+    "dateNote": "Its earliest dated message comes from the summer of 593 BC, and its latest from April 571 BC. The book was probably finished soon after that.",
+    "audience": "Mainly the people of Judah living in exile in Babylon, but also those still at home",
+    "context": "In 597 BC, Babylon took King Jehoiachin, Ezekiel, and thousands of others away from Jerusalem. They were sure that the city could not fall, and false prophets promised them peace. Ezekiel had to explain that God would judge Jerusalem for its sins, and it was destroyed in 586 BC. Then he gave new hope to people who felt that God had left them.",
+    "trivia": [
+      "Ezekiel and Jeremiah were prophets at the same time, one in Babylon and one in Jerusalem. Neither book mentions the other prophet.",
+      "The first verse speaks of “the thirtieth year.” If that is Ezekiel’s age, he was about 50 when he had his last vision.",
+      "The people had lost trust in prophets. They even had a saying that the days go by and visions come to nothing."
+    ],
+    "verses": [
+      "Ezekiel 1:1-3",
+      "Ezekiel 12:22",
+      "Ezekiel 33:21",
+      "2 Kings 24:14-16"
+    ],
+    "esv": {
+      "title": "Introduction to Ezekiel",
+      "url": "https://www.esv.org/resources/esv-global-study-bible/introduction-to-ezekiel/"
+    }
+  },
+  "DAN": {
+    "group": "Major prophets",
+    "writer": "Traditionally Daniel, an exile in Babylon",
+    "writerNote": "Jewish and Christian tradition says that Daniel wrote the whole book, but some scholars argue for a later writer. Daniel speaks as “I” in the visions, but chapters 1–6 talk about him as “he.”",
+    "date": "Late 500s BC or about 165 BC",
+    "dateNote": "If Daniel is the writer, the book is from the late 500s BC. Other scholars say about 165 BC, mainly because chapter 11 describes events up to that time in such detail.",
+    "audience": "The Jewish people, who were suffering and needed new hope",
+    "context": "The stories are set in Babylon from 605 BC, when Daniel and other young men were taken there. Babylon destroyed Jerusalem in 586 BC, and it seemed that the Jews might disappear as a people. Daniel stayed loyal to God while he served foreign kings, and he outlived the empire of Babylon. The book was written to show that God rules over all empires, even when his people suffer.",
+    "trivia": [
+      "The name Daniel means “God is my judge.” In Babylon he was called Belteshazzar, which may ask the god Bel to protect his life.",
+      "The book was written in two languages, Hebrew and Aramaic. The Aramaic part has about 19 words from Persian and three from Greek.",
+      "The old Greek and Latin Bibles have three extra passages in Daniel. Catholic and Orthodox Bibles include them, but Protestant Bibles do not."
+    ],
+    "verses": [
+      "Daniel 1:1-7",
+      "Daniel 2:4",
+      "Daniel 7:1-2",
+      "Daniel 10:1"
+    ],
+    "esv": {
+      "title": "Introduction to Daniel",
+      "url": "https://www.esv.org/resources/esv-global-study-bible/introduction-to-daniel/"
+    }
+  },
+  "HOS": {
+    "group": "Minor prophets",
+    "writer": "Hosea, a prophet in the kingdom of Israel",
+    "writerNote": "Nothing is known about Hosea outside this book. He or his followers probably wrote it down later, and the parts about Judah and future blessings are debated.",
+    "date": "Late 700s BC",
+    "dateNote": "Hosea began to preach around 760 or 753 BC, near the end of King Jeroboam II’s reign. His messages were probably collected around the time when Israel fell to Assyria, or later.",
+    "audience": "The people of the northern kingdom of Israel, which the book also calls Ephraim",
+    "context": "Under King Jeroboam II some people in Israel grew rich, but many others stayed poor. After he died, the country fell into chaos, and people turned even more to other gods, such as Baal. Hosea used his own marriage to an unfaithful wife as a picture of God and Israel. He warned Israel to come back to God, but in 722 BC Assyria destroyed the kingdom.",
+    "trivia": [
+      "After Jeroboam II, Israel had six kings in about 30 years. Four of them were murdered, and only one died naturally.",
+      "Hosea’s children had names with a message for Israel. Lo-ruhamah means “not pitied,” and Lo-ammi means “not my people.”",
+      "God speaks as “I” almost a hundred times in this book."
+    ],
+    "verses": [
+      "Hosea 1:1",
+      "Hosea 1:2-9",
+      "2 Kings 15:8-30",
+      "2 Kings 17:6"
+    ],
+    "esv": {
+      "title": "Introduction to Hosea",
+      "url": "https://www.esv.org/resources/esv-global-study-bible/introduction-to-hosea/"
+    }
+  },
+  "JOL": {
+    "group": "Minor prophets",
+    "writer": "Joel, son of Pethuel",
+    "writerNote": "The first verse names Joel and his father, and the Bible says nothing more about him. He was probably from Jerusalem and close to the temple priests.",
+    "date": "Uncertain, perhaps after 538 BC",
+    "dateNote": "Joel names no king, so suggested dates range from the 800s to about 400 BC. Most scholars place him after the exile in Babylon, when the Jews had begun to return home.",
+    "audience": "The people of Judah and Jerusalem, during a national disaster",
+    "context": "Huge swarms of insects called locusts had eaten the crops, vines, and fruit trees of Judah. There was also a drought, so people and animals went hungry and nothing was left for temple offerings. Joel called everyone to turn back to God, because God is merciful. He also spoke of a day when God would judge the nations and give his Spirit to young and old.",
+    "trivia": [
+      "Joel was a common name. The Old Testament mentions 13 different people called Joel.",
+      "The end of Joel and the start of Amos share some of the same words. This may be why the two books stand side by side.",
+      "Joel mentions the Greeks but never Israel’s great enemies Assyria and Babylon. Scholars use this as a clue to the book’s date."
+    ],
+    "verses": [
+      "Joel 1:1-4",
+      "Joel 3:6",
+      "Joel 3:16",
+      "Amos 1:2"
+    ],
+    "esv": {
+      "title": "Introduction to Joel",
+      "url": "https://www.esv.org/resources/esv-global-study-bible/introduction-to-joel/"
+    }
+  },
+  "AMO": {
+    "group": "Minor prophets",
+    "writer": "Amos, a farmer from Tekoa in Judah",
+    "writerNote": "The many “I” passages suggest that Amos himself wrote down much of the book. But some think that his words were passed on by mouth for a long time first.",
+    "date": "About 760–750 BC",
+    "dateNote": "Amos preached while Uzziah was king of Judah and Jeroboam II was king of Israel. Some say about 760 BC, others shortly before Jeroboam died in 753 BC.",
+    "audience": "The northern kingdom of Israel, above all its rich and powerful people",
+    "context": "Assyria was weak for a time, so Israel enjoyed peace and growing wealth. The rich became richer while the poor were treated cruelly, and many people also worshiped other gods. Amos traveled from Judah to Bethel, a royal place of worship in Israel, to speak against this. He warned that God would judge Israel, and in 722 BC Assyria conquered the kingdom.",
+    "trivia": [
+      "The first verse dates the message to “two years before the earthquake.” At Hazor, archaeologists seem to have found signs of an earthquake from about 760 BC.",
+      "The Hebrew word for shepherd in the first verse is used for only one other person, King Mesha of Moab. So Amos probably owned his sheep and wasn’t a hired shepherd.",
+      "Dr. Martin Luther King Jr. used the words of Amos in his preaching during the American civil rights movement."
+    ],
+    "verses": [
+      "Amos 1:1",
+      "Amos 5:11",
+      "Amos 7:14-15",
+      "2 Kings 3:4"
+    ],
+    "esv": {
+      "title": "Introduction to Amos",
+      "url": "https://www.esv.org/resources/esv-global-study-bible/introduction-to-amos/"
+    }
+  },
+  "OBA": {
+    "group": "Minor prophets",
+    "writer": "Obadiah, a prophet, probably from Judah",
+    "writerNote": "Almost nothing is known about him, not even his father’s name. The book’s deep concern for Judah suggests that this was his home.",
+    "date": "About 586 BC or soon after",
+    "dateNote": "It was probably written between the fall of Jerusalem in 586 BC and the fall of Edom in 553 BC. Another view puts the vision just before 586 BC.",
+    "audience": "The defeated people of Judah, with a warning to their neighbor Edom",
+    "context": "The people of Edom came from Esau, Jacob’s brother, so they were relatives of Judah. When Babylon attacked Jerusalem, Edom should have helped its neighbor. Instead, it was glad, took people’s property, and handed over those who tried to escape. Obadiah’s answer was that God would punish Edom and restore his own people.",
+    "trivia": [
+      "Obadiah is the shortest book in the Old Testament, with only 21 verses.",
+      "The name Obadiah means “servant of the Lord.” Several people in the Old Testament have it, including the man in charge of King Ahab’s palace.",
+      "Edom was later known by the Greek name Idumea. Herod the Great, who became king of the Jews, came from there."
+    ],
+    "verses": [
+      "Obadiah 1:1",
+      "Obadiah 1:10-14",
+      "Genesis 25:30",
+      "1 Kings 18:3"
+    ],
+    "esv": {
+      "title": "Introduction to Obadiah",
+      "url": "https://www.esv.org/resources/esv-global-study-bible/introduction-to-obadiah/"
+    }
+  },
+  "JON": {
+    "group": "Minor prophets",
+    "writer": "Unknown, traditionally Jonah",
+    "writerNote": "The book doesn’t say who wrote it. Tradition names Jonah himself, but it may also have been someone close to him or a later writer.",
+    "date": "The 700s BC or much later",
+    "dateNote": "Jonah lived under King Jeroboam II, who ruled Israel until 753 BC. Others date the book between the fall of Nineveh in 612 BC and the years after the exile in Babylon.",
+    "audience": "The people of Israel, who saw Assyria as their enemy",
+    "context": "In Jonah’s time, Nineveh was a key city of Assyria, an empire that had threatened Israel but was now weak. Israel was growing, and national pride was strong. The book was written to teach that God’s mercy was for other nations too, even for Israel’s enemies. Scholars disagree on whether it is a historical account or a teaching story.",
+    "trivia": [
+      "The book never mentions a whale. It only says that “a great fish” swallowed Jonah.",
+      "Between 765 and 759 BC, Nineveh had two serious plagues and a total eclipse of the sun. This may have made its people ready to listen to Jonah.",
+      "The story has seven parts. The first three mirror the next three, and the seventh stands alone as the high point."
+    ],
+    "verses": [
+      "2 Kings 14:25",
+      "Jonah 1:1-2",
+      "Jonah 1:17",
+      "Jonah 4:10-11"
+    ],
+    "esv": {
+      "title": "Introduction to Jonah",
+      "url": "https://www.esv.org/resources/esv-global-study-bible/introduction-to-jonah/"
+    }
+  },
+  "MIC": {
+    "group": "Minor prophets",
+    "writer": "Micah, a prophet from Moresheth",
+    "writerNote": "The first verse names Micah and his home town. Some think that a later editor finished the book after the exile in Babylon, because parts speak of a return.",
+    "date": "Late 700s BC",
+    "dateNote": "Micah preached under three kings of Judah: Jotham, Ahaz, and Hezekiah. Some messages probably came before Samaria fell in 722 BC, while another fits the Assyrian attack of 701 BC.",
+    "audience": "The people of Israel and Judah, above all in the capitals Samaria and Jerusalem",
+    "context": "Trade and cities were growing in Israel and Judah, and a new rich class used its power against the poor. Leaders, priests, and prophets were corrupt too. At the same time, Assyria was building an empire and took control of small states like these. Micah brought God’s charges like a case in court, but he also promised forgiveness and a new start.",
+    "trivia": [
+      "Micah names 12 towns in the path of an enemy army. He uses wordplay on almost every name to show what will happen to each town.",
+      "The book never calls Micah a prophet. Outside it, the Old Testament mentions him only once, when Jeremiah’s book recalls his warning about Jerusalem.",
+      "Micah and Isaiah preached at about the same time. A passage about the nations coming to Jerusalem is very similar in both books."
+    ],
+    "verses": [
+      "Micah 1:10-15",
+      "Micah 4:1-3",
+      "Isaiah 2:2-4",
+      "Jeremiah 26:18"
+    ],
+    "esv": {
+      "title": "Introduction to Micah",
+      "url": "https://www.esv.org/resources/esv-global-study-bible/introduction-to-micah/"
+    }
+  },
+  "NAM": {
+    "group": "Minor prophets",
+    "writer": "Nahum, a prophet",
+    "writerNote": "Nothing is known about Nahum outside this book. It calls him an Elkoshite, which probably means that he came from a town called Elkosh, perhaps in Judah.",
+    "date": "About 663–612 BC",
+    "dateNote": "In the book, the city of Thebes in Egypt has already fallen, which happened about 663 BC. Nineveh’s fall in 612 BC is still to come, but some scholars date the book later.",
+    "audience": "The people of Judah, who lived under the threat of Assyria",
+    "context": "The Assyrian empire, with its capital at Nineveh, was the great power of the region. It had conquered the northern kingdom of Israel in 722 BC, and now it threatened Judah. It had even taken Judah’s king Manasseh away as a prisoner. Nahum announced the end of Nineveh to warn the oppressors and to comfort Judah.",
+    "trivia": [
+      "This book is like a sequel to Jonah. Nineveh listened to Jonah, changed its ways, and was spared, but the change did not last.",
+      "Nahum said that Nineveh would burn. When Henry Layard dug there in the 1800s, he found that a great fire had destroyed the city.",
+      "A palace dug up at Nineveh had 71 rooms decorated with works of art. It had been buried for thousands of years."
+    ],
+    "verses": [
+      "Nahum 1:1",
+      "Nahum 3:8-10",
+      "Nahum 3:13-15",
+      "2 Chronicles 33:10-11"
+    ],
+    "esv": {
+      "title": "Introduction to Nahum",
+      "url": "https://www.esv.org/resources/esv-global-study-bible/introduction-to-nahum/"
+    }
+  },
+  "HAB": {
+    "group": "Minor prophets",
+    "writer": "Habakkuk, a prophet of Judah",
+    "writerNote": "The book calls him a prophet, and little else is known about him. Notes about music in the last chapter suggest that he may have helped with the music in the temple.",
+    "date": "About 645–605 BC",
+    "dateNote": "The book expects an attack by the Babylonians, who first invaded Judah in 605 BC. Scholars place it in the time of King Manasseh, King Josiah, or King Jehoiakim.",
+    "audience": "Faithful people in Judah who wondered what God was doing",
+    "context": "Judah was full of violence, and its courts were unfair. At the same time, the Assyrian empire was losing its power and Babylon was taking its place. Habakkuk asked God why evil went unpunished, and then why an even more wicked nation should punish Judah. The book was written to show how a godly person should look at evil in the world.",
+    "trivia": [
+      "Unlike most books of the prophets, this one never speaks to the people of Judah directly. It is a conversation between Habakkuk and God.",
+      "One line about living by faith is quoted three times in the New Testament, in Romans, Galatians, and Hebrews.",
+      "Habakkuk also appears in “Bel and the Dragon,” a story at the end of the Greek version of Daniel. One copy says that he was from the tribe of Levi."
+    ],
+    "verses": [
+      "Habakkuk 1:2-6",
+      "Habakkuk 2:4",
+      "Habakkuk 3:19",
+      "Romans 1:17"
+    ],
+    "esv": {
+      "title": "Introduction to Habakkuk",
+      "url": "https://www.esv.org/resources/esv-global-study-bible/introduction-to-habakkuk/"
+    }
+  },
+  "ZEP": {
+    "group": "Minor prophets",
+    "writer": "Zephaniah, a prophet in Jerusalem",
+    "writerNote": "The book opens with four generations of his family, back to a man called Hezekiah. Some say that this was King Hezekiah, but others doubt it.",
+    "date": "About 635–622 BC",
+    "dateNote": "The book places him in the reign of King Josiah, 640–609 BC. The wrongs he describes fit the years before Josiah reformed the nation’s worship in about 622 BC.",
+    "audience": "The people of Judah, above all the leaders in Jerusalem",
+    "context": "For many years Assyria had controlled Judah, and many people worshiped foreign gods. Greed and injustice were common, and the leaders were corrupt. Zephaniah warned of a coming day of God’s judgment and urged people to change their ways. His message may have helped to prepare them for the changes that King Josiah later made.",
+    "trivia": [
+      "The name Zephaniah means “he whom the Lord protects or hides.”",
+      "King Josiah, who ruled in Zephaniah’s time, came to the throne as a boy of eight.",
+      "The phrase “the day of the Lord” was already old in Zephaniah’s time. Amos had used it about 125 years earlier."
+    ],
+    "verses": [
+      "Zephaniah 1:1",
+      "Zephaniah 1:4-6",
+      "2 Kings 22:1",
+      "Amos 5:18-20"
+    ],
+    "esv": {
+      "title": "Introduction to Zephaniah",
+      "url": "https://www.esv.org/resources/esv-global-study-bible/introduction-to-zephaniah/"
+    }
+  },
+  "HAG": {
+    "group": "Minor prophets",
+    "writer": "Haggai, a prophet in Jerusalem",
+    "writerNote": "The book doesn’t say who wrote it down, but it was probably Haggai himself. The book of Ezra also mentions his work, but nothing is known about his family.",
+    "date": "About 520 BC",
+    "dateNote": "The messages are dated to the second year of King Darius of Persia, which was 520 BC. They were probably written down before the temple was finished in 515 BC.",
+    "audience": "Jews back in Jerusalem after the exile in Babylon, and their leaders Zerubbabel and Joshua",
+    "context": "In 538 BC the Persian king Cyrus let the Jews go home from Babylon to rebuild their temple. They laid the foundation, but local opposition stopped them, and the work stood still for nearly 20 years. Meanwhile they lived in comfortable homes, and a severe drought hit the land. Haggai spoke to get them to start building again.",
+    "trivia": [
+      "The book has only 38 verses, but it calls God “Lord of hosts” 14 times.",
+      "Haggai made a play on words. In Hebrew, the word for “ruins” is khareb, and the word for “drought” is khoreb.",
+      "According to Jewish tradition, the new temple lacked five things that Solomon’s temple had. One was the ark of the covenant."
+    ],
+    "verses": [
+      "Haggai 1:1-4",
+      "Haggai 1:11",
+      "Haggai 2:3",
+      "Ezra 6:14-15"
+    ],
+    "esv": {
+      "title": "Introduction to Haggai",
+      "url": "https://www.esv.org/resources/esv-global-study-bible/introduction-to-haggai/"
+    }
+  },
+  "ZEC": {
+    "group": "Minor prophets",
+    "writer": "Zechariah, a prophet and priest",
+    "writerNote": "Zechariah probably wrote down his own messages, although the book doesn’t say so. Some scholars think that other writers produced the last six chapters.",
+    "date": "About 520–518 BC, and perhaps later",
+    "dateNote": "The first eight chapters give dates from 520 to 518 BC. The last six have no dates, and Zechariah may have written them as late as 500–470 BC.",
+    "audience": "Jews in and around Jerusalem after the exile in Babylon",
+    "context": "Nearly 20 years after the first Jews came home from Babylon, many were discouraged. Opponents had stopped the work on the temple, Jerusalem was only partly rebuilt, and Judah was not independent. Many thought that God had left them. Zechariah promised that the temple would be finished, and he called the people to turn back to God.",
+    "trivia": [
+      "At least 30 people in the Old Testament are called Zechariah. The name probably means “the Lord is renowned” or “the Lord remembers.”",
+      "Zechariah seems to have had eight visions on a single date. It works out as February 15, 519 BC.",
+      "The Gospels quote the last part of this book when they tell of Jesus’ suffering and death. No other section of the Prophets is quoted there as often."
+    ],
+    "verses": [
+      "Zechariah 1:1",
+      "Zechariah 1:7",
+      "Zechariah 4:9-10",
+      "Nehemiah 12:16"
+    ],
+    "esv": {
+      "title": "Introduction to Zechariah",
+      "url": "https://www.esv.org/resources/esv-global-study-bible/introduction-to-zechariah/"
+    }
+  },
+  "MAL": {
+    "group": "Minor prophets",
+    "writer": "Malachi, a prophet",
+    "writerNote": "Malachi means “my messenger,” and some scholars think that it isn’t a personal name at all. One old tradition says that the messenger was Ezra.",
+    "date": "About 490–430 BC",
+    "dateNote": "The book doesn’t name a king, so its date is debated. Suggestions include about 490 BC, about 460 BC, and just after 433 BC.",
+    "audience": "The people and priests of Judah, which was under Persian rule",
+    "context": "The Jews were back from Babylon and had a temple again, but life was hard. Drought hurt the crops, Persia still ruled, and no king from David’s family had come. Many felt that God had failed them, and their worship had become careless. Malachi wrote to wake them up and to warn them of God’s judgment.",
+    "trivia": [
+      "The book is built from six arguments with one pattern. God accuses the people, they object, and he answers. Jewish teachers later taught in a similar way.",
+      "The battle of Marathon, where the Persians fought the Greeks, may have led Malachi to write this book.",
+      "Malachi speaks of the ruin of Edom. Its people lost their land to the Nabateans between 550 and 400 BC. They never got it back."
+    ],
+    "verses": [
+      "Malachi 1:1-5",
+      "Malachi 1:6-8",
+      "Malachi 3:1",
+      "Malachi 3:11"
+    ],
+    "esv": {
+      "title": "Introduction to Malachi",
+      "url": "https://www.esv.org/resources/esv-global-study-bible/introduction-to-malachi/"
+    }
+  },
+  "MAT": {
+    "group": "Gospels",
+    "writer": "Matthew, a former tax collector",
+    "writerNote": "The book doesn’t name its writer, but the early church said it was Matthew, one of the 12 apostles. In the 1800s, some scholars began to doubt this, because the book seems to use Mark as a source.",
+    "date": "About AD 55–80",
+    "dateNote": "Some scholars say the late AD 50s or early 60s, others AD 65–80. Those who think that Matthew used Mark usually choose a date after AD 70.",
+    "audience": "Mainly Jewish Christians, perhaps in the city of Antioch in Syria",
+    "context": "The first Christians had to decide whether to stay within Judaism or to become a separate faith. Christians and Jews argued fiercely about the law and about who the Messiah was. Matthew wrote to show that Jesus was the Messiah, the king whom God had promised to Israel. He also encouraged Jewish Christians to stand firm when others opposed them.",
+    "trivia": [
+      "This Gospel is exact about money. It mentions a two-drachma tax and a four-drachma coin, which fits a writer who had collected taxes.",
+      "Jesus’ teachings are grouped into five long talks, with stories in between.",
+      "Matthew uses “Kingdom of Heaven” about 30 times. It was a Jewish way of saying “Kingdom of God.”"
+    ],
+    "verses": [
+      "Matthew 9:9",
+      "Matthew 10:2-4",
+      "Matthew 17:24-27",
+      "Matthew 1:1"
+    ],
+    "esv": {
+      "title": "Introduction to Matthew",
+      "url": "https://www.esv.org/resources/esv-global-study-bible/introduction-to-matthew/"
+    }
+  },
+  "MRK": {
+    "group": "Gospels",
+    "writer": "John Mark, a helper of the apostle Peter",
+    "writerNote": "Papias, a Christian writer of the early AD 100s, said that Mark wrote down what Peter remembered. The early church agreed, though some scholars now doubt it.",
+    "date": "About AD 55–70",
+    "dateNote": "An early tradition says that Mark wrote after Peter died, about AD 64. Most scholars choose the 60s, but some prefer the 50s or soon after AD 70.",
+    "audience": "Probably Christians in Rome, who spoke Greek and weren’t Jewish",
+    "context": "At first, the story of Jesus was passed on by word of mouth, but the eyewitnesses were beginning to die. Christians in Rome were also suffering under Nero. According to tradition, the church there asked Mark to write down what Peter had taught them. Mark wanted readers to know that Jesus was the Messiah, the Son of God.",
+    "trivia": [
+      "Mark is generally thought to be the first Gospel that was written. Before it, there were no books of this kind.",
+      "Mark uses a word that means “immediately” more than 40 times. In the rest of the New Testament, it appears only about 12 times.",
+      "Mark often puts one story inside another. The clearing of the temple, for example, comes in the middle of a story about a fig tree."
+    ],
+    "verses": [
+      "Acts 12:12",
+      "1 Peter 5:13",
+      "Mark 7:3-4",
+      "Mark 11:12-21"
+    ],
+    "esv": {
+      "title": "Introduction to Mark",
+      "url": "https://www.esv.org/resources/esv-global-study-bible/introduction-to-mark/"
+    }
+  },
+  "LUK": {
+    "group": "Gospels",
+    "writer": "Luke, a doctor who traveled with Paul",
+    "writerNote": "The book doesn’t name its writer, but tradition says it was Luke. He had not been with Jesus himself, so he used eyewitness reports and written sources.",
+    "date": "About AD 60, or AD 70–90",
+    "dateNote": "Its second part, Acts, ends with Paul alive in prison around AD 62, which suggests an early date. Some who think that Luke used Mark’s Gospel propose AD 70–90.",
+    "audience": "Theophilus and a wider group of Christians, most of them not Jewish",
+    "context": "More and more people who weren’t Jewish were joining the church, while many Jews rejected the message about Jesus. This led to arguments about who the true people of God were. Luke wanted Theophilus to be sure that what he had been taught was true. He also showed that Jesus calls all people, whether they are Jewish or not.",
+    "trivia": [
+      "This Gospel mentions 13 women who don’t appear in any other Gospel.",
+      "Matthew’s family tree of Jesus begins with Abraham. Luke’s reaches back to Adam.",
+      "Luke leaves out the word “hosanna” when Jesus enters Jerusalem. It might have confused readers who weren’t Jewish."
+    ],
+    "verses": [
+      "Luke 1:1-4",
+      "Colossians 4:14",
+      "Luke 3:23-38",
+      "Luke 8:1-3"
+    ],
+    "esv": {
+      "title": "Introduction to Luke",
+      "url": "https://www.esv.org/resources/esv-global-study-bible/introduction-to-luke/"
+    }
+  },
+  "JHN": {
+    "group": "Gospels",
+    "writer": "John, one of the 12 disciples",
+    "writerNote": "The book says that it comes from “the disciple whom Jesus loved,” but it never names him. Early church leaders said he was the apostle John, though some scholars disagree.",
+    "date": "About AD 70–100",
+    "dateNote": "Most scholars think that John finished it by about AD 90. Others argue for a date before AD 70, because it never mentions the fall of Jerusalem.",
+    "audience": "Probably Jews and others in and around Ephesus, in what is now Turkey",
+    "context": "According to tradition, John spent his later years in Ephesus. The small group of Christians there debated with Jewish teachers whether Jesus was really the Son of God. John had seen Jesus’ miracles, but these Christians had not. He wrote down what he remembered so that people would believe in Jesus and have eternal life.",
+    "trivia": [
+      "The oldest known piece of a handwritten copy of this Gospel was found in Egypt.",
+      "No known writing before this Gospel mentions the village of Cana, where Jesus turned water into wine.",
+      "The two main parts of the book have nicknames. The first is often called the “Book of Signs,” and the second the “Book of Glory.”"
+    ],
+    "verses": [
+      "John 20:30-31",
+      "John 21:20-24",
+      "John 19:35",
+      "John 2:1-11"
+    ],
+    "esv": {
+      "title": "Introduction to John",
+      "url": "https://www.esv.org/resources/esv-global-study-bible/introduction-to-john/"
+    }
+  },
+  "ACT": {
+    "group": "History",
+    "writer": "Luke, a doctor",
+    "writerNote": "The book doesn’t name its writer. Early church tradition points to Luke, who traveled with Paul. Parts of the story say “we,” as if the writer was there.",
+    "date": "About AD 62",
+    "dateNote": "It ends with Paul still under house arrest and never tells how his trial went. Many scholars prefer a date after AD 70.",
+    "audience": "Theophilus, who may have supported Luke’s work",
+    "context": "Acts is the second part of a story that starts in the Gospel of Luke. In about 30 years, the message about Jesus had spread from Jerusalem to Rome. Luke wanted Theophilus and others to have an accurate account they could trust. He also showed Roman officials finding Paul innocent, at a time when Christians were coming under suspicion.",
+    "trivia": [
+      "The name Theophilus means “one who loves God.”",
+      "In Greek, the very last word of Acts means “unhindered.”",
+      "An old inscription found at Delphi in Greece says when Gallio became governor. It helps to date Paul’s stay in Corinth to AD 51–52."
+    ],
+    "verses": [
+      "Acts 1:1-2",
+      "Luke 1:1-4",
+      "Colossians 4:14",
+      "Acts 16:10"
+    ],
+    "esv": {
+      "title": "Introduction to Acts",
+      "url": "https://www.esv.org/resources/esv-global-study-bible/introduction-to-acts/"
+    }
+  },
+  "ROM": {
+    "group": "Letters of Paul",
+    "writer": "The apostle Paul",
+    "writerNote": "The first line names Paul, and a secretary called Tertius wrote the letter down for him. Respected scholars have never disputed that it is Paul’s.",
+    "date": "About AD 57",
+    "dateNote": "Paul was about to take a gift of money to poor Christians in Jerusalem. That fits the three months he spent in Corinth, late in his third missionary journey.",
+    "audience": "Christians in Rome, both Jewish and not Jewish, in a city Paul had never visited",
+    "context": "In AD 49 Emperor Claudius ordered all Jews to leave Rome, including Jewish Christians. When many of them came back, people who weren’t Jewish were leading the church, and the two groups were divided. Paul seems to have had several reasons for writing. He wanted to unite the church, explain what he believed, and gain support for a new mission to Spain.",
+    "trivia": [
+      "A stone pavement in Corinth carries the name of Erastus, a city official. He is probably the city treasurer Paul mentions in this letter.",
+      "A woman named Phoebe probably carried the letter to Rome. She served the church in a port town next to Corinth.",
+      "In almost every ancient list of Paul’s letters, Romans comes first."
+    ],
+    "verses": [
+      "Romans 15:22-28",
+      "Romans 16:1-2",
+      "Romans 16:22-23",
+      "Acts 18:2"
+    ],
+    "esv": {
+      "title": "Introduction to Romans",
+      "url": "https://www.esv.org/resources/esv-global-study-bible/introduction-to-romans/"
+    }
+  },
+  "1CO": {
+    "group": "Letters of Paul",
+    "writer": "The apostle Paul",
+    "writerNote": "Scholars agree that Paul wrote it, though some question two of its verses. As was common then, a secretary did the actual writing. The greeting also names a man called Sosthenes.",
+    "date": "About AD 55",
+    "dateNote": "Paul was near the end of a long stay in Ephesus, on his third missionary journey. Some put the letter as early as AD 53, others as late as AD 56.",
+    "audience": "The young church in Corinth, a wealthy Greek port city with people from many nations",
+    "context": "Paul had started this church around AD 50 and stayed for eighteen months. A few years later he heard that members were forming rival groups and taking each other to court. The church also sent him a letter with questions, for example about marriage. Paul wrote back to answer them and to bring the church together again.",
+    "trivia": [
+      "Greek had a verb that meant “to act like a Corinthian.” It was used for sexual sin, because the city had such a bad name.",
+      "The strip of land at Corinth was only four to five miles wide. Owners often had small boats dragged across it to avoid storms at sea.",
+      "This was the second of four letters that Paul sent to Corinth. Only two of them still exist, 1 and 2 Corinthians."
+    ],
+    "verses": [
+      "1 Corinthians 1:11-12",
+      "1 Corinthians 5:9",
+      "1 Corinthians 7:1",
+      "1 Corinthians 16:8"
+    ],
+    "esv": {
+      "title": "Introduction to 1 Corinthians",
+      "url": "https://www.esv.org/resources/esv-global-study-bible/introduction-to-1-corinthians/"
+    }
+  },
+  "2CO": {
+    "group": "Letters of Paul",
+    "writer": "The apostle Paul",
+    "writerNote": "No one seriously doubts that Paul wrote it. Some think one short passage is by someone else, or that the book joins two or more letters.",
+    "date": "About AD 55–56",
+    "dateNote": "Paul wrote it in Macedonia on his way to Corinth, about a year after 1 Corinthians. The last four chapters may have been written later than the rest.",
+    "audience": "The church in Corinth, both those loyal to Paul and a smaller group against him",
+    "context": "After 1 Corinthians, some people in Corinth questioned Paul’s authority. He made a painful visit and then sent a severe letter, which is now lost. Titus, who had delivered it, came back with the news that the church was sorry. Paul wrote to make peace, defend his work, and restart a collection for poor Christians in Jerusalem.",
+    "trivia": [
+      "Corinth’s clay lamps were known all over the ancient world. In this letter, Paul compares himself to a cheap pot with a treasure inside.",
+      "About 40 years later, a church leader in Rome also wrote to Corinth. That letter, called 1 Clement, speaks warmly of Paul.",
+      "The perfume at a Roman victory parade meant joy for the winners but death for the prisoners. Paul uses this picture in the letter."
+    ],
+    "verses": [
+      "2 Corinthians 2:1-4",
+      "2 Corinthians 2:14-16",
+      "2 Corinthians 4:7",
+      "2 Corinthians 7:5-9"
+    ],
+    "esv": {
+      "title": "Introduction to 2 Corinthians",
+      "url": "https://www.esv.org/resources/esv-global-study-bible/introduction-to-2-corinthians/"
+    }
+  },
+  "GAL": {
+    "group": "Letters of Paul",
+    "writer": "The apostle Paul",
+    "writerNote": "The letter opens with Paul’s name and has always been accepted as his. It also fits what Acts says about his mission.",
+    "date": "About AD 48, or some years later",
+    "dateNote": "The date depends on which part of Galatia is meant. Paul may have written just before a church meeting in Jerusalem in AD 49 or 50. Others suggest his third missionary journey, about AD 56.",
+    "audience": "Churches in the Roman province of Galatia, probably those Paul started on his first journey",
+    "context": "Some Jewish Christians came to these churches and said that Paul’s message was not complete. In their view, people who weren’t Jewish had to be circumcised and keep Jewish law. They also doubted that Paul was a real apostle, sent by God. The churches believed them and became divided, so Paul wrote to win them back.",
+    "trivia": [
+      "Galatia was named after settlers from Gaul, who were related to the Celts.",
+      "Only in this letter does Paul say that he went to Arabia after he became a Christian.",
+      "This is Paul’s sharpest letter. In none of the others does he criticize his readers so strongly."
+    ],
+    "verses": [
+      "Galatians 1:1-2",
+      "Galatians 1:6-7",
+      "Galatians 1:17",
+      "Galatians 6:12"
+    ],
+    "esv": {
+      "title": "Introduction to Galatians",
+      "url": "https://www.esv.org/resources/esv-global-study-bible/introduction-to-galatians/"
+    }
+  },
+  "EPH": {
+    "group": "Letters of Paul",
+    "writer": "Traditionally the apostle Paul",
+    "writerNote": "The letter names Paul, and several early Christian writers agree. Some scholars think a later follower wrote it or changed it, because the words and style are unusual for Paul.",
+    "date": "About AD 60–62",
+    "dateNote": "Paul wrote as a prisoner, and most scholars think of Rome. Others suggest an earlier time in prison in Ephesus itself, about AD 53–56.",
+    "audience": "Churches in and around Ephesus, a large port city in what is now Turkey",
+    "context": "Paul had spent about three years in Ephesus, and small groups of Christians now met in homes across the region. Some people saw Christians who weren’t Jewish as less important. Paul wrote to show that Jews and others now belong to one family. He also explained how these new believers should live.",
+    "trivia": [
+      "Many of the oldest copies don’t have the words “in Ephesus.” The letter may have gone from church to church, with each place’s name filled in.",
+      "With perhaps 500,000 people, Ephesus was one of the biggest cities in the Roman Empire. Only three were larger.",
+      "Near the end, Paul lists the parts of a suit of armor. Every piece is for defense except one, a short sword."
+    ],
+    "verses": [
+      "Ephesians 1:1",
+      "Ephesians 3:1",
+      "Ephesians 6:13-17",
+      "Acts 20:31"
+    ],
+    "esv": {
+      "title": "Introduction to Ephesians",
+      "url": "https://www.esv.org/resources/esv-global-study-bible/introduction-to-ephesians/"
+    }
+  },
+  "PHP": {
+    "group": "Letters of Paul",
+    "writer": "The apostle Paul, with Timothy",
+    "writerNote": "Timothy is named beside Paul at the start, but he was probably no more than a secretary. Some think the book joins several letters, while many others see one letter.",
+    "date": "About AD 62",
+    "dateNote": "Paul was in prison, most likely in Rome. Others suggest Ephesus, about AD 55, or Caesarea, about AD 58.",
+    "audience": "The church in Philippi, a Roman colony in northeastern Greece",
+    "context": "The church in Philippi had sent Epaphroditus to Paul with a gift of money. He had been seriously ill, but he recovered and took this letter home with him. Paul wanted to thank the church. He also wanted to encourage its members, who, like him, were suffering for their faith.",
+    "trivia": [
+      "Philippi was the first place in Europe where Paul started a church.",
+      "Citizens of Philippi were treated like people living in Italy. Paul uses this idea when he calls Christians citizens of heaven.",
+      "A Greek word for “to think” appears at least nine times here, more than in any other letter by Paul."
+    ],
+    "verses": [
+      "Philippians 1:12-13",
+      "Philippians 2:25-30",
+      "Philippians 3:20",
+      "Philippians 4:18"
+    ],
+    "esv": {
+      "title": "Introduction to Philippians",
+      "url": "https://www.esv.org/resources/esv-global-study-bible/introduction-to-philippians/"
+    }
+  },
+  "COL": {
+    "group": "Letters of Paul",
+    "writer": "Traditionally the apostle Paul",
+    "writerNote": "A strong tradition names Paul as the writer. Many scholars today debate this, because the letter’s style and some ideas differ from letters that are clearly his.",
+    "date": "About AD 60–62",
+    "dateNote": "The letter was sent from prison, and most scholars think Paul was in Rome. A growing number suggest Ephesus instead, about AD 52–55.",
+    "audience": "Christians in Colossae, a small city about 120 miles east of Ephesus",
+    "context": "Paul had never been to Colossae. A local man, Epaphras, had brought the message there, and he later told Paul about false teachers. They cared a lot about strict rules and spiritual powers, and gave Christ a smaller place. Paul wrote to warn the church and to put Christ back at the center.",
+    "trivia": [
+      "This short letter has 34 words that appear in no other New Testament book.",
+      "The same messenger, Tychicus, probably carried three of Paul’s letters: Colossians, Ephesians and Philemon.",
+      "Part of the first chapter is probably a hymn about Christ that Paul quoted and adapted for this letter."
+    ],
+    "verses": [
+      "Colossians 1:7-8",
+      "Colossians 2:1",
+      "Colossians 4:7-12",
+      "Colossians 4:18"
+    ],
+    "esv": {
+      "title": "Introduction to Colossians",
+      "url": "https://www.esv.org/resources/esv-global-study-bible/introduction-to-colossians/"
+    }
+  },
+  "1TH": {
+    "group": "Letters of Paul",
+    "writer": "The apostle Paul, with Silas and Timothy",
+    "writerNote": "All three names open the letter, with Silas written as Silvanus. It mostly says “we,” but a few verses say “I,” which points to Paul as the main writer. Since the 1800s, a few scholars have questioned his part.",
+    "date": "About AD 50",
+    "dateNote": "Paul probably wrote it in Corinth. He was there when Gallio became governor in AD 51, and the letter seems to be from the year before. Estimates range from AD 49 to 51.",
+    "audience": "The new church in Thessalonica, the capital of Macedonia. Most members weren’t Jewish.",
+    "context": "A riot had forced Paul to leave Thessalonica after a short time. The new church had enemies and no experienced leaders, so he sent Timothy back to check on it. Timothy returned with good news. Paul wrote to encourage the members and to answer their questions about believers who had died.",
+    "trivia": [
+      "Thessalonica had special rights. It paid no Roman taxes, made its own coins and didn’t have to house Roman soldiers.",
+      "This is one of Paul’s earliest letters. Galatians may be the only one that is older.",
+      "Many speakers traveled the ancient world for money and fame. In this letter, Paul explains that he was not one of them."
+    ],
+    "verses": [
+      "1 Thessalonians 1:1",
+      "1 Thessalonians 3:1-6",
+      "1 Thessalonians 4:13",
+      "Acts 17:5-10"
+    ],
+    "esv": {
+      "title": "Introduction to 1 Thessalonians",
+      "url": "https://www.esv.org/resources/esv-global-study-bible/introduction-to-1-thessalonians/"
+    }
+  },
+  "2TH": {
+    "group": "Letters of Paul",
+    "writer": "Traditionally Paul, with Silas and Timothy",
+    "writerNote": "The opening names all three men, with Silas written as Silvanus. Paul signed it by hand to prove it was real. The early church accepted it, but some scholars doubt it because its view of the future differs from 1 Thessalonians.",
+    "date": "About AD 49–51",
+    "dateNote": "The letter gives no direct sign of its date. Paul still had Silas and Timothy beside him, so it probably came soon after 1 Thessalonians.",
+    "audience": "The same church in Thessalonica, where many members did manual work",
+    "context": "Since Paul’s first letter, life had become harder for these Christians, and the attacks on them were worse. Some were also saying that the day of the Lord, when Jesus returns, had already come. Paul wrote to calm their fears. He also told members who refused to work that they must earn their own living.",
+    "trivia": [
+      "The false message about the day of the Lord was spread as if it came from Paul himself.",
+      "The saying that people who won’t work shouldn’t eat comes from this letter.",
+      "Some have suggested that this letter came before 1 Thessalonians. But it mentions an earlier letter to the same church."
+    ],
+    "verses": [
+      "2 Thessalonians 1:1",
+      "2 Thessalonians 2:1-2",
+      "2 Thessalonians 3:10-12",
+      "2 Thessalonians 3:17"
+    ],
+    "esv": {
+      "title": "Introduction to 2 Thessalonians",
+      "url": "https://www.esv.org/resources/esv-global-study-bible/introduction-to-2-thessalonians/"
+    }
+  },
+  "1TI": {
+    "group": "Letters of Paul",
+    "writer": "Traditionally the apostle Paul",
+    "writerNote": "The letter names Paul, and no one questioned this until the 1800s. Many scholars now think that a follower of Paul wrote it after his death. Many others still believe it is Paul’s.",
+    "date": "About AD 62–64",
+    "dateNote": "The letter fits a journey after the end of Acts, when Paul was free from prison in Rome. Those who think a follower wrote it give a later date.",
+    "audience": "Timothy, a young coworker Paul had left in charge of the church in Ephesus",
+    "context": "Some church leaders in Ephesus had become false teachers, just as Paul had warned. They seem to have banned marriage and certain foods, and they upset families. Timothy’s task was to stop them and bring back order. Paul wrote to guide him and to explain what kind of people should lead the church.",
+    "trivia": [
+      "When this letter was written, a bishop led only one local church and was probably the same as an elder. Bishops over several churches came later, in the second century.",
+      "The letter asks Christians to pray for their rulers. The emperor at that time was Nero, who persecuted Christians.",
+      "Paul may have left prison in Rome because of a legal rule. Some evidence suggests that he had to be freed after two years if he wasn’t convicted."
+    ],
+    "verses": [
+      "1 Timothy 1:1-4",
+      "1 Timothy 2:1-2",
+      "1 Timothy 4:1-3",
+      "Acts 20:29-30"
+    ],
+    "esv": {
+      "title": "Introduction to 1 Timothy",
+      "url": "https://www.esv.org/resources/esv-global-study-bible/introduction-to-1-timothy/"
+    }
+  },
+  "2TI": {
+    "group": "Letters of Paul",
+    "writer": "Traditionally the apostle Paul",
+    "writerNote": "The writer calls himself Paul in the first line. Some scholars doubt this, though many of them think that the personal parts of the letter really are his.",
+    "date": "About AD 64–67",
+    "dateNote": "Paul was in prison in Rome, probably for the second time. Some choose AD 64–65, others a date as late as AD 67. It could also come from his first prison stay there.",
+    "audience": "Timothy, Paul’s close friend and coworker, who was probably in Ephesus",
+    "context": "Paul expected to be executed soon. Several people had deserted him, and others were away on work. He wrote this farewell letter to ask Timothy to stand firm and carry on his work. He also asked Timothy to visit him one last time, before winter.",
+    "trivia": [
+      "Among his last requests, Paul asked for his books and parchments. He wanted to go on studying and writing.",
+      "The letter names Timothy’s grandmother Lois and his mother Eunice, who had passed their faith on to him.",
+      "In AD 64 a great fire burned in Rome, and Emperor Nero blamed the Christians. Paul may have been killed at that time."
+    ],
+    "verses": [
+      "2 Timothy 1:5",
+      "2 Timothy 1:16-17",
+      "2 Timothy 4:6-13",
+      "2 Timothy 4:21"
+    ],
+    "esv": {
+      "title": "Introduction to 2 Timothy",
+      "url": "https://www.esv.org/resources/esv-global-study-bible/introduction-to-2-timothy/"
+    }
+  },
+  "TIT": {
+    "group": "Letters of Paul",
+    "writer": "Traditionally the apostle Paul",
+    "writerNote": "The letter opens with Paul’s name and greeting. Some modern scholars think someone else wrote it, partly because of its style, while others strongly defend Paul.",
+    "date": "About AD 62–64",
+    "dateNote": "Paul probably wrote it between two times in prison in Rome, though an earlier date is possible. Scholars who doubt he wrote it place it in the generation after his death.",
+    "audience": "Titus, Paul’s coworker, who was looking after the churches on Crete",
+    "context": "Paul had recently visited the island of Crete and left Titus there to continue his work. The churches were young and still had no appointed leaders. False teachers were troubling them, and Crete was known in those days for bad morals. Paul wrote to explain what kind of leaders Titus should choose and how believers should live.",
+    "trivia": [
+      "In old stories from Crete, Zeus wasn’t always a god. He was a man who lived and died there and became a god by doing good for people.",
+      "Titus wasn’t Jewish. In Jerusalem he became a test case for whether Christians like him had to be circumcised.",
+      "Paul planned to send either Artemas or Tychicus to Crete. Artemas is mentioned nowhere else in the New Testament."
+    ],
+    "verses": [
+      "Titus 1:1-5",
+      "Titus 1:10-12",
+      "Titus 3:12",
+      "Galatians 2:1-3"
+    ],
+    "esv": {
+      "title": "Introduction to Titus",
+      "url": "https://www.esv.org/resources/esv-global-study-bible/introduction-to-titus/"
+    }
+  },
+  "PHM": {
+    "group": "Letters of Paul",
+    "writer": "The apostle Paul",
+    "writerNote": "Paul gives his own name as the writer, as was normal in letters of that time.",
+    "date": "About AD 62",
+    "dateNote": "Paul wrote it in prison, traditionally thought to be in Rome. He may instead have been in Ephesus, and then the letter would be older.",
+    "audience": "Philemon, a wealthy Christian in Colossae, and the church that met in his home",
+    "context": "Onesimus was a slave who seems to have run away from Philemon, perhaps after stealing from him. He met Paul, became a Christian and was a great help to him. Under Roman law, captured runaways were sent back and could be whipped, branded or killed. Paul returned him with this letter, which asks Philemon to welcome him as a dear brother.",
+    "trivia": [
+      "The name Onesimus means “useful.” Paul plays on it in the letter, saying that this man was once useless but is now useful.",
+      "At just 25 verses, this is the shortest of all Paul’s letters.",
+      "About 50 to 60 years later, the church in Ephesus was led by an old man called Onesimus. It’s possible that he was the same person."
+    ],
+    "verses": [
+      "Philemon 1:1-2",
+      "Philemon 1:10-18",
+      "Colossians 4:9"
+    ],
+    "esv": {
+      "title": "Introduction to Philemon",
+      "url": "https://www.esv.org/resources/esv-global-study-bible/introduction-to-philemon/"
+    }
+  },
+  "HEB": {
+    "group": "General letters",
+    "writer": "Unknown",
+    "writerNote": "The letter never names its writer. Some early Christians credited Paul, but almost all scholars today disagree, and other guesses include Barnabas, Luke and Apollos.",
+    "date": "Probably before AD 70",
+    "dateNote": "The letter never mentions the destruction of the temple in Jerusalem in AD 70. Estimates run from the early AD 60s to AD 70, though a later date is possible.",
+    "audience": "Christians who knew Jewish worship, probably in churches that met in homes in Rome",
+    "context": "Society distrusted Christians because they honored none of the Greek or Roman gods. The first readers had already suffered prison, public insults and the loss of property. Pressure was growing again, and some had stopped coming to meetings or were ready to give up their faith. The writer urged them to hold on and showed why Jesus is greater than the old priests and sacrifices.",
+    "trivia": [
+      "The book uses 169 words that appear nowhere else in the New Testament.",
+      "It ends like a letter but doesn’t begin like one. Many scholars think it was first written as a sermon.",
+      "Origen, an early church teacher who died in AD 254, said that “God alone knows” who wrote it."
+    ],
+    "verses": [
+      "Hebrews 2:3",
+      "Hebrews 10:25",
+      "Hebrews 10:32-34",
+      "Hebrews 13:22-24"
+    ],
+    "esv": {
+      "title": "Introduction to Hebrews",
+      "url": "https://www.esv.org/resources/esv-global-study-bible/introduction-to-hebrews/"
+    }
+  },
+  "JAS": {
+    "group": "General letters",
+    "writer": "James, a brother of Jesus",
+    "writerNote": "The letter names James without saying which one. Most scholars think he was the brother of Jesus who led the church in Jerusalem.",
+    "date": "About AD 40–49",
+    "dateNote": "One estimate is AD 40–45, and another is AD 45–49. The letter says nothing about the disputes over non-Jewish believers that came up in the AD 50s and 60s.",
+    "audience": "Jewish Christians living outside their homeland",
+    "context": "Attacks that began with the stoning of Stephen had scattered many Jewish Christians. Many of the readers were poor and worked on farms for rich landowners. People mistreated them for their faith, and they had conflicts among themselves too. James wrote to strengthen them and to give practical advice on living out what they believed.",
+    "trivia": [
+      "It may be the oldest book in the New Testament.",
+      "The letter names Christ only twice and never mentions his death or resurrection.",
+      "James wasn’t a follower of Jesus at first. He and others in the family even tried to stop Jesus’ work and take him home."
+    ],
+    "verses": [
+      "James 1:1",
+      "James 2:6-7",
+      "Galatians 1:19",
+      "Mark 3:20-21"
+    ],
+    "esv": {
+      "title": "Introduction to James",
+      "url": "https://www.esv.org/resources/esv-global-study-bible/introduction-to-james/"
+    }
+  },
+  "1PE": {
+    "group": "General letters",
+    "writer": "Traditionally the apostle Peter",
+    "writerNote": "The letter names Peter, and Silas seems to have helped him write it. Some scholars find the Greek too good for a former fisherman and think someone else used his name.",
+    "date": "About AD 62–65",
+    "dateNote": "It seems to come from the end of Peter’s life, before the emperor Nero began to attack Christians. One estimate is AD 62–63, and another is AD 64 or 65.",
+    "audience": "Christians scattered across five regions of what is now Turkey",
+    "context": "Many people thought Christians were strange, superstitious and disloyal to Rome. Believers were insulted, falsely accused and treated unfairly, mostly by ordinary people rather than by the government. They were tempted to answer harsh words with harsh words, or to live more like everyone else. Peter wrote to help them stay faithful and hopeful, following the example of Jesus.",
+    "trivia": [
+      "The letter sends greetings from “Babylon,” almost certainly a code name for Rome. The real city of Babylon was small and unimportant by then.",
+      "It probably echoes the words of Jesus more than any other New Testament letter except James.",
+      "Nero’s attacks followed a fire that broke out in Rome on July 19, AD 64. The historian Tacitus says Nero blamed Christians to end a rumor that he had started it himself."
+    ],
+    "verses": [
+      "1 Peter 1:1",
+      "1 Peter 2:21-23",
+      "1 Peter 4:12-16",
+      "1 Peter 5:12-13"
+    ],
+    "esv": {
+      "title": "Introduction to 1 Peter",
+      "url": "https://www.esv.org/resources/esv-global-study-bible/introduction-to-1-peter/"
+    }
+  },
+  "2PE": {
+    "group": "General letters",
+    "writer": "Traditionally the apostle Peter",
+    "writerNote": "The writer calls himself Simon Peter. The style differs from 1 Peter, so some think someone else wrote it or that Peter used a different helper.",
+    "date": "About AD 64–67",
+    "dateNote": "Peter probably wrote it in Rome not long before he was executed. Tradition puts his death in AD 64 or 65, and a wider estimate for the letter is AD 60–70.",
+    "audience": "Probably the same churches that received 1 Peter, though this isn’t certain",
+    "context": "Some teachers in the churches claimed that God’s grace left people free to do whatever they liked. They were greedy and immoral, and they doubted that Christ would return to judge the world. Peter wanted to leave his readers a final reminder. He urged them to hold on to the truth and to keep growing in the knowledge of Christ.",
+    "trivia": [
+      "It shares many unusual phrases with the letter of Jude, so one writer probably borrowed from the other. In those days, that was seen as a compliment.",
+      "The letter speaks of Paul’s letters and admits that some parts of them are hard to understand.",
+      "When this letter was written, the Lord’s Supper was still a shared meal. It stayed that way for about another century."
+    ],
+    "verses": [
+      "2 Peter 1:1",
+      "2 Peter 1:13-15",
+      "2 Peter 2:1-3",
+      "2 Peter 3:3-16"
+    ],
+    "esv": {
+      "title": "Introduction to 2 Peter",
+      "url": "https://www.esv.org/resources/esv-global-study-bible/introduction-to-2-peter/"
+    }
+  },
+  "1JN": {
+    "group": "General letters",
+    "writer": "Traditionally the apostle John",
+    "writerNote": "The writer says he saw and touched Jesus, and the style is close to the Gospel of John. Some scholars think he was a different John, known as the elder.",
+    "date": "About AD 85–90",
+    "dateNote": "John seems to have moved to Ephesus around AD 70, when Jerusalem fell to the Romans. The ideas he argues against fit the end of the first century.",
+    "audience": "Probably the churches in and around Ephesus, in what is now western Turkey",
+    "context": "Some members had left the churches and started a rival group. They denied that Jesus, the Son of God, had come as a real human being. Their ideas still troubled the people who stayed. John wrote to clear up the confusion, to strengthen the believers’ faith and to remind them to love one another.",
+    "trivia": [
+      "A line in chapter 5 about the Father, Word and Holy Spirit was added long after the letter was written. Modern translations leave it out.",
+      "A teacher named Cerinthus said “the Christ” came to Jesus at his baptism and left before he died. John may be arguing against him.",
+      "Scholars can’t agree on a plan for this letter. Its ideas often repeat, and its argument has been called a spiral."
+    ],
+    "verses": [
+      "1 John 1:1-4",
+      "1 John 2:18-19",
+      "1 John 4:2-3",
+      "1 John 5:7-8"
+    ],
+    "esv": {
+      "title": "Introduction to 1–3 John",
+      "url": "https://www.esv.org/resources/esv-global-study-bible/introduction-to-1-3-john/"
+    }
+  },
+  "2JN": {
+    "group": "General letters",
+    "writer": "Traditionally the apostle John",
+    "writerNote": "The letter comes from “the elder.” He is traditionally thought to be the apostle John, but some scholars think he was a different John.",
+    "date": "About AD 85–90",
+    "dateNote": "It was probably written in the same years as John’s other two letters. The setting is much like that of 1 John.",
+    "audience": "“The chosen lady and her children,” probably a church and its members",
+    "context": "Traveling teachers were saying that Jesus had no real human body. Some church members believed them and left to form their own group. John wanted his readers to hold on to the truth and keep loving each other. He also told them not to welcome such teachers into their homes.",
+    "trivia": [
+      "It has only 13 verses, fewer than any other New Testament book. In ancient times it would have fit on a single sheet of papyrus, an early kind of paper.",
+      "The Greek word for “lady” in the greeting, kyria, can also be a name. The letter may have been sent to a woman called Kyria.",
+      "John probably wrote from Ephesus, a rich port city famous for its temple of the goddess Artemis."
+    ],
+    "verses": [
+      "2 John 1:1",
+      "2 John 1:4-6",
+      "2 John 1:7",
+      "2 John 1:10-11"
+    ],
+    "esv": {
+      "title": "Introduction to 1–3 John",
+      "url": "https://www.esv.org/resources/esv-global-study-bible/introduction-to-1-3-john/"
+    }
+  },
+  "3JN": {
+    "group": "General letters",
+    "writer": "Traditionally the apostle John",
+    "writerNote": "The writer calls himself only “the elder,” which may refer to his age or his authority. Tradition says he was the apostle John, though some argue for a different John.",
+    "date": "About AD 85–90",
+    "dateNote": "It probably comes from the same years as John’s other two letters. Another estimate says only that all three were written no later than the AD 90s.",
+    "audience": "Gaius, a faithful member of a local church",
+    "context": "John sent teachers to visit the churches, and members gave them a place to stay. Diotrephes, a leader in Gaius’s church, would not accept John’s authority or his teachers. He even threw out members who took them in. John wrote to praise Gaius for welcoming the teachers and to ask him to keep doing it.",
+    "trivia": [
+      "Of all New Testament letters, this one is most like an ordinary personal letter of its time. It opens with the sender and the receiver, then wishes Gaius well.",
+      "John praises a man named Demetrius, perhaps to suggest him as a leader in place of Diotrephes.",
+      "Tradition links John with five New Testament books: a Gospel, three letters and Revelation."
+    ],
+    "verses": [
+      "3 John 1:1",
+      "3 John 1:5-8",
+      "3 John 1:9-10",
+      "3 John 1:12"
+    ],
+    "esv": {
+      "title": "Introduction to 1–3 John",
+      "url": "https://www.esv.org/resources/esv-global-study-bible/introduction-to-1-3-john/"
+    }
+  },
+  "JUD": {
+    "group": "General letters",
+    "writer": "Jude, a brother of Jesus",
+    "writerNote": "He calls himself a brother of James, most likely the James who led the Jerusalem church and was Jesus’ brother. Some scholars think another Jude or a later writer wrote it.",
+    "date": "Perhaps in the AD 60s",
+    "dateNote": "The letter gives few clues, so estimates run from AD 45 to 100. It is often dated close to 2 Peter, because the two letters are much alike.",
+    "audience": "Probably Jewish Christians, or a mixed group that knew Jewish traditions",
+    "context": "False teachers had slipped into the church. They said they followed Christ, but they used God’s grace as an excuse to do whatever they pleased. They were immoral and greedy and had no respect for authority. Jude urged believers to stand up for the faith and to rescue others who were being drawn in.",
+    "trivia": [
+      "In Greek, Jude and Judas are the same name. Two Gospels call him Judas when they list the brothers of Jesus.",
+      "Jude had planned a different letter, about the salvation that believers share. News of the false teachers made him write this one instead.",
+      "Jude quotes from 1 Enoch, a Jewish book that isn’t in the Old Testament. Many Jews of that time read books like it alongside Scripture."
+    ],
+    "verses": [
+      "Jude 1:1",
+      "Jude 1:3-4",
+      "Jude 1:14-15",
+      "Mark 6:3"
+    ],
+    "esv": {
+      "title": "Introduction to Jude",
+      "url": "https://www.esv.org/resources/esv-global-study-bible/introduction-to-jude/"
+    }
+  },
+  "REV": {
+    "group": "Prophecy",
+    "writer": "John, traditionally the apostle",
+    "writerNote": "The writer calls himself John, and the early church generally took him to be the apostle. In the third century a bishop doubted this, because the style differs from John’s Gospel.",
+    "date": "About AD 95",
+    "dateNote": "Irenaeus, an early Christian writer, placed the visions near the end of the emperor Domitian’s rule, AD 81–96. Others suggest the AD 60s, around the time of the emperor Nero.",
+    "audience": "Seven churches in what is now western Turkey, then the Roman province of Asia",
+    "context": "Rome demanded complete loyalty to the emperor. In the province of Asia, people who refused to worship him could be treated harshly. John himself was being held on Patmos, a rocky island that Rome used as a prison. He wrote to help believers stay faithful and to correct churches that were losing their loyalty to Christ.",
+    "trivia": [
+      "The book has 404 verses, and 278 of them contain references to the Old Testament. Even so, John rarely quotes it directly.",
+      "The seven letters follow the order in which a messenger probably reached the cities by road. One city, Smyrna, is now Izmir, a busy port in Turkey.",
+      "The Greek word behind the title, apokalypsis, means “unveiling.” A whole type of ancient writing, full of visions and symbols, is named after it."
+    ],
+    "verses": [
+      "Revelation 1:1-4",
+      "Revelation 1:9-11",
+      "Revelation 2:4-5",
+      "Revelation 2:13"
+    ],
+    "esv": {
+      "title": "Introduction to Revelation",
+      "url": "https://www.esv.org/resources/esv-global-study-bible/introduction-to-revelation/"
+    }
+  }
+}

@@ -1,0 +1,287 @@
+{
+  "month": "November",
+  "days": [
+    {
+      "day": 1,
+      "readings": [
+        {
+          "book": "1 John",
+          "verses": "2:15-29"
+        },
+        {
+          "book": "Malachi",
+          "verses": "3"
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "readings": [
+        {
+          "book": "1 John",
+          "verses": "3:1-10"
+        },
+        {
+          "book": "Malachi",
+          "verses": "4"
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "readings": [
+        {
+          "book": "1 John",
+          "verses": "3:11-24"
+        },
+        {
+          "book": "Matthew",
+          "verses": "26:67-75"
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "readings": [
+        {
+          "book": "1 John",
+          "verses": "4:1-6"
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "readings": [
+        {
+          "book": "1 John",
+          "verses": "4:7-21"
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "readings": [
+        {
+          "book": "1 John",
+          "verses": "5:1-12"
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "readings": [
+        {
+          "book": "Psalms",
+          "verses": "127"
+        }
+      ]
+    },
+    {
+      "day": 8,
+      "readings": [
+        {
+          "book": "1 John",
+          "verses": "5:13-21"
+        }
+      ]
+    },
+    {
+      "day": 9,
+      "readings": [
+        {
+          "book": "2 John",
+          "verses": "1"
+        }
+      ]
+    },
+    {
+      "day": 10,
+      "readings": [
+        {
+          "book": "3 John",
+          "verses": "1"
+        }
+      ]
+    },
+    {
+      "day": 11,
+      "readings": [
+        {
+          "book": "Jude",
+          "verses": "1:1-16"
+        }
+      ]
+    },
+    {
+      "day": 12,
+      "readings": [
+        {
+          "book": "Jude",
+          "verses": "1:17-25"
+        }
+      ]
+    },
+    {
+      "day": 13,
+      "readings": [
+        {
+          "book": "Revelation",
+          "verses": "1:1-8"
+        }
+      ]
+    },
+    {
+      "day": 14,
+      "readings": [
+        {
+          "book": "Psalms",
+          "verses": "130"
+        }
+      ]
+    },
+    {
+      "day": 15,
+      "readings": [
+        {
+          "book": "Revelation",
+          "verses": "1:9-20"
+        }
+      ]
+    },
+    {
+      "day": 16,
+      "readings": [
+        {
+          "book": "Revelation",
+          "verses": "2:1-11"
+        }
+      ]
+    },
+    {
+      "day": 17,
+      "readings": [
+        {
+          "book": "Revelation",
+          "verses": "2:12-17"
+        }
+      ]
+    },
+    {
+      "day": 18,
+      "readings": [
+        {
+          "book": "Revelation",
+          "verses": "2:18-29"
+        }
+      ]
+    },
+    {
+      "day": 19,
+      "readings": [
+        {
+          "book": "Revelation",
+          "verses": "3:1-6"
+        }
+      ]
+    },
+    {
+      "day": 20,
+      "readings": [
+        {
+          "book": "Revelation",
+          "verses": "3:7-13"
+        }
+      ]
+    },
+    {
+      "day": 21,
+      "readings": [
+        {
+          "book": "Psalms",
+          "verses": "136"
+        }
+      ]
+    },
+    {
+      "day": 22,
+      "readings": [
+        {
+          "book": "Revelation",
+          "verses": "3:14-22"
+        }
+      ]
+    },
+    {
+      "day": 23,
+      "readings": [
+        {
+          "book": "Revelation",
+          "verses": "4"
+        }
+      ]
+    },
+    {
+      "day": 24,
+      "readings": [
+        {
+          "book": "Revelation",
+          "verses": "5"
+        }
+      ]
+    },
+    {
+      "day": 25,
+      "readings": [
+        {
+          "book": "Revelation",
+          "verses": "6:1-8"
+        }
+      ]
+    },
+    {
+      "day": 26,
+      "readings": [
+        {
+          "book": "Revelation",
+          "verses": "6:9-17"
+        }
+      ]
+    },
+    {
+      "day": 27,
+      "readings": [
+        {
+          "book": "Revelation",
+          "verses": "7:1-8"
+        }
+      ]
+    },
+    {
+      "day": 28,
+      "readings": [
+        {
+          "book": "Psalms",
+          "verses": "139"
+        }
+      ]
+    },
+    {
+      "day": 29,
+      "readings": [
+        {
+          "book": "Revelation",
+          "verses": "7:9-17"
+        }
+      ]
+    },
+    {
+      "day": 30,
+      "readings": [
+        {
+          "book": "Revelation",
+          "verses": "8"
+        }
+      ]
+    }
+  ]
+}

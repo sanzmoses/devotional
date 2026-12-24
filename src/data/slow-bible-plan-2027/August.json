@@ -1,0 +1,388 @@
+{
+  "month": "August",
+  "days": [
+    {
+      "day": 1,
+      "readings": [
+        {
+          "book": "Psalms",
+          "verses": "86"
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "readings": [
+        {
+          "book": "Colossians",
+          "verses": "3:1-11"
+        },
+        {
+          "book": "Amos",
+          "verses": "4"
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "readings": [
+        {
+          "book": "Colossians",
+          "verses": "3:12-25"
+        },
+        {
+          "book": "Amos",
+          "verses": "5"
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "readings": [
+        {
+          "book": "Colossians",
+          "verses": "4"
+        },
+        {
+          "book": "Amos",
+          "verses": "6"
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "readings": [
+        {
+          "book": "1 Thessalonians",
+          "verses": "1"
+        },
+        {
+          "book": "Amos",
+          "verses": "7"
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "readings": [
+        {
+          "book": "1 Thessalonians",
+          "verses": "2:1-12"
+        },
+        {
+          "book": "Amos",
+          "verses": "8"
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "readings": [
+        {
+          "book": "1 Thessalonians",
+          "verses": "2:13-20"
+        },
+        {
+          "book": "Amos",
+          "verses": "9"
+        }
+      ]
+    },
+    {
+      "day": 8,
+      "readings": [
+        {
+          "book": "Psalms",
+          "verses": "91"
+        }
+      ]
+    },
+    {
+      "day": 9,
+      "readings": [
+        {
+          "book": "1 Thessalonians",
+          "verses": "3"
+        },
+        {
+          "book": "Obadiah",
+          "verses": "1"
+        }
+      ]
+    },
+    {
+      "day": 10,
+      "readings": [
+        {
+          "book": "1 Thessalonians",
+          "verses": "4"
+        },
+        {
+          "book": "Jonah",
+          "verses": "1"
+        }
+      ]
+    },
+    {
+      "day": 11,
+      "readings": [
+        {
+          "book": "1 Thessalonians",
+          "verses": "5:1-11"
+        },
+        {
+          "book": "Jonah",
+          "verses": "2"
+        }
+      ]
+    },
+    {
+      "day": 12,
+      "readings": [
+        {
+          "book": "1 Thessalonians",
+          "verses": "5:12-28"
+        },
+        {
+          "book": "Jonah",
+          "verses": "3"
+        }
+      ]
+    },
+    {
+      "day": 13,
+      "readings": [
+        {
+          "book": "2 Thessalonians",
+          "verses": "1"
+        },
+        {
+          "book": "Jonah",
+          "verses": "4"
+        }
+      ]
+    },
+    {
+      "day": 14,
+      "readings": [
+        {
+          "book": "2 Thessalonians",
+          "verses": "2"
+        },
+        {
+          "book": "Micah",
+          "verses": "1"
+        }
+      ]
+    },
+    {
+      "day": 15,
+      "readings": [
+        {
+          "book": "Psalms",
+          "verses": "92"
+        }
+      ]
+    },
+    {
+      "day": 16,
+      "readings": [
+        {
+          "book": "2 Thessalonians",
+          "verses": "3"
+        },
+        {
+          "book": "Micah",
+          "verses": "2"
+        }
+      ]
+    },
+    {
+      "day": 17,
+      "readings": [
+        {
+          "book": "1 Timothy",
+          "verses": "1:1-11"
+        },
+        {
+          "book": "Micah",
+          "verses": "3"
+        }
+      ]
+    },
+    {
+      "day": 18,
+      "readings": [
+        {
+          "book": "1 Timothy",
+          "verses": "1:12-20"
+        },
+        {
+          "book": "Micah",
+          "verses": "4"
+        }
+      ]
+    },
+    {
+      "day": 19,
+      "readings": [
+        {
+          "book": "1 Timothy",
+          "verses": "2"
+        },
+        {
+          "book": "Micah",
+          "verses": "5"
+        }
+      ]
+    },
+    {
+      "day": 20,
+      "readings": [
+        {
+          "book": "1 Timothy",
+          "verses": "3"
+        },
+        {
+          "book": "Micah",
+          "verses": "6"
+        }
+      ]
+    },
+    {
+      "day": 21,
+      "readings": [
+        {
+          "book": "1 Timothy",
+          "verses": "4"
+        },
+        {
+          "book": "Micah",
+          "verses": "7"
+        }
+      ]
+    },
+    {
+      "day": 22,
+      "readings": [
+        {
+          "book": "Psalms",
+          "verses": "95"
+        }
+      ]
+    },
+    {
+      "day": 23,
+      "readings": [
+        {
+          "book": "1 Timothy",
+          "verses": "5:1-16"
+        },
+        {
+          "book": "Nahum",
+          "verses": "1"
+        }
+      ]
+    },
+    {
+      "day": 24,
+      "readings": [
+        {
+          "book": "1 Timothy",
+          "verses": "5:17-25"
+        },
+        {
+          "book": "Nahum",
+          "verses": "2"
+        }
+      ]
+    },
+    {
+      "day": 25,
+      "readings": [
+        {
+          "book": "1 Timothy",
+          "verses": "6:1-10"
+        },
+        {
+          "book": "Nahum",
+          "verses": "3"
+        }
+      ]
+    },
+    {
+      "day": 26,
+      "readings": [
+        {
+          "book": "1 Timothy",
+          "verses": "6:11-21"
+        },
+        {
+          "book": "Habakkuk",
+          "verses": "1"
+        }
+      ]
+    },
+    {
+      "day": 27,
+      "readings": [
+        {
+          "book": "2 Timothy",
+          "verses": "1"
+        },
+        {
+          "book": "Habakkuk",
+          "verses": "2"
+        }
+      ]
+    },
+    {
+      "day": 28,
+      "readings": [
+        {
+          "book": "2 Timothy",
+          "verses": "2:1-13"
+        },
+        {
+          "book": "Habakkuk",
+          "verses": "3"
+        }
+      ]
+    },
+    {
+      "day": 29,
+      "readings": [
+        {
+          "book": "Psalms",
+          "verses": "96"
+        }
+      ]
+    },
+    {
+      "day": 30,
+      "readings": [
+        {
+          "book": "2 Timothy",
+          "verses": "2:14-26"
+        },
+        {
+          "book": "Zephaniah",
+          "verses": "1"
+        }
+      ]
+    },
+    {
+      "day": 31,
+      "readings": [
+        {
+          "book": "2 Timothy",
+          "verses": "3"
+        },
+        {
+          "book": "Zephaniah",
+          "verses": "2"
+        }
+      ]
+    }
+  ]
+}

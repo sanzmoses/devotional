@@ -1,6 +1,45 @@
 # devotional
 
-This template should help get you started developing with Vue 3 in Vite.
+Daily Devotional: a Bible reading plan with text, audio, notes on every book and a bookshelf that fills as the year goes on. Made for phones first, with its own layout from 1000 pixels wide. Built with Vue 3 and Vite.
+
+## Reading plan
+
+Each year has its own folder of month files in `src/data`, and `src/data/plans.json` says which folder belongs to which year. A new year needs a new folder and a line there.
+
+Each day shows its readings in the order of the Bible, so the Old Testament comes first, whatever the order in the file.
+
+The text comes from the [Free Use Bible API](https://bible.helloao.org), which needs no key.
+
+The bookshelves follow the calendar, not the ticks. Every reading from the first day of the plan up to today counts as read (`src/composables/shelves.js`).
+
+## Voices
+
+`src/data/voices.js` lists the recordings a reader can choose from in the player. Three come from the same API. The others play from [OpenBible.com](https://openbible.com/audio/), the publisher's own site. The publisher has put its [files, audio included, in the public domain](https://berean.bible/terms.htm).
+
+To add a voice, measure its words per minute too. The listening times in the app depend on it.
+
+## Notes on the books
+
+`src/data/book-notes.json` holds what the app tells about each of the 66 books: who wrote it, when, for whom, what was happening, some trivia and the references. The app loads the file when a reader opens the first book.
+
+The notes are our own summaries of three sources:
+
+- The introductions in the [ESV Global Study Bible](https://www.esv.org/resources/esv-global-study-bible/). They are under copyright, so the notes only cite and link them. Don't copy their text.
+- Tyndale Open Study Notes and the Tyndale Open Bible Dictionary, both [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Adapted from Tyndale Open Study Notes. The original work by Tyndale House Publishers is available for free at http://www.tyndaleopenresources.com.
+
+Because of that license, `book-notes.json` is also CC BY-SA 4.0. Keep the credit in the pop-up when you change the notes.
+
+## Shared ticks
+
+Ticks are saved in the browser. Readers who share a code also sync them through Supabase.
+
+- `supabase/devotional_progress.sql` creates the tables and the three functions the app calls. It is safe to run again, for example in the Supabase SQL editor.
+- `.env.production` holds the two public Supabase values. Vite builds them into the site, so the web host needs no env file and no PHP.
+- Passwords go in `.env`, which git ignores. Never start a password's name with `VITE_`, because those values end up in the public site.
+
+## Deploy
+
+A push to `main` builds the site and uploads `dist` to Hostinger (`.github/workflows/deploy.yml`).
 
 ## Recommended IDE Setup
 

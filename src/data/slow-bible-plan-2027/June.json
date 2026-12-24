@@ -1,0 +1,379 @@
+{
+  "month": "June",
+  "days": [
+    {
+      "day": 1,
+      "readings": [
+        {
+          "book": "2 Corinthians",
+          "verses": "1:1-11"
+        },
+        {
+          "book": "2 Chronicles",
+          "verses": "4"
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "readings": [
+        {
+          "book": "2 Corinthians",
+          "verses": "1:12-24"
+        },
+        {
+          "book": "2 Chronicles",
+          "verses": "5"
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "readings": [
+        {
+          "book": "2 Corinthians",
+          "verses": "2"
+        },
+        {
+          "book": "2 Chronicles",
+          "verses": "6"
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "readings": [
+        {
+          "book": "2 Corinthians",
+          "verses": "3"
+        },
+        {
+          "book": "2 Chronicles",
+          "verses": "7"
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "readings": [
+        {
+          "book": "2 Corinthians",
+          "verses": "4"
+        },
+        {
+          "book": "2 Chronicles",
+          "verses": "8"
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "readings": [
+        {
+          "book": "Psalms",
+          "verses": "62"
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "readings": [
+        {
+          "book": "2 Corinthians",
+          "verses": "5:1-10"
+        },
+        {
+          "book": "2 Chronicles",
+          "verses": "9"
+        }
+      ]
+    },
+    {
+      "day": 8,
+      "readings": [
+        {
+          "book": "2 Corinthians",
+          "verses": "5:11-21"
+        },
+        {
+          "book": "2 Chronicles",
+          "verses": "10"
+        }
+      ]
+    },
+    {
+      "day": 9,
+      "readings": [
+        {
+          "book": "2 Corinthians",
+          "verses": "6"
+        },
+        {
+          "book": "2 Chronicles",
+          "verses": "11"
+        }
+      ]
+    },
+    {
+      "day": 10,
+      "readings": [
+        {
+          "book": "2 Corinthians",
+          "verses": "7:1-10"
+        },
+        {
+          "book": "2 Chronicles",
+          "verses": "12"
+        }
+      ]
+    },
+    {
+      "day": 11,
+      "readings": [
+        {
+          "book": "2 Corinthians",
+          "verses": "7:11-16"
+        },
+        {
+          "book": "2 Chronicles",
+          "verses": "13"
+        }
+      ]
+    },
+    {
+      "day": 12,
+      "readings": [
+        {
+          "book": "2 Corinthians",
+          "verses": "8:1-15"
+        },
+        {
+          "book": "2 Chronicles",
+          "verses": "14"
+        }
+      ]
+    },
+    {
+      "day": 13,
+      "readings": [
+        {
+          "book": "Psalms",
+          "verses": "63"
+        }
+      ]
+    },
+    {
+      "day": 14,
+      "readings": [
+        {
+          "book": "2 Corinthians",
+          "verses": "8:16-24"
+        },
+        {
+          "book": "2 Chronicles",
+          "verses": "15"
+        }
+      ]
+    },
+    {
+      "day": 15,
+      "readings": [
+        {
+          "book": "2 Corinthians",
+          "verses": "9"
+        },
+        {
+          "book": "2 Chronicles",
+          "verses": "16"
+        }
+      ]
+    },
+    {
+      "day": 16,
+      "readings": [
+        {
+          "book": "2 Corinthians",
+          "verses": "10"
+        },
+        {
+          "book": "2 Chronicles",
+          "verses": "17"
+        }
+      ]
+    },
+    {
+      "day": 17,
+      "readings": [
+        {
+          "book": "2 Corinthians",
+          "verses": "11:1-15"
+        },
+        {
+          "book": "2 Chronicles",
+          "verses": "18"
+        }
+      ]
+    },
+    {
+      "day": 18,
+      "readings": [
+        {
+          "book": "2 Corinthians",
+          "verses": "11:16-33"
+        },
+        {
+          "book": "2 Chronicles",
+          "verses": "19"
+        }
+      ]
+    },
+    {
+      "day": 19,
+      "readings": [
+        {
+          "book": "2 Corinthians",
+          "verses": "12:1-10"
+        },
+        {
+          "book": "2 Chronicles",
+          "verses": "20"
+        }
+      ]
+    },
+    {
+      "day": 20,
+      "readings": [
+        {
+          "book": "Psalms",
+          "verses": "65"
+        }
+      ]
+    },
+    {
+      "day": 21,
+      "readings": [
+        {
+          "book": "2 Corinthians",
+          "verses": "12:11-21"
+        },
+        {
+          "book": "2 Chronicles",
+          "verses": "21"
+        }
+      ]
+    },
+    {
+      "day": 22,
+      "readings": [
+        {
+          "book": "2 Corinthians",
+          "verses": "13"
+        },
+        {
+          "book": "2 Chronicles",
+          "verses": "22"
+        }
+      ]
+    },
+    {
+      "day": 23,
+      "readings": [
+        {
+          "book": "Galatians",
+          "verses": "1:1-9"
+        },
+        {
+          "book": "2 Chronicles",
+          "verses": "23"
+        }
+      ]
+    },
+    {
+      "day": 24,
+      "readings": [
+        {
+          "book": "Galatians",
+          "verses": "1:10-24"
+        },
+        {
+          "book": "2 Chronicles",
+          "verses": "24"
+        }
+      ]
+    },
+    {
+      "day": 25,
+      "readings": [
+        {
+          "book": "Galatians",
+          "verses": "2:1-10"
+        },
+        {
+          "book": "2 Chronicles",
+          "verses": "25"
+        }
+      ]
+    },
+    {
+      "day": 26,
+      "readings": [
+        {
+          "book": "Galatians",
+          "verses": "2:11-21"
+        },
+        {
+          "book": "2 Chronicles",
+          "verses": "26"
+        }
+      ]
+    },
+    {
+      "day": 27,
+      "readings": [
+        {
+          "book": "Psalms",
+          "verses": "66"
+        }
+      ]
+    },
+    {
+      "day": 28,
+      "readings": [
+        {
+          "book": "Galatians",
+          "verses": "3:1-14"
+        },
+        {
+          "book": "2 Chronicles",
+          "verses": "27"
+        }
+      ]
+    },
+    {
+      "day": 29,
+      "readings": [
+        {
+          "book": "Galatians",
+          "verses": "3:15-29"
+        },
+        {
+          "book": "2 Chronicles",
+          "verses": "28"
+        }
+      ]
+    },
+    {
+      "day": 30,
+      "readings": [
+        {
+          "book": "Galatians",
+          "verses": "4:1-20"
+        },
+        {
+          "book": "2 Chronicles",
+          "verses": "29"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,388 @@
+{
+  "month": "May",
+  "days": [
+    {
+      "day": 1,
+      "readings": [
+        {
+          "book": "1 Corinthians",
+          "verses": "4:14-21"
+        },
+        {
+          "book": "1 Chronicles",
+          "verses": "7"
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "readings": [
+        {
+          "book": "Psalms",
+          "verses": "42"
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "readings": [
+        {
+          "book": "1 Corinthians",
+          "verses": "5"
+        },
+        {
+          "book": "1 Chronicles",
+          "verses": "8"
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "readings": [
+        {
+          "book": "1 Corinthians",
+          "verses": "6:1-8"
+        },
+        {
+          "book": "1 Chronicles",
+          "verses": "9"
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "readings": [
+        {
+          "book": "1 Corinthians",
+          "verses": "6:9-20"
+        },
+        {
+          "book": "1 Chronicles",
+          "verses": "10"
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "readings": [
+        {
+          "book": "1 Corinthians",
+          "verses": "7:1-16"
+        },
+        {
+          "book": "1 Chronicles",
+          "verses": "11"
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "readings": [
+        {
+          "book": "1 Corinthians",
+          "verses": "7:17-24"
+        },
+        {
+          "book": "1 Chronicles",
+          "verses": "12"
+        }
+      ]
+    },
+    {
+      "day": 8,
+      "readings": [
+        {
+          "book": "1 Corinthians",
+          "verses": "7:25-40"
+        },
+        {
+          "book": "1 Chronicles",
+          "verses": "13"
+        }
+      ]
+    },
+    {
+      "day": 9,
+      "readings": [
+        {
+          "book": "Psalms",
+          "verses": "46"
+        }
+      ]
+    },
+    {
+      "day": 10,
+      "readings": [
+        {
+          "book": "1 Corinthians",
+          "verses": "8"
+        },
+        {
+          "book": "1 Chronicles",
+          "verses": "14"
+        }
+      ]
+    },
+    {
+      "day": 11,
+      "readings": [
+        {
+          "book": "1 Corinthians",
+          "verses": "9:1-18"
+        },
+        {
+          "book": "1 Chronicles",
+          "verses": "15"
+        }
+      ]
+    },
+    {
+      "day": 12,
+      "readings": [
+        {
+          "book": "1 Corinthians",
+          "verses": "9:19-27"
+        },
+        {
+          "book": "1 Chronicles",
+          "verses": "16"
+        }
+      ]
+    },
+    {
+      "day": 13,
+      "readings": [
+        {
+          "book": "1 Corinthians",
+          "verses": "10:1-13"
+        },
+        {
+          "book": "1 Chronicles",
+          "verses": "17"
+        }
+      ]
+    },
+    {
+      "day": 14,
+      "readings": [
+        {
+          "book": "1 Corinthians",
+          "verses": "10:14-33"
+        },
+        {
+          "book": "1 Chronicles",
+          "verses": "18"
+        }
+      ]
+    },
+    {
+      "day": 15,
+      "readings": [
+        {
+          "book": "1 Corinthians",
+          "verses": "11:1-16"
+        },
+        {
+          "book": "1 Chronicles",
+          "verses": "19"
+        }
+      ]
+    },
+    {
+      "day": 16,
+      "readings": [
+        {
+          "book": "Psalms",
+          "verses": "104"
+        }
+      ]
+    },
+    {
+      "day": 17,
+      "readings": [
+        {
+          "book": "1 Corinthians",
+          "verses": "11:17-34"
+        },
+        {
+          "book": "1 Chronicles",
+          "verses": "20"
+        }
+      ]
+    },
+    {
+      "day": 18,
+      "readings": [
+        {
+          "book": "1 Corinthians",
+          "verses": "12:1-11"
+        },
+        {
+          "book": "1 Chronicles",
+          "verses": "21"
+        }
+      ]
+    },
+    {
+      "day": 19,
+      "readings": [
+        {
+          "book": "1 Corinthians",
+          "verses": "12:12-31"
+        },
+        {
+          "book": "1 Chronicles",
+          "verses": "22"
+        }
+      ]
+    },
+    {
+      "day": 20,
+      "readings": [
+        {
+          "book": "1 Corinthians",
+          "verses": "13"
+        },
+        {
+          "book": "1 Chronicles",
+          "verses": "23"
+        }
+      ]
+    },
+    {
+      "day": 21,
+      "readings": [
+        {
+          "book": "1 Corinthians",
+          "verses": "14:1-14"
+        },
+        {
+          "book": "1 Chronicles",
+          "verses": "24"
+        }
+      ]
+    },
+    {
+      "day": 22,
+      "readings": [
+        {
+          "book": "1 Corinthians",
+          "verses": "14:15-25"
+        },
+        {
+          "book": "1 Chronicles",
+          "verses": "25"
+        }
+      ]
+    },
+    {
+      "day": 23,
+      "readings": [
+        {
+          "book": "Psalms",
+          "verses": "48"
+        }
+      ]
+    },
+    {
+      "day": 24,
+      "readings": [
+        {
+          "book": "1 Corinthians",
+          "verses": "14:26-40"
+        },
+        {
+          "book": "1 Chronicles",
+          "verses": "26"
+        }
+      ]
+    },
+    {
+      "day": 25,
+      "readings": [
+        {
+          "book": "1 Corinthians",
+          "verses": "15:1-19"
+        },
+        {
+          "book": "1 Chronicles",
+          "verses": "27"
+        }
+      ]
+    },
+    {
+      "day": 26,
+      "readings": [
+        {
+          "book": "1 Corinthians",
+          "verses": "15:20-34"
+        },
+        {
+          "book": "1 Chronicles",
+          "verses": "28"
+        }
+      ]
+    },
+    {
+      "day": 27,
+      "readings": [
+        {
+          "book": "1 Corinthians",
+          "verses": "15:35-49"
+        },
+        {
+          "book": "1 Chronicles",
+          "verses": "29"
+        }
+      ]
+    },
+    {
+      "day": 28,
+      "readings": [
+        {
+          "book": "1 Corinthians",
+          "verses": "15:50-58"
+        },
+        {
+          "book": "2 Chronicles",
+          "verses": "1"
+        }
+      ]
+    },
+    {
+      "day": 29,
+      "readings": [
+        {
+          "book": "1 Corinthians",
+          "verses": "16:1-12"
+        },
+        {
+          "book": "2 Chronicles",
+          "verses": "2"
+        }
+      ]
+    },
+    {
+      "day": 30,
+      "readings": [
+        {
+          "book": "Psalms",
+          "verses": "61"
+        }
+      ]
+    },
+    {
+      "day": 31,
+      "readings": [
+        {
+          "book": "1 Corinthians",
+          "verses": "16:13-24"
+        },
+        {
+          "book": "2 Chronicles",
+          "verses": "3"
+        }
+      ]
+    }
+  ]
+}

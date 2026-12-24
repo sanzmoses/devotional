@@ -14,5 +14,6 @@ export function formatReference(book, verses) {
 // Helper function to create the full Bible API URL
 export function createBibleApiUrl(book, verses, version = DEFAULT_VERSION) {
   const reference = formatReference(book, verses)
-  return `${BIBLE_API_BASE_URL}/${reference}?translation=${version}`
+  // Without the second parameter, "Obadiah 1" returns verse 1 instead of the whole chapter
+  return `${BIBLE_API_BASE_URL}/${reference}?translation=${version}&single_chapter_book_matching=indifferent`
 }

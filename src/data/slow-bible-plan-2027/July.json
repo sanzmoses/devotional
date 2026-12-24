@@ -1,0 +1,392 @@
+{
+  "month": "July",
+  "days": [
+    {
+      "day": 1,
+      "readings": [
+        {
+          "book": "Galatians",
+          "verses": "4:21-31"
+        },
+        {
+          "book": "2 Chronicles",
+          "verses": "30"
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "readings": [
+        {
+          "book": "Galatians",
+          "verses": "5:1-15"
+        },
+        {
+          "book": "2 Chronicles",
+          "verses": "31"
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "readings": [
+        {
+          "book": "Galatians",
+          "verses": "5:16-26"
+        },
+        {
+          "book": "2 Chronicles",
+          "verses": "32"
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "readings": [
+        {
+          "book": "Psalms",
+          "verses": "67"
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "readings": [
+        {
+          "book": "Galatians",
+          "verses": "6"
+        },
+        {
+          "book": "2 Chronicles",
+          "verses": "33"
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "readings": [
+        {
+          "book": "Ephesians",
+          "verses": "1:1-14"
+        },
+        {
+          "book": "2 Chronicles",
+          "verses": "34"
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "readings": [
+        {
+          "book": "Ephesians",
+          "verses": "1:15-23"
+        },
+        {
+          "book": "2 Chronicles",
+          "verses": "35"
+        }
+      ]
+    },
+    {
+      "day": 8,
+      "readings": [
+        {
+          "book": "Ephesians",
+          "verses": "2:1-10"
+        },
+        {
+          "book": "2 Chronicles",
+          "verses": "36"
+        }
+      ]
+    },
+    {
+      "day": 9,
+      "readings": [
+        {
+          "book": "Ephesians",
+          "verses": "2:11-22"
+        },
+        {
+          "book": "Hosea",
+          "verses": "1"
+        }
+      ]
+    },
+    {
+      "day": 10,
+      "readings": [
+        {
+          "book": "Ephesians",
+          "verses": "3"
+        },
+        {
+          "book": "Hosea",
+          "verses": "2"
+        }
+      ]
+    },
+    {
+      "day": 11,
+      "readings": [
+        {
+          "book": "Psalms",
+          "verses": "71"
+        }
+      ]
+    },
+    {
+      "day": 12,
+      "readings": [
+        {
+          "book": "Ephesians",
+          "verses": "4:1-16"
+        },
+        {
+          "book": "Hosea",
+          "verses": "3"
+        }
+      ]
+    },
+    {
+      "day": 13,
+      "readings": [
+        {
+          "book": "Ephesians",
+          "verses": "4:17-32"
+        },
+        {
+          "book": "Hosea",
+          "verses": "4"
+        }
+      ]
+    },
+    {
+      "day": 14,
+      "readings": [
+        {
+          "book": "Ephesians",
+          "verses": "5:1-20"
+        },
+        {
+          "book": "Hosea",
+          "verses": "5"
+        }
+      ]
+    },
+    {
+      "day": 15,
+      "readings": [
+        {
+          "book": "Ephesians",
+          "verses": "5:21-33"
+        },
+        {
+          "book": "Hosea",
+          "verses": "6"
+        }
+      ]
+    },
+    {
+      "day": 16,
+      "readings": [
+        {
+          "book": "Ephesians",
+          "verses": "6:1-9"
+        },
+        {
+          "book": "Hosea",
+          "verses": "7"
+        }
+      ]
+    },
+    {
+      "day": 17,
+      "readings": [
+        {
+          "book": "Ephesians",
+          "verses": "6:10-24"
+        },
+        {
+          "book": "Hosea",
+          "verses": "8"
+        }
+      ]
+    },
+    {
+      "day": 18,
+      "readings": [
+        {
+          "book": "Psalms",
+          "verses": "73"
+        }
+      ]
+    },
+    {
+      "day": 19,
+      "readings": [
+        {
+          "book": "Philippians",
+          "verses": "1:1-11"
+        },
+        {
+          "book": "Hosea",
+          "verses": "9"
+        }
+      ]
+    },
+    {
+      "day": 20,
+      "readings": [
+        {
+          "book": "Philippians",
+          "verses": "1:12-30"
+        },
+        {
+          "book": "Hosea",
+          "verses": "10"
+        }
+      ]
+    },
+    {
+      "day": 21,
+      "readings": [
+        {
+          "book": "Philippians",
+          "verses": "2:1-18"
+        },
+        {
+          "book": "Hosea",
+          "verses": "11"
+        }
+      ]
+    },
+    {
+      "day": 22,
+      "readings": [
+        {
+          "book": "Philippians",
+          "verses": "2:19-30"
+        },
+        {
+          "book": "Hosea",
+          "verses": "12"
+        }
+      ]
+    },
+    {
+      "day": 23,
+      "readings": [
+        {
+          "book": "Philippians",
+          "verses": "3:1-11"
+        },
+        {
+          "book": "Hosea",
+          "verses": "13"
+        }
+      ]
+    },
+    {
+      "day": 24,
+      "readings": [
+        {
+          "book": "Philippians",
+          "verses": "3:12-21"
+        },
+        {
+          "book": "Hosea",
+          "verses": "14"
+        }
+      ]
+    },
+    {
+      "day": 25,
+      "readings": [
+        {
+          "book": "Psalms",
+          "verses": "84"
+        }
+      ]
+    },
+    {
+      "day": 26,
+      "readings": [
+        {
+          "book": "Philippians",
+          "verses": "4:1-9"
+        },
+        {
+          "book": "Joel",
+          "verses": "1"
+        }
+      ]
+    },
+    {
+      "day": 27,
+      "readings": [
+        {
+          "book": "Philippians",
+          "verses": "4:10-23"
+        },
+        {
+          "book": "Joel",
+          "verses": "2"
+        }
+      ]
+    },
+    {
+      "day": 28,
+      "readings": [
+        {
+          "book": "Colossians",
+          "verses": "1:1-14"
+        },
+        {
+          "book": "Joel",
+          "verses": "3"
+        }
+      ]
+    },
+    {
+      "day": 29,
+      "readings": [
+        {
+          "book": "Colossians",
+          "verses": "1:15-29"
+        },
+        {
+          "book": "Amos",
+          "verses": "1"
+        }
+      ]
+    },
+    {
+      "day": 30,
+      "readings": [
+        {
+          "book": "Colossians",
+          "verses": "2:1-15"
+        },
+        {
+          "book": "Amos",
+          "verses": "2"
+        }
+      ]
+    },
+    {
+      "day": 31,
+      "readings": [
+        {
+          "book": "Colossians",
+          "verses": "2:16-23"
+        },
+        {
+          "book": "Amos",
+          "verses": "3"
+        }
+      ]
+    }
+  ]
+}
