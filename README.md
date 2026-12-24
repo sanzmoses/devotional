@@ -8,9 +8,15 @@ Each year has its own folder of month files in `src/data`, and `src/data/plans.j
 
 Each day shows its readings in the order of the Bible, so the Old Testament comes first, whatever the order in the file.
 
-Text and audio come from the [Free Use Bible API](https://bible.helloao.org), which needs no key.
+The text comes from the [Free Use Bible API](https://bible.helloao.org), which needs no key.
 
 The bookshelves follow the calendar, not the ticks. Every reading from the first day of the plan up to today counts as read (`src/composables/shelves.js`).
+
+## Voices
+
+`src/data/voices.js` lists the recordings a reader can choose from in the player. Three come from the same API. The others play from [OpenBible.com](https://openbible.com/audio/), the publisher's own site. The publisher has put its [files, audio included, in the public domain](https://berean.bible/terms.htm).
+
+To add a voice, measure its words per minute too. The listening times in the app depend on it.
 
 ## Notes on the books
 

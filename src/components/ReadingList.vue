@@ -3,6 +3,7 @@ import { computed } from 'vue'
 import { Check } from 'lucide-vue-next'
 import { readingsOn } from '../data/reading-plan.js'
 import { today } from '../composables/today.js'
+import { minutesToHear } from '../composables/voice.js'
 import { useProgressStore } from '../stores/progress.js'
 
 const POETRY_AND_PROPHETS = new Set([
@@ -38,7 +39,7 @@ const names = (list) => new Intl.ListFormat('en', { type: 'conjunction' }).forma
       <svg viewBox="0 0 22 52" aria-hidden="true"><path d="M0 0h22v52l-11-9-11 9z" :fill="ribbon(reading)" /></svg>
       <RouterLink :to="`/read/${day}/${index}`" :aria-current="index === current ? 'page' : undefined">
         <b>{{ reading.label }}</b>
-        <span>About {{ reading.minutes }} min to hear{{ reading.verses ? ', full chapter' : '' }}</span>
+        <span>About {{ minutesToHear(reading) }} min to hear{{ reading.verses ? ', full chapter' : '' }}</span>
         <span v-if="progress.readByOthers(day, reading.ref).length">{{ names(progress.readByOthers(day, reading.ref)) }} read this</span>
       </RouterLink>
       <button

@@ -9,6 +9,7 @@ import ReadingList from '../components/ReadingList.vue'
 import { FIRST_DAY, LAST_DAY, addDays, dayDate, isPlanDay, nearestPlanDay, readingsOn } from '../data/reading-plan.js'
 import { isWide } from '../composables/screen.js'
 import { today } from '../composables/today.js'
+import { minutesToHear } from '../composables/voice.js'
 import { loadChapter } from '../services/bible.js'
 import { usePlayerStore } from '../stores/player.js'
 import { useProgressStore } from '../stores/progress.js'
@@ -40,7 +41,7 @@ const onDatePicked = (event) => {
   if (isPlanDay(event.target.value)) showDay(event.target.value)
 }
 
-const minutes = computed(() => readings.value.reduce((sum, reading) => sum + reading.minutes, 0))
+const minutes = computed(() => readings.value.reduce((sum, reading) => sum + minutesToHear(reading), 0))
 const isPlayingDay = computed(() => player.isPlaying && player.track.day === day.value)
 const canContinue = computed(() =>
   player.track?.day === day.value && player.position > 0 && player.position < player.length - 1)

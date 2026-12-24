@@ -8,6 +8,7 @@ import { showBook } from '../composables/book-details.js'
 import { isWide } from '../composables/screen.js'
 import { today } from '../composables/today.js'
 import { settings } from '../composables/settings.js'
+import { minutesToHear } from '../composables/voice.js'
 import { TRANSLATION_NAME, esvUrl, formatPassage, loadChapter } from '../services/bible.js'
 import { usePlayerStore } from '../stores/player.js'
 import { useProgressStore } from '../stores/progress.js'
@@ -96,7 +97,7 @@ function finish() {
       </button>
 
       <button v-if="!player.isTrack(day, index)" type="button" class="button listen" @click="player.play(day, index)">
-        Listen to this chapter, {{ reading.minutes }} min
+        Listen to this chapter, {{ minutesToHear(reading) }} min
       </button>
 
       <div v-if="hasFailed" class="box message" role="alert">

@@ -85,7 +85,7 @@ h1, h2 {
 h1 { font-size: 32px; }
 h2 { font-size: 24px; }
 
-button, input { font: inherit; color: inherit; }
+button, input, select { font: inherit; color: inherit; }
 
 button {
   padding: 0;

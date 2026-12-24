@@ -12,7 +12,7 @@ const route = useRoute()
 const player = usePlayerStore()
 
 // The player shows while reading, and everywhere once the reader has started it
-const showPlayer = computed(() => player.track && (route.name === 'read' || player.isPlaying || player.position > 0))
+const showPlayer = computed(() => player.track && (route.name === 'read' || player.hasPlayed))
 
 // Safari marks the focus after a tap too. In app.css, only readers who use the keyboard see the mark.
 const noteInput = ({ type }) => {

@@ -1,11 +1,7 @@
-// Bible text and audio from the Free Use Bible API (https://bible.helloao.org). No key needed.
+// Bible text from the Free Use Bible API (https://bible.helloao.org). No key needed.
 const TEXT_URL = 'https://bible.helloao.org/api/BSB'
-const AUDIO_URL = 'https://audio.bible.helloao.org/api/BSB'
 
 export const TRANSLATION_NAME = 'Berean Standard Bible'
-
-// Built without asking the API first, because phones only allow play() directly after a tap
-export const audioUrl = ({ bookId, chapter }) => `${AUDIO_URL}/${bookId}/${chapter}/audio/souer.mp3`
 
 /** Address of a passage such as "Acts 5:12-23" in the English Standard Version */
 export const esvUrl = (passage) =>

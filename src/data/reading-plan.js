@@ -2,7 +2,6 @@ import plansConfig from './plans.json'
 import { BIBLE_BOOKS, findBook } from './bible-books.js'
 
 const MONTH_NAMES = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
-const WORDS_PER_MINUTE = 177 // measured speed of the recording we play
 
 const plan = plansConfig.plans.find((p) => p.isDefault)
 const monthFiles = import.meta.glob('./slow-bible-plan*/*.json', { eager: true, import: 'default' })
@@ -38,7 +37,7 @@ const createReading = ({ book, verses }) => {
     testament: details.testament,
     chapter: Number(chapter),
     verses: range ? range.split('-').map(Number) : null,
-    minutes: Math.max(1, Math.round(details.words[chapter - 1] / WORDS_PER_MINUTE)),
+    words: details.words[chapter - 1],
   }
 }
 

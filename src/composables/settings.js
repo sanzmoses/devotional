@@ -11,7 +11,7 @@ const load = () => {
 }
 
 // Choices that stay on this phone
-export const settings = reactive({ textSize: 20, playbackRate: 1, ...load() })
+export const settings = reactive({ textSize: 20, playbackRate: 1, voice: null, ...load() })
 
 watch(settings, () => {
   try {
