@@ -6,6 +6,8 @@ Daily Devotional: a Bible reading plan with text, audio, notes on every book and
 
 Each year has its own folder of month files in `src/data`, and `src/data/plans.json` says which folder belongs to which year. A new year needs a new folder and a line there.
 
+Each day shows its readings in the order of the Bible, so the Old Testament comes first, whatever the order in the file.
+
 Text and audio come from the [Free Use Bible API](https://bible.helloao.org), which needs no key.
 
 The bookshelves follow the calendar, not the ticks. Every reading from the first day of the plan up to today counts as read (`src/composables/shelves.js`).

@@ -25,7 +25,7 @@ export const addDays = (key, count) => {
 
 const createReading = ({ book, verses }) => {
   const [chapter, range] = verses.split(':')
-  const { id, testament, words } = findBook(book)
+  const details = findBook(book)
   const name = book === 'Psalms' ? 'Psalm' : book // one chapter is "Psalm 24"
 
   return {
@@ -33,21 +33,23 @@ const createReading = ({ book, verses }) => {
     label: `${name} ${verses.replace('-', '–')}`,
     chapterLabel: `${name} ${chapter}`,
     book,
-    bookId: id,
-    testament,
+    bookId: details.id,
+    bookNumber: BIBLE_BOOKS.indexOf(details) + 1,
+    testament: details.testament,
     chapter: Number(chapter),
     verses: range ? range.split('-').map(Number) : null,
-    minutes: Math.max(1, Math.round(words[chapter - 1] / WORDS_PER_MINUTE)),
+    minutes: Math.max(1, Math.round(details.words[chapter - 1] / WORDS_PER_MINUTE)),
   }
 }
 
-// Map of day key to that day's readings, in date order
+// Map of day key to that day's readings, in date order. Every day starts with the Old Testament and ends with the New.
 export const PLAN_DAYS = new Map()
 
 for (const [year, directory] of Object.entries(plan.years)) {
   MONTH_NAMES.forEach((monthName, monthIndex) => {
     for (const { day, readings } of monthFiles[`./${directory}/${monthName}.json`].days) {
-      PLAN_DAYS.set(`${year}-${twoDigits(monthIndex + 1)}-${twoDigits(day)}`, readings.map(createReading))
+      const inBibleOrder = readings.map(createReading).sort((a, b) => a.bookNumber - b.bookNumber)
+      PLAN_DAYS.set(`${year}-${twoDigits(monthIndex + 1)}-${twoDigits(day)}`, inBibleOrder)
     }
   })
 }
