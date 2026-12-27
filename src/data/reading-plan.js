@@ -35,6 +35,7 @@ const createReading = ({ book, verses }) => {
     bookId: details.id,
     bookNumber: BIBLE_BOOKS.indexOf(details) + 1,
     testament: details.testament,
+    group: details.group,
     chapter: Number(chapter),
     verses: range ? range.split('-').map(Number) : null,
     words: details.words[chapter - 1],
@@ -85,10 +86,11 @@ const chapterShare = (key, day) => {
 
 /** How much of a testament the plan has covered from its first day up to and including this one */
 export function testamentProgress(testament, day) {
-  const books = BIBLE_BOOKS.filter((book) => book.testament === testament).map(({ name, words }) => {
+  const books = BIBLE_BOOKS.filter((book) => book.testament === testament).map(({ name, group, words }) => {
     const shares = words.map((_, index) => chapterShare(`${name} ${index + 1}`, day))
     return {
       name,
+      group,
       chapters: words.length,
       done: shares.filter((share) => share === 1).length,
       share: shares.reduce((sum, share) => sum + share, 0) / words.length,

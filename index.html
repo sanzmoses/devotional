@@ -4,12 +4,24 @@
     <meta charset="UTF-8">
     <link rel="icon" href="src/assets/favicon-32x32.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <meta name="theme-color" content="#5b1029">
+    <meta name="theme-color" content="#17494c">
     <meta name="description" content="A daily Bible reading plan with text, audio and a bookshelf that fills as you read.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,700;1,400&family=Alegreya+Sans:wght@400;700&display=swap">
+    <link rel="stylesheet" href="/src/assets/themes.css">
+    <link rel="stylesheet" href="/src/assets/app.css">
     <title>Daily Devotional</title>
+    <script>
+      // The reader's colours, before the first paint. The app goes on with it in composables/theme.js.
+      {
+        let saved
+        try { saved = JSON.parse(localStorage.getItem('devotional-settings')) } catch {}
+        const { theme = 'storybook', mode = 'auto' } = saved ?? {}
+        const isDark = mode === 'auto' ? matchMedia('(prefers-color-scheme: dark)').matches : mode === 'dark'
+        Object.assign(document.documentElement.dataset, { theme, mode: isDark ? 'dark' : 'light' })
+      }
+    </script>
   </head>
   <body>
     <div id="app"></div>

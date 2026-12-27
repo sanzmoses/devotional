@@ -1,6 +1,5 @@
 {
   "GEN": {
-    "group": "Law",
     "writer": "Traditionally Moses",
     "writerNote": "The book doesn’t name its writer. Other parts of the Bible and old tradition point to Moses, but many scholars think later editors joined several sources.",
     "date": "1400s or 1200s BC, if by Moses",
@@ -24,7 +23,6 @@
     }
   },
   "EXO": {
-    "group": "Law",
     "writer": "Traditionally Moses",
     "writerNote": "The book says that Moses wrote down words from God, and Jesus spoke of Moses as the writer. Some scholars think an editor joined several texts long after Moses died.",
     "date": "1400s or 1200s BC, if by Moses",
@@ -48,7 +46,6 @@
     }
   },
   "LEV": {
-    "group": "Law",
     "writer": "Traditionally Moses",
     "writerNote": "Jewish tradition and the early church named Moses. The book says many times that God gave him these laws, but never that he wrote them down.",
     "date": "1400s or 1200s BC, if by Moses",
@@ -72,7 +69,6 @@
     }
   },
   "NUM": {
-    "group": "Law",
     "writer": "Traditionally Moses",
     "writerNote": "The book says that Moses wrote down the stages of the journey. Until the 1800s, nearly all Jews and Christians called him the writer, but many scholars now think of later editors.",
     "date": "1400s or 1200s BC, if by Moses",
@@ -96,7 +92,6 @@
     }
   },
   "DEU": {
-    "group": "Law",
     "writer": "Traditionally Moses",
     "writerNote": "Old Jewish and Christian tradition names Moses, though the story of his death was added later. Others think an unknown writer wrote it hundreds of years after him.",
     "date": "About 1400–1200 BC, or the 600s BC",
@@ -120,7 +115,6 @@
     }
   },
   "JOS": {
-    "group": "History",
     "writer": "Unknown",
     "writerNote": "The book never says who wrote it. Old Jewish tradition names Joshua, and in some places the Hebrew text says “we,” perhaps from people who were there.",
     "date": "About 1375–1045 BC, or later",
@@ -144,7 +138,6 @@
     }
   },
   "JDG": {
-    "group": "History",
     "writer": "Unknown",
     "writerNote": "The Bible never says who wrote it. Samuel is the traditional answer, but it may be by someone later who used older written sources.",
     "date": "By King David’s time, about 1010–970 BC",
@@ -167,7 +160,6 @@
     }
   },
   "RUT": {
-    "group": "History",
     "writer": "Unknown",
     "writerNote": "The book doesn’t name its writer. One guess is someone close to King David, perhaps Samuel, Nathan, or Abiathar.",
     "date": "After about 1010 BC",
@@ -191,7 +183,6 @@
     }
   },
   "1SA": {
-    "group": "History",
     "writer": "Unknown",
     "writerNote": "The book is named after Samuel, who may have written parts of it, but it goes on after his death. The prophets Nathan and Gad may have added more.",
     "date": "About 970–930 BC, or later",
@@ -215,7 +206,6 @@
     }
   },
   "2SA": {
-    "group": "History",
     "writer": "Unknown",
     "writerNote": "It is probably by the same person as First Samuel. Samuel had already died, so some suggest people from David’s time, such as Ahimaaz or Hushai.",
     "date": "About 970–930 BC, or later",
@@ -239,7 +229,6 @@
     }
   },
   "1KI": {
-    "group": "History",
     "writer": "Unknown",
     "writerNote": "Old Jewish tradition names the prophet Jeremiah. The writer seems to have seen Jerusalem fall, and could use palace and temple records.",
     "date": "After 586 BC, perhaps 561–539 BC",
@@ -263,7 +252,6 @@
     }
   },
   "2KI": {
-    "group": "History",
     "writer": "Unknown",
     "writerNote": "First and Second Kings don’t name their writer, though Jewish tradition says it was the prophet Jeremiah. The writer may have seen some of the events that led to Jerusalem’s fall.",
     "date": "After 586 BC, perhaps 561–539 BC",
@@ -287,7 +275,6 @@
     }
   },
   "1CH": {
-    "group": "History",
     "writer": "Unknown, traditionally Ezra",
     "writerNote": "The book gives no name, so the writer is simply called “the Chronicler.” He was probably a priest or another temple worker who could use the temple’s records.",
     "date": "About 400 BC",
@@ -311,7 +298,6 @@
     }
   },
   "2CH": {
-    "group": "History",
     "writer": "Unknown, traditionally Ezra",
     "writerNote": "First and Second Chronicles are a single book in the Hebrew Bible. Many scholars support the old tradition that Ezra wrote it, but others don’t.",
     "date": "About 400 BC",
@@ -335,7 +321,6 @@
     }
   },
   "EZR": {
-    "group": "History",
     "writer": "Traditionally Ezra, a priest and teacher",
     "writerNote": "Part of the book is in Ezra’s own words, with “I” and “me.” He may have put the whole book together, or a historian may have done it later.",
     "date": "Probably in the 400s BC",
@@ -359,7 +344,6 @@
     }
   },
   "NEH": {
-    "group": "History",
     "writer": "Traditionally Ezra, using Nehemiah’s records",
     "writerNote": "The book doesn’t name its writer. Much of it is Nehemiah’s own account, and many scholars think one person wrote both Ezra and Nehemiah.",
     "date": "After about 432 BC",
@@ -383,7 +367,6 @@
     }
   },
   "EST": {
-    "group": "History",
     "writer": "Unknown",
     "writerNote": "The writer knew life at the Persian court well. Some in the early church suggested Ezra, and others Mordecai, Esther’s cousin, who writes down events in the story.",
     "date": "About 460–331 BC",
@@ -407,7 +390,6 @@
     }
   },
   "JOB": {
-    "group": "Poetry and wisdom",
     "writer": "Unknown, probably an Israelite",
     "writerNote": "The writer was skilled with proverbs and knew a lot about nature and other cultures. Some scholars think the book brings together the work of several people.",
     "date": "Uncertain",
@@ -431,7 +413,6 @@
     }
   },
   "PSA": {
-    "group": "Poetry and wisdom",
     "writer": "David and many others",
     "writerNote": "The titles link 73 of the 150 psalms to David, and others to Asaph, Korah’s family, Solomon, and Moses. “Of David” can also mean “for David,” so some may not be his own.",
     "date": "Over about 1,000 years",
@@ -455,7 +436,6 @@
     }
   },
   "PRO": {
-    "group": "Poetry and wisdom",
     "writer": "Solomon and other wise teachers",
     "writerNote": "The book names Solomon, a group called “the wise,” Agur, and Lemuel. Scholars don’t agree on whether Solomon wrote the first nine chapters.",
     "date": "About 970–700 BC",
@@ -479,7 +459,6 @@
     }
   },
   "ECC": {
-    "group": "Poetry and wisdom",
     "writer": "“The Teacher,” perhaps King Solomon",
     "writerNote": "The Teacher is called a king and a son of David, which points to Solomon. Some scholars think a later writer spoke in Solomon’s role to present his own ideas.",
     "date": "About 940 BC, or centuries later",
@@ -503,7 +482,6 @@
     }
   },
   "SNG": {
-    "group": "Poetry and wisdom",
     "writer": "Unknown, traditionally Solomon",
     "writerNote": "The first line can mean that Solomon wrote it, or that it was written for him. Some scholars think he wrote only part of it, or none.",
     "date": "About 960–931 BC, or later",
@@ -527,7 +505,6 @@
     }
   },
   "ISA": {
-    "group": "Major prophets",
     "writer": "Isaiah, a prophet in Jerusalem",
     "writerNote": "Jesus and the New Testament writers quote the book as Isaiah’s words. Many scholars think that unknown authors wrote chapters 40–66 much later, in connection with the exile in Babylon.",
     "date": "About 740–681 BC, parts maybe later",
@@ -551,7 +528,6 @@
     }
   },
   "JER": {
-    "group": "Major prophets",
     "writer": "Jeremiah, with his secretary Baruch",
     "writerNote": "Jeremiah spoke his messages aloud, and Baruch wrote them on a scroll. Few people doubt that most of the book is his, but some parts are debated, above all chapter 52.",
     "date": "About 627–580 BC",
@@ -575,7 +551,6 @@
     }
   },
   "LAM": {
-    "group": "Major prophets",
     "writer": "Unknown, traditionally Jeremiah",
     "writerNote": "Tradition points to Jeremiah, who also wrote songs of mourning for King Josiah. Many scholars doubt it, because the book names no writer and its style differs from the book of Jeremiah.",
     "date": "Probably soon after 586 BC",
@@ -599,7 +574,6 @@
     }
   },
   "EZK": {
-    "group": "Major prophets",
     "writer": "Ezekiel, a priest taken to Babylon",
     "writerNote": "The opening verses present the book as Ezekiel’s own words. It says he lived in Babylon, but many scholars think he taught in Judah until Jerusalem fell.",
     "date": "About 593–571 BC",
@@ -623,7 +597,6 @@
     }
   },
   "DAN": {
-    "group": "Major prophets",
     "writer": "Traditionally Daniel, an exile in Babylon",
     "writerNote": "Jewish and Christian tradition says that Daniel wrote the whole book, but some scholars argue for a later writer. Daniel speaks as “I” in the visions, but chapters 1–6 talk about him as “he.”",
     "date": "Late 500s BC or about 165 BC",
@@ -647,7 +620,6 @@
     }
   },
   "HOS": {
-    "group": "Minor prophets",
     "writer": "Hosea, a prophet in the kingdom of Israel",
     "writerNote": "Nothing is known about Hosea outside this book. He or his followers probably wrote it down later, and the parts about Judah and future blessings are debated.",
     "date": "Late 700s BC",
@@ -671,7 +643,6 @@
     }
   },
   "JOL": {
-    "group": "Minor prophets",
     "writer": "Joel, son of Pethuel",
     "writerNote": "The first verse names Joel and his father, and the Bible says nothing more about him. He was probably from Jerusalem and close to the temple priests.",
     "date": "Uncertain, perhaps after 538 BC",
@@ -695,7 +666,6 @@
     }
   },
   "AMO": {
-    "group": "Minor prophets",
     "writer": "Amos, a farmer from Tekoa in Judah",
     "writerNote": "The many “I” passages suggest that Amos himself wrote down much of the book. But some think that his words were passed on by mouth for a long time first.",
     "date": "About 760–750 BC",
@@ -719,7 +689,6 @@
     }
   },
   "OBA": {
-    "group": "Minor prophets",
     "writer": "Obadiah, a prophet, probably from Judah",
     "writerNote": "Almost nothing is known about him, not even his father’s name. The book’s deep concern for Judah suggests that this was his home.",
     "date": "About 586 BC or soon after",
@@ -743,7 +712,6 @@
     }
   },
   "JON": {
-    "group": "Minor prophets",
     "writer": "Unknown, traditionally Jonah",
     "writerNote": "The book doesn’t say who wrote it. Tradition names Jonah himself, but it may also have been someone close to him or a later writer.",
     "date": "The 700s BC or much later",
@@ -767,7 +735,6 @@
     }
   },
   "MIC": {
-    "group": "Minor prophets",
     "writer": "Micah, a prophet from Moresheth",
     "writerNote": "The first verse names Micah and his home town. Some think that a later editor finished the book after the exile in Babylon, because parts speak of a return.",
     "date": "Late 700s BC",
@@ -791,7 +758,6 @@
     }
   },
   "NAM": {
-    "group": "Minor prophets",
     "writer": "Nahum, a prophet",
     "writerNote": "Nothing is known about Nahum outside this book. It calls him an Elkoshite, which probably means that he came from a town called Elkosh, perhaps in Judah.",
     "date": "About 663–612 BC",
@@ -815,7 +781,6 @@
     }
   },
   "HAB": {
-    "group": "Minor prophets",
     "writer": "Habakkuk, a prophet of Judah",
     "writerNote": "The book calls him a prophet, and little else is known about him. Notes about music in the last chapter suggest that he may have helped with the music in the temple.",
     "date": "About 645–605 BC",
@@ -839,7 +804,6 @@
     }
   },
   "ZEP": {
-    "group": "Minor prophets",
     "writer": "Zephaniah, a prophet in Jerusalem",
     "writerNote": "The book opens with four generations of his family, back to a man called Hezekiah. Some say that this was King Hezekiah, but others doubt it.",
     "date": "About 635–622 BC",
@@ -863,7 +827,6 @@
     }
   },
   "HAG": {
-    "group": "Minor prophets",
     "writer": "Haggai, a prophet in Jerusalem",
     "writerNote": "The book doesn’t say who wrote it down, but it was probably Haggai himself. The book of Ezra also mentions his work, but nothing is known about his family.",
     "date": "About 520 BC",
@@ -887,7 +850,6 @@
     }
   },
   "ZEC": {
-    "group": "Minor prophets",
     "writer": "Zechariah, a prophet and priest",
     "writerNote": "Zechariah probably wrote down his own messages, although the book doesn’t say so. Some scholars think that other writers produced the last six chapters.",
     "date": "About 520–518 BC, and perhaps later",
@@ -911,7 +873,6 @@
     }
   },
   "MAL": {
-    "group": "Minor prophets",
     "writer": "Malachi, a prophet",
     "writerNote": "Malachi means “my messenger,” and some scholars think that it isn’t a personal name at all. One old tradition says that the messenger was Ezra.",
     "date": "About 490–430 BC",
@@ -935,7 +896,6 @@
     }
   },
   "MAT": {
-    "group": "Gospels",
     "writer": "Matthew, a former tax collector",
     "writerNote": "The book doesn’t name its writer, but the early church said it was Matthew, one of the 12 apostles. In the 1800s, some scholars began to doubt this, because the book seems to use Mark as a source.",
     "date": "About AD 55–80",
@@ -959,7 +919,6 @@
     }
   },
   "MRK": {
-    "group": "Gospels",
     "writer": "John Mark, a helper of the apostle Peter",
     "writerNote": "Papias, a Christian writer of the early AD 100s, said that Mark wrote down what Peter remembered. The early church agreed, though some scholars now doubt it.",
     "date": "About AD 55–70",
@@ -983,7 +942,6 @@
     }
   },
   "LUK": {
-    "group": "Gospels",
     "writer": "Luke, a doctor who traveled with Paul",
     "writerNote": "The book doesn’t name its writer, but tradition says it was Luke. He had not been with Jesus himself, so he used eyewitness reports and written sources.",
     "date": "About AD 60, or AD 70–90",
@@ -1007,7 +965,6 @@
     }
   },
   "JHN": {
-    "group": "Gospels",
     "writer": "John, one of the 12 disciples",
     "writerNote": "The book says that it comes from “the disciple whom Jesus loved,” but it never names him. Early church leaders said he was the apostle John, though some scholars disagree.",
     "date": "About AD 70–100",
@@ -1031,7 +988,6 @@
     }
   },
   "ACT": {
-    "group": "History",
     "writer": "Luke, a doctor",
     "writerNote": "The book doesn’t name its writer. Early church tradition points to Luke, who traveled with Paul. Parts of the story say “we,” as if the writer was there.",
     "date": "About AD 62",
@@ -1055,7 +1011,6 @@
     }
   },
   "ROM": {
-    "group": "Letters of Paul",
     "writer": "The apostle Paul",
     "writerNote": "The first line names Paul, and a secretary called Tertius wrote the letter down for him. Respected scholars have never disputed that it is Paul’s.",
     "date": "About AD 57",
@@ -1079,7 +1034,6 @@
     }
   },
   "1CO": {
-    "group": "Letters of Paul",
     "writer": "The apostle Paul",
     "writerNote": "Scholars agree that Paul wrote it, though some question two of its verses. As was common then, a secretary did the actual writing. The greeting also names a man called Sosthenes.",
     "date": "About AD 55",
@@ -1103,7 +1057,6 @@
     }
   },
   "2CO": {
-    "group": "Letters of Paul",
     "writer": "The apostle Paul",
     "writerNote": "No one seriously doubts that Paul wrote it. Some think one short passage is by someone else, or that the book joins two or more letters.",
     "date": "About AD 55–56",
@@ -1127,7 +1080,6 @@
     }
   },
   "GAL": {
-    "group": "Letters of Paul",
     "writer": "The apostle Paul",
     "writerNote": "The letter opens with Paul’s name and has always been accepted as his. It also fits what Acts says about his mission.",
     "date": "About AD 48, or some years later",
@@ -1151,7 +1103,6 @@
     }
   },
   "EPH": {
-    "group": "Letters of Paul",
     "writer": "Traditionally the apostle Paul",
     "writerNote": "The letter names Paul, and several early Christian writers agree. Some scholars think a later follower wrote it or changed it, because the words and style are unusual for Paul.",
     "date": "About AD 60–62",
@@ -1175,7 +1126,6 @@
     }
   },
   "PHP": {
-    "group": "Letters of Paul",
     "writer": "The apostle Paul, with Timothy",
     "writerNote": "Timothy is named beside Paul at the start, but he was probably no more than a secretary. Some think the book joins several letters, while many others see one letter.",
     "date": "About AD 62",
@@ -1199,7 +1149,6 @@
     }
   },
   "COL": {
-    "group": "Letters of Paul",
     "writer": "Traditionally the apostle Paul",
     "writerNote": "A strong tradition names Paul as the writer. Many scholars today debate this, because the letter’s style and some ideas differ from letters that are clearly his.",
     "date": "About AD 60–62",
@@ -1223,7 +1172,6 @@
     }
   },
   "1TH": {
-    "group": "Letters of Paul",
     "writer": "The apostle Paul, with Silas and Timothy",
     "writerNote": "All three names open the letter, with Silas written as Silvanus. It mostly says “we,” but a few verses say “I,” which points to Paul as the main writer. Since the 1800s, a few scholars have questioned his part.",
     "date": "About AD 50",
@@ -1247,7 +1195,6 @@
     }
   },
   "2TH": {
-    "group": "Letters of Paul",
     "writer": "Traditionally Paul, with Silas and Timothy",
     "writerNote": "The opening names all three men, with Silas written as Silvanus. Paul signed it by hand to prove it was real. The early church accepted it, but some scholars doubt it because its view of the future differs from 1 Thessalonians.",
     "date": "About AD 49–51",
@@ -1271,7 +1218,6 @@
     }
   },
   "1TI": {
-    "group": "Letters of Paul",
     "writer": "Traditionally the apostle Paul",
     "writerNote": "The letter names Paul, and no one questioned this until the 1800s. Many scholars now think that a follower of Paul wrote it after his death. Many others still believe it is Paul’s.",
     "date": "About AD 62–64",
@@ -1295,7 +1241,6 @@
     }
   },
   "2TI": {
-    "group": "Letters of Paul",
     "writer": "Traditionally the apostle Paul",
     "writerNote": "The writer calls himself Paul in the first line. Some scholars doubt this, though many of them think that the personal parts of the letter really are his.",
     "date": "About AD 64–67",
@@ -1319,7 +1264,6 @@
     }
   },
   "TIT": {
-    "group": "Letters of Paul",
     "writer": "Traditionally the apostle Paul",
     "writerNote": "The letter opens with Paul’s name and greeting. Some modern scholars think someone else wrote it, partly because of its style, while others strongly defend Paul.",
     "date": "About AD 62–64",
@@ -1343,7 +1287,6 @@
     }
   },
   "PHM": {
-    "group": "Letters of Paul",
     "writer": "The apostle Paul",
     "writerNote": "Paul gives his own name as the writer, as was normal in letters of that time.",
     "date": "About AD 62",
@@ -1366,7 +1309,6 @@
     }
   },
   "HEB": {
-    "group": "General letters",
     "writer": "Unknown",
     "writerNote": "The letter never names its writer. Some early Christians credited Paul, but almost all scholars today disagree, and other guesses include Barnabas, Luke and Apollos.",
     "date": "Probably before AD 70",
@@ -1390,7 +1332,6 @@
     }
   },
   "JAS": {
-    "group": "General letters",
     "writer": "James, a brother of Jesus",
     "writerNote": "The letter names James without saying which one. Most scholars think he was the brother of Jesus who led the church in Jerusalem.",
     "date": "About AD 40–49",
@@ -1414,7 +1355,6 @@
     }
   },
   "1PE": {
-    "group": "General letters",
     "writer": "Traditionally the apostle Peter",
     "writerNote": "The letter names Peter, and Silas seems to have helped him write it. Some scholars find the Greek too good for a former fisherman and think someone else used his name.",
     "date": "About AD 62–65",
@@ -1438,7 +1378,6 @@
     }
   },
   "2PE": {
-    "group": "General letters",
     "writer": "Traditionally the apostle Peter",
     "writerNote": "The writer calls himself Simon Peter. The style differs from 1 Peter, so some think someone else wrote it or that Peter used a different helper.",
     "date": "About AD 64–67",
@@ -1462,7 +1401,6 @@
     }
   },
   "1JN": {
-    "group": "General letters",
     "writer": "Traditionally the apostle John",
     "writerNote": "The writer says he saw and touched Jesus, and the style is close to the Gospel of John. Some scholars think he was a different John, known as the elder.",
     "date": "About AD 85–90",
@@ -1486,7 +1424,6 @@
     }
   },
   "2JN": {
-    "group": "General letters",
     "writer": "Traditionally the apostle John",
     "writerNote": "The letter comes from “the elder.” He is traditionally thought to be the apostle John, but some scholars think he was a different John.",
     "date": "About AD 85–90",
@@ -1510,7 +1447,6 @@
     }
   },
   "3JN": {
-    "group": "General letters",
     "writer": "Traditionally the apostle John",
     "writerNote": "The writer calls himself only “the elder,” which may refer to his age or his authority. Tradition says he was the apostle John, though some argue for a different John.",
     "date": "About AD 85–90",
@@ -1534,7 +1470,6 @@
     }
   },
   "JUD": {
-    "group": "General letters",
     "writer": "Jude, a brother of Jesus",
     "writerNote": "He calls himself a brother of James, most likely the James who led the Jerusalem church and was Jesus’ brother. Some scholars think another Jude or a later writer wrote it.",
     "date": "Perhaps in the AD 60s",
@@ -1558,7 +1493,6 @@
     }
   },
   "REV": {
-    "group": "Prophecy",
     "writer": "John, traditionally the apostle",
     "writerNote": "The writer calls himself John, and the early church generally took him to be the apostle. In the third century a bishop doubted this, because the style differs from John’s Gospel.",
     "date": "About AD 95",

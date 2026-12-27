@@ -3,6 +3,7 @@ import { computed, ref, watch } from 'vue'
 import { useRouter } from 'vue-router'
 import { Info } from 'lucide-vue-next'
 import ReadingList from '../components/ReadingList.vue'
+import SettingsPanel from '../components/SettingsPanel.vue'
 import { dayDate, readingsOn } from '../data/reading-plan.js'
 import { showBook } from '../composables/book-details.js'
 import { isWide } from '../composables/screen.js'
@@ -87,6 +88,7 @@ function finish() {
         <h1>{{ reading.label }}</h1>
         <button type="button" class="icon-button" aria-label="Smaller text" :disabled="settings.textSize <= 16" @click="changeTextSize(-2)">A</button>
         <button type="button" class="icon-button larger" aria-label="Larger text" :disabled="settings.textSize >= 32" @click="changeTextSize(2)">A</button>
+        <SettingsPanel v-if="!isWide" />
       </div>
       <p class="soft small">
         {{ TRANSLATION_NAME }}. <a :href="esvUrl(reading.ref)" target="_blank" rel="noopener">Open in ESV</a>

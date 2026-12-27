@@ -1,42 +1,8 @@
-/* Colours: burgundy leather and gilt, like a Bible cover */
+/* The colours are in themes.css */
 :root {
-  color-scheme: light dark;
-  --bg: #fff;
-  --ink: #2a1219;
-  --soft: #6d525a;
-  --line: #e6d9dd;
-  --tint: #f8eef1;
-  --action: #8a1436;
-  --on-action: #fff;
-  --red: #a3173f;
-  --gold: #d98a00;
-  --blue: #2b6cb8;
-
-  /* Same in light and dark */
-  --cover: #5b1029;
-  --cover-soft: #f3dde3;
-  --spine: #7b2743;
-  --board: #3a0819;
-  --gilt: #f0b43c;
-
   --serif: Alegreya, Georgia, serif;
   --sans: 'Alegreya Sans', system-ui, sans-serif;
   --edge: max(18px, (100vw - 600px) / 2); /* keeps the phone layout in the middle of a tablet */
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #1c0f14;
-    --ink: #f6e9ec;
-    --soft: #c5a9b1;
-    --line: #45303a;
-    --tint: #2a1820;
-    --action: #f0b43c;
-    --on-action: #2a1219;
-    --red: #e0527a;
-    --gold: #c98a14;
-    --blue: #4a8fdc;
-  }
 }
 
 /* The desktop layout starts at 1000px; composables/screen.js uses the same width */

@@ -71,4 +71,35 @@ export const BIBLE_BOOKS = [
 
 export const TESTAMENTS = { OT: 'Old Testament', NT: 'New Testament' }
 
+// Groups of books, as an English Bible orders them. Each has a colour in assets/themes.css.
+export const GROUPS = {
+  law: 'Law',
+  history: 'History',
+  writings: 'Writings',
+  prophets: 'Prophets',
+  gospels: 'Gospels',
+  paul: 'Letters of Paul',
+  letters: 'General letters',
+}
+
+// Where each group starts. "kind" says it more exactly, for the notes on a book.
+const STARTS = {
+  Genesis: { group: 'law', kind: 'Law' },
+  Joshua: { group: 'history', kind: 'History' },
+  Job: { group: 'writings', kind: 'Writings (poetry and wisdom)' },
+  Isaiah: { group: 'prophets', kind: 'Major prophets' },
+  Hosea: { group: 'prophets', kind: 'Minor prophets' },
+  Matthew: { group: 'gospels', kind: 'Gospels' },
+  Acts: { group: 'history', kind: 'History' },
+  Romans: { group: 'paul', kind: 'Letters of Paul' },
+  Hebrews: { group: 'letters', kind: 'General letters' },
+  Revelation: { group: 'prophets', kind: 'Prophecy' },
+}
+
+let start
+for (const book of BIBLE_BOOKS) {
+  start = STARTS[book.name] ?? start
+  Object.assign(book, start)
+}
+
 export const findBook = (name) => BIBLE_BOOKS.find((book) => book.name === name)

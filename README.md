@@ -29,6 +29,14 @@ The notes are our own summaries of three sources:
 
 Because of that license, `book-notes.json` is also CC BY-SA 4.0. Keep the credit in the pop-up when you change the notes.
 
+## Colours
+
+`src/assets/themes.css` holds four themes, each with a light and a dark mode. Readers choose in the settings panel behind the gear, and the choice stays on their device. A new reader starts with Storybook, light or dark like the device.
+
+To add a theme, copy the two blocks of another one in that file and add a line to `THEMES` in `src/composables/theme.js`.
+
+Every group of books has its own colour, such as the law, the prophets and the gospels. `src/data/bible-books.js` says where each group starts, in the order of an English Bible.
+
 ## Shared ticks
 
 Ticks are saved in the browser. Readers who share a code also sync them through Supabase.

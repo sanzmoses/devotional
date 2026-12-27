@@ -5,6 +5,7 @@ import { ChevronLeft, ChevronRight, X } from 'lucide-vue-next'
 import { BIBLE_BOOKS, TESTAMENTS, findBook } from '../data/bible-books.js'
 import { loadBookNotes, openBook, showBook } from '../composables/book-details.js'
 import { shelves } from '../composables/shelves.js'
+import { hideDialog, showDialog } from '../composables/dialog.js'
 import { esvUrl } from '../services/bible.js'
 
 const route = useRoute()
@@ -28,20 +29,11 @@ async function load() {
   }
 }
 
-// Safari before 15.4 has no pop-up dialogs. There the notes open as a plain sheet, without the dark backdrop.
-const show = (element) => (element.showModal ? element.showModal() : element.setAttribute('open', ''))
-const hide = (element) => (element.close ? element.close() : element.removeAttribute('open'))
-
 watch(openBook, async (name) => {
-  if (!name) return hide(dialog.value)
+  if (!name) return hideDialog(dialog.value)
   if (!notes.value) load()
   await nextTick()
-  if (!dialog.value.open) {
-    // The page keeps its width while the pop-up hides its scroll bar
-    const page = document.documentElement
-    page.style.setProperty('--scroll-bar', `${window.innerWidth - page.clientWidth}px`)
-    show(dialog.value)
-  }
+  showDialog(dialog.value)
   text.value.scrollTop = 0
 })
 
@@ -56,7 +48,7 @@ watch(() => route.name, close)
     <template v-if="book">
       <header>
         <div>
-          <p>{{ TESTAMENTS[book.testament] }}<template v-if="details">, {{ details.group }}</template></p>
+          <p class="kind"><i :data-group="book.group"></i>{{ TESTAMENTS[book.testament] }}, {{ book.kind }}</p>
           <h2 id="book-name">{{ book.name }}</h2>
           <p>{{ read.done }} of {{ read.chapters }} {{ read.chapters === 1 ? 'chapter' : 'chapters' }} read</p>
         </div>
@@ -147,7 +139,7 @@ watch(() => route.name, close)
   animation: rise 0.22s ease-out;
 }
 
-.details::backdrop { background: rgb(18 8 12 / 0.62); }
+.details::backdrop { background: rgb(0 0 0 / 0.6); }
 
 @keyframes rise {
   from { opacity: 0; transform: translateY(28px); }
@@ -166,6 +158,16 @@ header {
 }
 
 header h2 { margin: 2px 0 4px; color: white; font-size: 34px; }
+
+.kind { display: flex; align-items: center; gap: 8px; line-height: 1.25; }
+
+.kind i {
+  flex: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 3px;
+  background: var(--group);
+}
 
 /* How much of the book is read */
 .gilt {

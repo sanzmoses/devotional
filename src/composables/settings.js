@@ -10,8 +10,8 @@ const load = () => {
   }
 }
 
-// Choices that stay on this phone
-export const settings = reactive({ textSize: 20, playbackRate: 1, voice: null, ...load() })
+// Choices that stay on this device. A mode is light, dark or auto; auto follows the device.
+export const settings = reactive({ theme: 'storybook', mode: 'auto', textSize: 20, playbackRate: 1, voice: null, ...load() })
 
 watch(settings, () => {
   try {

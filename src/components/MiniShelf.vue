@@ -16,7 +16,8 @@ import { shelves } from '../composables/shelves.js'
         <i
           v-for="book in progress.books"
           :key="book.name"
-          :style="{ height: `${54 + book.chapters * 0.31}%`, '--read': `${book.share * 100}%` }"
+          :data-group="book.group"
+          :style="{ height: `${54 + book.chapters * 0.31}%`, '--share': `${book.share * 100}%` }"
         ></i>
       </span>
     </span>
@@ -58,6 +59,6 @@ import { shelves } from '../composables/shelves.js'
 .spines i {
   flex: 1;
   border-radius: 1px 1px 0 0;
-  background: linear-gradient(var(--gilt), var(--gilt)) bottom / 100% var(--read) no-repeat #8a3350;
+  background: linear-gradient(var(--read), var(--read)) bottom / 100% var(--share) no-repeat var(--spine);
 }
 </style>
