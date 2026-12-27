@@ -7,6 +7,7 @@ import { loadBookNotes, openBook, showBook } from '../composables/book-details.j
 import { shelves } from '../composables/shelves.js'
 import { hideDialog, showDialog } from '../composables/dialog.js'
 import { esvUrl } from '../services/bible.js'
+import SkeletonText from './SkeletonText.vue'
 
 const route = useRoute()
 
@@ -99,7 +100,20 @@ watch(() => route.name, close)
           <p>The notes could not load. Check your connection.</p>
           <button type="button" class="button" @click="load">Try again</button>
         </div>
-        <p v-else class="soft" role="status">Loading…</p>
+        <!-- The questions are known, only the answers are on their way -->
+        <template v-else>
+          <p class="unseen" role="status">Loading the notes on {{ book.name }}</p>
+          <dl>
+            <div v-for="question in ['Written by', 'When', 'For whom']" :key="question">
+              <dt>{{ question }}</dt>
+              <dd><SkeletonText :paragraphs="[question === 'For whom' ? 1 : 3]" /></dd>
+            </div>
+          </dl>
+          <h3>What was happening</h3>
+          <SkeletonText :paragraphs="[6]" />
+          <h3>Did you know?</h3>
+          <SkeletonText :paragraphs="[2, 3]" />
+        </template>
       </div>
 
       <nav aria-label="Other books">

@@ -62,6 +62,7 @@ button {
 }
 
 button:disabled { opacity: 0.35; cursor: default; }
+button[aria-busy='true'] { opacity: 1; cursor: progress; }
 
 a { color: var(--action); }
 

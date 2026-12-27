@@ -69,6 +69,9 @@ function leave() {
         <li v-for="member in progress.members" :key="member.id">
           <b>{{ member.name }}</b><span v-if="todayCount">{{ member.readToday }} of {{ todayCount }} today</span>
         </li>
+        <li v-if="progress.isMeeting" class="skeleton">
+          <span class="unseen" role="status">Loading the others in the group</span><i class="bone"></i><i class="bone"></i>
+        </li>
       </ul>
       <p>Code <strong class="code">{{ shownCode }}</strong></p>
       <p class="soft small">Anyone with this code can join, so share it only with people you read with. On your other phone or computer, join with the same name to see your own ticks there.</p>
@@ -82,7 +85,9 @@ function leave() {
       <p>See each other's ticks. No account needed.</p>
       <label>Your name<input v-model="name" type="text" required maxlength="30" pattern=".*\S.*" autocomplete="given-name"></label>
       <label v-if="isJoining">Code<input v-model="code" type="text" required maxlength="20" autocomplete="off" autocapitalize="characters" spellcheck="false"></label>
-      <button type="submit" class="button button-main" :disabled="isBusy">{{ isBusy ? 'One moment' : isJoining ? 'Join' : 'Start sharing' }}</button>
+      <button type="submit" class="button button-main" :disabled="isBusy" :aria-busy="isBusy">
+        <i v-if="isBusy" class="spinner"></i>{{ isBusy ? (isJoining ? 'Joining' : 'Starting') : isJoining ? 'Join' : 'Start sharing' }}
+      </button>
       <button type="button" class="text-button" @click="isJoining = !isJoining; problem = ''">{{ isJoining ? 'Start a new group instead' : 'I have a code' }}</button>
     </form>
     <p v-if="problem" class="problem" role="alert">{{ problem }}</p>
@@ -118,6 +123,9 @@ li {
 
 li b { overflow-wrap: anywhere; }
 li span { flex: none; font-size: 15px; }
+
+li.skeleton { --shine: var(--tint); }
+li .bone { width: 84px; height: 14px; margin: 6px 0; }
 
 .code { font-size: 20px; letter-spacing: 0.04em; white-space: nowrap; }
 

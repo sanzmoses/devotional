@@ -11,6 +11,7 @@
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,700;1,400&family=Alegreya+Sans:wght@400;700&display=swap">
     <link rel="stylesheet" href="/src/assets/themes.css">
     <link rel="stylesheet" href="/src/assets/app.css">
+    <link rel="stylesheet" href="/src/assets/loading.css">
     <title>Daily Devotional</title>
     <script>
       // The reader's colours, before the first paint. The app goes on with it in composables/theme.js.
@@ -19,12 +20,29 @@
         try { saved = JSON.parse(localStorage.getItem('devotional-settings')) } catch {}
         const { theme = 'storybook', mode = 'auto' } = saved ?? {}
         const isDark = mode === 'auto' ? matchMedia('(prefers-color-scheme: dark)').matches : mode === 'dark'
-        Object.assign(document.documentElement.dataset, { theme, mode: isDark ? 'dark' : 'light' })
+        const page = location.hash.match(/^#\/(read|journey)(?!\?join)/)?.[1] ?? 'today' // an invitation shows no shelves
+        Object.assign(document.documentElement.dataset, { theme, mode: isDark ? 'dark' : 'light', page })
       }
     </script>
   </head>
   <body>
-    <div id="app"></div>
+    <div id="app">
+      <!-- The shape of the page until the script has loaded. The app then takes its place. Styles: assets/loading.css -->
+      <div class="start" role="status" aria-label="Loading">
+        <header class="start-header"><p><b>Daily Devotional</b> <span>Reading the Bible with <strong>Kaye</strong></span></p><i></i></header>
+        <div class="start-day skeleton">
+          <i class="bone"></i><i class="bone"></i><i class="bone"></i>
+          <div class="start-reading"><i class="bone"></i><i class="bone"></i><i class="bone"></i><i class="bone"></i></div>
+          <div class="start-reading"><i class="bone"></i><i class="bone"></i><i class="bone"></i><i class="bone"></i></div>
+          <i class="bone"></i>
+        </div>
+        <div class="start-shelves" aria-hidden="true">
+          <div><p><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></p><p><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></p><p><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></p></div>
+          <div><p><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></p><p><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></p><p><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></p></div>
+        </div>
+        <div class="start-text skeleton"><i class="bone"></i><i class="bone"></i><i class="bone"></i><i class="bone"></i><i class="bone"></i><i class="bone"></i><i class="bone"></i><i class="bone"></i><i class="bone"></i><i class="bone"></i><i class="bone"></i><i class="bone"></i><i class="bone"></i><i class="bone"></i><i class="bone"></i><i class="bone"></i><i class="bone"></i><i class="bone"></i></div>
+      </div>
+    </div>
     <script type="module" src="/src/main.js"></script>
   </body>
 </html>

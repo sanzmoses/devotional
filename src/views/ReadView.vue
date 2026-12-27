@@ -4,6 +4,7 @@ import { useRouter } from 'vue-router'
 import { Info } from 'lucide-vue-next'
 import ReadingList from '../components/ReadingList.vue'
 import SettingsPanel from '../components/SettingsPanel.vue'
+import SkeletonText from '../components/SkeletonText.vue'
 import { dayDate, readingsOn } from '../data/reading-plan.js'
 import { showBook } from '../composables/book-details.js'
 import { isWide } from '../composables/screen.js'
@@ -106,7 +107,7 @@ function finish() {
         <p>The text could not load. Check your connection.</p>
         <button type="button" class="button" @click="load">Try again</button>
       </div>
-      <p v-else-if="!passage" class="soft message" role="status">Loading…</p>
+      <SkeletonText v-else-if="!passage" class="passage" :label="`Loading ${reading.label}`" :paragraphs="[4, 6, 3, 5]" />
 
       <article v-else class="passage">
         <template v-for="(block, blockIndex) in passage" :key="blockIndex">
