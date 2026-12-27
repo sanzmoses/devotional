@@ -34,6 +34,7 @@ export const useProgressStore = defineStore('progress', () => {
   const saveFailed = ref(false)
   const syncState = ref('idle') // idle, syncing, offline
   const syncMessage = ref('')
+  const isMeeting = ref(false) // just joined, and the others are not here yet
 
   function save() {
     try {
@@ -147,7 +148,14 @@ export const useProgressStore = defineStore('progress', () => {
   }
 
   const start = (name) => enterGroup(startGroup(name), name)
-  const join = (code, name) => enterGroup(joinGroup(code, name), name)
+  async function join(code, name) {
+    isMeeting.value = true
+    try {
+      await enterGroup(joinGroup(code, name), name)
+    } finally {
+      isMeeting.value = false
+    }
+  }
 
   function leave() {
     Object.assign(saved.value, { group: null, pending: {}, since: null, others: [] })
@@ -172,6 +180,6 @@ export const useProgressStore = defineStore('progress', () => {
 
   return {
     group: computed(() => saved.value.group),
-    saveFailed, syncState, syncMessage, members, isRead, isDayRead, readByOthers, setRead, start, join, leave, sync,
+    saveFailed, syncState, syncMessage, isMeeting, members, isRead, isDayRead, readByOthers, setRead, start, join, leave, sync,
   }
 })

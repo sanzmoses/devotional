@@ -6,11 +6,6 @@ import { today } from '../composables/today.js'
 import { minutesToHear } from '../composables/voice.js'
 import { useProgressStore } from '../stores/progress.js'
 
-const POETRY_AND_PROPHETS = new Set([
-  'Job', 'Psalms', 'Proverbs', 'Ecclesiastes', 'Song of Songs', 'Isaiah', 'Jeremiah', 'Lamentations', 'Ezekiel', 'Daniel',
-  'Hosea', 'Joel', 'Amos', 'Obadiah', 'Jonah', 'Micah', 'Nahum', 'Habakkuk', 'Zephaniah', 'Haggai', 'Zechariah', 'Malachi',
-])
-
 const props = defineProps({
   day: { type: String, required: true },
   current: { type: Number, default: -1 }, // the reading that is open beside the list
@@ -26,9 +21,6 @@ const summary = computed(() => {
   return total === 1 ? 'One reading' : `${readCount.value} of ${total} read`
 })
 
-const ribbon = ({ testament, book }) =>
-  testament === 'NT' ? 'var(--gold)' : POETRY_AND_PROPHETS.has(book) ? 'var(--blue)' : 'var(--red)'
-
 const names = (list) => new Intl.ListFormat('en', { type: 'conjunction' }).format(list)
 </script>
 
@@ -36,7 +28,7 @@ const names = (list) => new Intl.ListFormat('en', { type: 'conjunction' }).forma
   <p class="soft summary">{{ summary }}</p>
   <ul class="readings">
     <li v-for="(reading, index) in readings" :key="reading.ref" :class="{ current: index === current }">
-      <svg viewBox="0 0 22 52" aria-hidden="true"><path d="M0 0h22v52l-11-9-11 9z" :fill="ribbon(reading)" /></svg>
+      <i class="ribbon" :data-group="reading.group"></i>
       <RouterLink :to="`/read/${day}/${index}`" :aria-current="index === current ? 'page' : undefined">
         <b>{{ reading.label }}</b>
         <span>About {{ minutesToHear(reading) }} min to hear{{ reading.verses ? ', full chapter' : '' }}</span>
@@ -69,7 +61,14 @@ const names = (list) => new Intl.ListFormat('en', { type: 'conjunction' }).forma
 
 .readings li.current { background: var(--tint); }
 
-.readings li > svg { width: 22px; height: 52px; align-self: start; }
+/* In the colour of the book on the shelf */
+.ribbon {
+  align-self: start;
+  width: 22px;
+  height: 52px;
+  background: var(--group);
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 82%, 0 100%);
+}
 
 .readings a {
   display: grid;

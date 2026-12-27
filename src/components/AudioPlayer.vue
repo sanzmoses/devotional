@@ -52,7 +52,8 @@ const drop = (event) => {
     <div class="controls">
       <button type="button" :aria-label="`Playback speed ${settings.playbackRate}`" @click="player.changeRate()">{{ settings.playbackRate }}×</button>
       <button type="button" aria-label="Back 15 seconds" @click="player.seek(player.position - 15)">−15</button>
-      <button type="button" class="play" :class="{ loading: player.isLoading }" :aria-label="player.isPlaying ? 'Pause' : 'Play'" @click="player.toggle()">
+      <button type="button" class="play" :aria-label="player.isPlaying ? 'Pause' : 'Play'" :aria-busy="player.isLoading" @click="player.toggle()">
+        <i v-if="player.isLoading" class="spinner"></i>
         <component :is="player.isPlaying ? Pause : Play" :size="26" fill="currentColor" :stroke-width="1" aria-hidden="true" />
       </button>
       <button type="button" aria-label="Forward 15 seconds" @click="player.seek(player.position + 15)">+15</button>
@@ -134,6 +135,7 @@ const drop = (event) => {
 }
 
 .controls .play {
+  position: relative;
   display: grid;
   place-items: center;
   width: 56px;
@@ -144,10 +146,13 @@ const drop = (event) => {
 }
 
 /* Some voices need a few seconds to start */
-.play.loading { animation: pulse 0.6s 0.4s ease-in-out infinite alternate; }
-
-@keyframes pulse {
-  to { opacity: 0.4; }
+.play .spinner {
+  position: absolute;
+  inset: -5px;
+  width: auto;
+  height: auto;
+  color: var(--gold);
+  animation: spin var(--turn, 0.9s) linear infinite, appear 0.2s 0.3s both;
 }
 
 @media (hover: hover) {

@@ -1,0 +1,189 @@
+/*
+ * The colour themes. composables/theme.js puts data-theme and data-mode on the page, and index.html does
+ * the same before the app starts, so the first thing on the screen already has the right colours.
+ * On any other element, data-theme gives only that part the theme's bookshelf, as in the settings panel.
+ */
+
+/* Storybook: teal and honey */
+:root,
+[data-theme='storybook'] {
+  --bg: #fff;
+  --ink: #12302f;
+  --soft: #4b6664;
+  --line: #d3e3df;
+  --tint: #eaf5f1;
+  --action: #17625f;
+  --on-action: #fff;
+  --red: #cf4229;
+  --gold: #d18b00;
+
+  /* The header and the bookshelves are the same in light and dark */
+  --cover: #17494c;
+  --cover-soft: #d6ebe6;
+  --spine: #2b6466;
+  --on-spine: #fff;
+  --board: #0b2c2f; /* the shelf, darker than the cover behind it */
+  --gilt: #f7bb52;
+
+  /* The groups of books, and the titles on them */
+  --on-read: #1c2a2a;
+  --law: #f27d66;
+  --history: #f7bb52;
+  --writings: #89d5b3;
+  --prophets: #60b0f0;
+  --gospels: #b08ff2;
+  --paul: #e67dbb;
+  --letters: #c3e875;
+  --one-colour: initial; /* finished books take the colour of their group */
+}
+
+[data-mode='dark'][data-theme='storybook'] {
+  --bg: #0d2123;
+  --ink: #eaf5f1;
+  --soft: #a5c3be;
+  --line: #2c4b4c;
+  --tint: #143134;
+  --action: #f7bb52;
+  --on-action: #1c2a2a;
+  --red: #eb5856;
+  --gold: #cf9a24;
+}
+
+/* Heirloom: ink blue and champagne */
+[data-theme='heirloom'] {
+  --bg: #fffdf9;
+  --ink: #1d2438;
+  --soft: #565c74;
+  --line: #e4dfd3;
+  --tint: #f7f3ea;
+  --action: #2a3557;
+  --on-action: #fff;
+  --red: #b23a4e;
+  --gold: #bd8a26;
+
+  --cover: #232c49;
+  --cover-soft: #dcdfe9;
+  --spine: #3a4467;
+  --on-spine: #fff;
+  --board: #121830;
+  --gilt: #e4cd9b;
+
+  --on-read: #1d2438;
+  --law: #c17e75;
+  --history: #e4cd9b;
+  --writings: #67b7a2;
+  --prophets: #c3d7f7;
+  --gospels: #9589bb;
+  --paul: #d699bb;
+  --letters: #969757;
+  --one-colour: initial;
+}
+
+[data-mode='dark'][data-theme='heirloom'] {
+  --bg: #121726;
+  --ink: #eef0f6;
+  --soft: #aab1c8;
+  --line: #303854;
+  --tint: #1a2136;
+  --action: #e4cd9b;
+  --on-action: #1d2438;
+  --red: #d5566c;
+  --gold: #c3953a;
+}
+
+/* Candlelight: near-black brown and honey */
+[data-theme='candlelight'] {
+  --bg: #fff9ec;
+  --ink: #2b1f17;
+  --soft: #6a5645;
+  --line: #eadcc0;
+  --tint: #fbefd5;
+  --action: #74470d;
+  --on-action: #fff;
+  --red: #b63c4c;
+  --gold: #b87a0c;
+
+  --cover: #141110;
+  --cover-soft: #d8ccbf;
+  --spine: #3a3330;
+  --on-spine: #efe6db;
+  --board: #000;
+  --gilt: #e9b65a;
+
+  --on-read: #fff;
+  --law: #b63c4c;
+  --history: #a46801;
+  --writings: #3b7048;
+  --prophets: #2d66c5;
+  --gospels: #8654a5;
+  --paul: #b44482;
+  --letters: #71761d;
+  --one-colour: initial;
+}
+
+[data-mode='dark'][data-theme='candlelight'] {
+  --bg: #241f1e;
+  --ink: #f6eee4;
+  --soft: #c2b5a7;
+  --line: #463d39;
+  --tint: #2f2927;
+  --action: #e9b65a;
+  --on-action: #241a10;
+  --red: #e75e6a;
+  --gold: #c98f1e;
+}
+
+/* Burgundy: the first design of the app, leather and gilt */
+[data-theme='burgundy'] {
+  --bg: #fff;
+  --ink: #2a1219;
+  --soft: #6d525a;
+  --line: #e6d9dd;
+  --tint: #f8eef1;
+  --action: #8a1436;
+  --on-action: #fff;
+  --red: #a3173f;
+  --gold: #d98a00;
+
+  --cover: #5b1029;
+  --cover-soft: #f3dde3;
+  --spine: #7b2743;
+  --on-spine: #fff;
+  --board: #3a0819;
+  --gilt: #f0b43c;
+
+  --on-read: #33101b;
+  --law: #ee8361;
+  --history: #fee5af;
+  --writings: #45c68d;
+  --prophets: #b1cfff;
+  --gospels: #ab91f2;
+  --paul: #ff99d4;
+  --letters: #cac753;
+  --one-colour: var(--gilt); /* finished books stay gold, and the group shows on the band */
+}
+
+[data-mode='dark'][data-theme='burgundy'] {
+  --bg: #1c0f14;
+  --ink: #f6e9ec;
+  --soft: #c5a9b1;
+  --line: #45303a;
+  --tint: #2a1820;
+  --action: #f0b43c;
+  --on-action: #2a1219;
+  --red: #e0527a;
+  --gold: #c98a14;
+}
+
+:root { color-scheme: light; }
+:root[data-mode='dark'] { color-scheme: dark; }
+
+/* A book, or a part of the page about it, has a data-group. The groups are in data/bible-books.js. */
+[data-group='law'] { --group: var(--law); }
+[data-group='history'] { --group: var(--history); }
+[data-group='writings'] { --group: var(--writings); }
+[data-group='prophets'] { --group: var(--prophets); }
+[data-group='gospels'] { --group: var(--gospels); }
+[data-group='paul'] { --group: var(--paul); }
+[data-group='letters'] { --group: var(--letters); }
+[data-group] { --read: var(--one-colour, var(--group)); }

@@ -1,4 +1,4 @@
-import './assets/app.css'
+import './composables/theme.js'
 
 import { createApp } from 'vue'
 import { createPinia } from 'pinia'
