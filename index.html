@@ -20,7 +20,7 @@
         try { saved = JSON.parse(localStorage.getItem('devotional-settings')) } catch {}
         const { theme = 'storybook', mode = 'auto' } = saved ?? {}
         const isDark = mode === 'auto' ? matchMedia('(prefers-color-scheme: dark)').matches : mode === 'dark'
-        const page = location.hash.match(/^#\/(read|journey)(?!\?join)/)?.[1] ?? 'today' // an invitation shows no shelves
+        const page = location.hash.match(/^#\/(read|journey|admin)(?!\?join)/)?.[1] ?? 'today' // an invitation shows no shelves
         Object.assign(document.documentElement.dataset, { theme, mode: isDark ? 'dark' : 'light', page })
       }
     </script>
