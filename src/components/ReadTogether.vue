@@ -2,6 +2,7 @@
 import { computed, ref, watch } from 'vue'
 import { useRoute } from 'vue-router'
 import { readingsOn } from '../data/reading-plan.js'
+import { settings } from '../composables/settings.js'
 import { today } from '../composables/today.js'
 import { useProgressStore } from '../stores/progress.js'
 import { RefusedError } from '../services/sharing.js'
@@ -83,6 +84,7 @@ function leave() {
     <form v-else @submit.prevent="submit">
       <h2>Read together</h2>
       <p>See each other's ticks. No account needed.</p>
+      <p v-if="settings.countVisits" class="soft small">The owner of this app then sees your name with your visits. You can switch that off in the settings.</p>
       <label>Your name<input v-model="name" type="text" required maxlength="30" pattern=".*\S.*" autocomplete="given-name"></label>
       <label v-if="isJoining">Code<input v-model="code" type="text" required maxlength="20" autocomplete="off" autocapitalize="characters" spellcheck="false"></label>
       <button type="submit" class="button button-main" :disabled="isBusy" :aria-busy="isBusy">

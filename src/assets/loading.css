@@ -155,7 +155,9 @@
 /* index.html notes which page is opening */
 [data-page='journey'] .start-day,
 [data-page='read'] .start-day,
-[data-page='read'] .start-shelves { display: none; }
+[data-page='read'] .start-shelves,
+[data-page='admin'] .start-day,
+[data-page='admin'] .start-shelves { display: none; }
 [data-page='read'] .start-text { display: block; }
 
 @media (max-width: 999px) {

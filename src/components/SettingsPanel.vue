@@ -6,6 +6,8 @@ import { GROUPS } from '../data/bible-books.js'
 import { hideDialog, showDialog } from '../composables/dialog.js'
 import { THEMES, isDark } from '../composables/theme.js'
 import { settings } from '../composables/settings.js'
+import { isSignedIn } from '../services/admin.js'
+import { hasServer } from '../services/supabase.js'
 
 const MODES = [
   { id: 'light', name: 'Light', icon: Sun },
@@ -70,6 +72,16 @@ watch(() => route.name, close)
             </label>
           </div>
           <p v-if="settings.mode === 'auto'" class="note">Follows this device, which is {{ isDark ? 'dark' : 'light' }} now.</p>
+        </fieldset>
+
+        <fieldset v-if="hasServer">
+          <legend>Visits</legend>
+          <label class="switch">
+            Count my visits
+            <input v-model="settings.countVisits" type="checkbox" role="switch" aria-describedby="visits-note"><i></i>
+          </label>
+          <p id="visits-note" class="note">The owner of this app sees what is opened here, when and for how long, and the kind of device and its time zone. Your name shows only if you share your ticks.</p>
+          <RouterLink v-if="isSignedIn" to="/admin" class="button">See who visited</RouterLink>
         </fieldset>
       </div>
     </div>
@@ -213,6 +225,32 @@ label input {
 
 .modes input:checked + span { background: var(--action); color: var(--on-action); font-weight: 700; }
 
+.switch { display: flex; align-items: center; justify-content: space-between; min-height: 44px; }
+
+.switch i {
+  width: 52px;
+  height: 32px;
+  padding: 4px;
+  border-radius: 16px;
+  background: var(--soft);
+  transition: background 0.15s;
+}
+
+.switch i::before {
+  content: '';
+  display: block;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--bg);
+  transition: transform 0.15s;
+}
+
+.switch input:checked + i { background: var(--action); }
+.switch input:checked + i::before { transform: translateX(20px); }
+
+.choices .button { margin-top: 14px; }
+
 .note { margin-top: 10px; color: var(--soft); font-size: 15px; line-height: 1.35; }
 
 [data-input='keyboard'] input:focus-visible ~ .picture { outline: 3px solid var(--gold); outline-offset: 7px; }
@@ -225,5 +263,6 @@ label input {
 
 @media (prefers-reduced-motion: reduce) {
   .settings[open], .settings.closing, .settings::backdrop { animation: none; }
+  .switch i, .switch i::before { transition: none; }
 }
 </style>

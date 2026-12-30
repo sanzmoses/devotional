@@ -49,6 +49,15 @@ Ticks are saved in the browser. Readers who share a code also sync them through 
 - `.env.production` holds the two public Supabase values. Vite builds them into the site, so the web host needs no env file and no PHP.
 - Passwords go in `.env`, which git ignores. Never start a password's name with `VITE_`, because those values end up in the public site.
 
+## Visits
+
+The app counts its visits: what a reader opens, listens to and ticks, when and for how long, with the kind of device, its language, time zone, theme and voice, and the site they came from. It keeps no email, no IP address and no exact location. A name shows only for readers who share their ticks. Readers see this in the settings panel, and can switch it off there.
+
+- `src/composables/visits.js` does the counting. Time stops when the app is out of sight, or after five minutes without a touch, but listening goes on. After half an hour away, a new visit starts. Without a connection, visits wait on the device. `npm run dev` counts nothing.
+- `supabase/devotional_visits.sql` creates the tables and functions. Run it after `devotional_progress.sql`. Its first lines show how to add an admin, forget a reader or delete old visits.
+
+An admin sees the visits at `/#/admin`, and signs in with a code that comes by email. The database decides who is an admin, so the page is useless to anybody else. The link in the same email works only if the address of the site is in the list of redirect URLs in Supabase (Authentication, URL Configuration).
+
 ## Deploy
 
 A push to `main` builds the site and uploads `dist` to Hostinger (`.github/workflows/deploy.yml`).

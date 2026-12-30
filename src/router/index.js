@@ -3,6 +3,7 @@ import TodayView from '../views/TodayView.vue'
 import ReadView from '../views/ReadView.vue'
 import JourneyView from '../views/JourneyView.vue'
 import { readingsOn } from '../data/reading-plan.js'
+import { signInWithLink } from '../services/admin.js'
 
 // Hash addresses, because the web host serves plain files and would not find /journey after a refresh
 const router = createRouter({
@@ -20,6 +21,16 @@ const router = createRouter({
       props: ({ params }) => ({ day: params.day, index: Number(params.index) }),
     },
     { path: '/journey', name: 'journey', component: JourneyView },
+    { path: '/admin', name: 'admin', component: () => import('../views/AdminView.vue') },
+    {
+      // The link in a sign-in email
+      path: '/:session(access_token=.*)',
+      component: {},
+      beforeEnter: ({ params }) => {
+        signInWithLink(params.session)
+        return { name: 'admin', replace: true }
+      },
+    },
     {
       path: '/components',
       name: 'components',
