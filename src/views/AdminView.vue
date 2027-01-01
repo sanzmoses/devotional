@@ -1,22 +1,26 @@
 <script setup>
 import { computed, onUnmounted, ref, watch } from 'vue'
+import AdminDevices from '../components/AdminDevices.vue'
 import AdminSignIn from '../components/AdminSignIn.vue'
 import RankList from '../components/RankList.vue'
 import VisitBars from '../components/VisitBars.vue'
 import VisitorCard from '../components/VisitorCard.vue'
 import { RANGES, barsByDay, barsByHour, count, duration, longDay, rangeStart } from '../composables/visit-stats.js'
 import { THEMES } from '../composables/theme.js'
-import { isSignedIn, loadOverview, signOut } from '../services/admin.js'
+import { decide, isAllowed, loadDevices, loadOverview, removeThisDevice } from '../services/admin.js'
 import { RefusedError } from '../services/supabase.js'
+
+const LOOK_EVERY = 10_000
 
 const rangeId = ref('week')
 const overview = ref(null) // with the range it is for
 const isLoading = ref(false)
 const problem = ref('')
 const refusal = ref('')
+const devices = ref(null) // { asking, allowed }
 
 async function load() {
-  if (!isSignedIn.value) return
+  if (!isAllowed.value) return
   const range = RANGES.find(({ id }) => id === rangeId.value)
   isLoading.value = true
   problem.value = ''
@@ -24,27 +28,53 @@ async function load() {
     const answer = await loadOverview(rangeStart(range))
     if (range.id === rangeId.value) overview.value = { ...answer, range }
   } catch (error) {
-    if (error instanceof RefusedError) {
-      refusal.value = error.message
-      signOut()
-    } else if (isSignedIn.value) {
-      problem.value = 'Could not load the visits. Check your connection.'
-    }
+    if (error instanceof RefusedError) refusal.value = error.message
+    else problem.value = 'Could not load the visits. Check your connection.'
   } finally {
     if (range.id === rangeId.value) isLoading.value = false
   }
 }
 
+// Another device may ask at any moment to open this page too
+async function look() {
+  if (isAllowed.value && !document.hidden) devices.value = await loadDevices().catch(() => devices.value)
+}
+
+async function answer({ id, device, browser }, allow) {
+  if (!allow && devices.value.allowed.some((row) => row.id === id) && !window.confirm(`Remove ${device}, ${browser}? It can ask again.`)) return
+  problem.value = ''
+  try {
+    devices.value = await decide(id, allow)
+  } catch (error) {
+    problem.value = error instanceof RefusedError ? error.message : 'Could not reach the server. Please try again.'
+    look()
+  }
+}
+
+async function leave() {
+  if (!window.confirm('Close this page on this device? To open it again, ask from another device or use email.')) return
+  await removeThisDevice().catch(() => { problem.value = 'Could not reach the server. Please try again.' })
+}
+
 watch(rangeId, load)
-watch(isSignedIn, (isIn) => {
-  overview.value = null
+watch(isAllowed, (isIn) => {
+  overview.value = devices.value = null
   if (isIn) refusal.value = ''
   load()
+  look()
 }, { immediate: true })
 
-const loadWhenShown = () => { if (!document.hidden) load() }
+const loadWhenShown = () => {
+  if (document.hidden) return
+  load()
+  look()
+}
 document.addEventListener('visibilitychange', loadWhenShown)
-onUnmounted(() => document.removeEventListener('visibilitychange', loadWhenShown))
+const timer = setInterval(look, LOOK_EVERY)
+onUnmounted(() => {
+  document.removeEventListener('visibilitychange', loadWhenShown)
+  clearInterval(timer)
+})
 
 const isOneDay = computed(() => overview.value.range.days === 1)
 const byDay = computed(() => barsByDay(overview.value.range, overview.value))
@@ -79,12 +109,12 @@ const lists = computed(() => {
 
 <template>
   <main class="page">
-    <AdminSignIn v-if="!isSignedIn" :refusal="refusal" />
+    <AdminSignIn v-if="!isAllowed" :refusal="refusal" />
 
     <template v-else>
       <div class="top">
         <h1>Visits</h1>
-        <button type="button" class="text-button" @click="signOut">Sign out</button>
+        <button type="button" class="text-button" @click="leave">Sign out</button>
         <fieldset class="ranges">
           <legend class="unseen">Show</legend>
           <label v-for="range in RANGES" :key="range.id">
@@ -93,7 +123,8 @@ const lists = computed(() => {
         </fieldset>
       </div>
 
-      <p v-if="problem" role="alert">{{ problem }} <button type="button" class="text-button" @click="load">Try again</button></p>
+      <AdminDevices v-if="devices?.asking.length" class="asking" :devices="devices.asking" is-asking @decide="answer" />
+      <p v-if="problem" role="alert">{{ problem }} <button type="button" class="text-button" @click="problem = ''; load()">Try again</button></p>
 
       <div v-if="overview" class="numbers" :class="{ old: isLoading }" :aria-busy="isLoading">
         <p v-if="!overview.since" class="box">No visits yet. They show here from the moment readers open this version of the app.</p>
@@ -112,7 +143,7 @@ const lists = computed(() => {
                 <VisitorCard v-for="person in overview.people" :key="person.id" :person="person" />
               </ul>
               <p v-else class="soft">Nobody yet in this time.</p>
-              <p class="soft small">A name shows for people who read together with others. Counting started on {{ longDay(overview.since) }}.</p>
+              <p class="soft small">A name shows for people who entered one. Counting started on {{ longDay(overview.since) }}.</p>
             </section>
           </div>
 
@@ -129,6 +160,8 @@ const lists = computed(() => {
         <div class="tiles"><i v-for="tile in 4" :key="tile" class="bone"></i></div>
         <i class="bone tall"></i>
       </div>
+
+      <AdminDevices v-if="devices?.allowed.length" class="doors" :devices="devices.allowed" @decide="answer" />
     </template>
   </main>
 </template>
@@ -178,6 +211,9 @@ const lists = computed(() => {
 .ranges input:checked + span { background: var(--action); color: var(--on-action); font-weight: 700; }
 [data-input='keyboard'] .ranges input:focus-visible + span { outline: 3px solid var(--gold); outline-offset: 1px; }
 
+.asking { margin-top: 18px; }
+.doors { margin-top: 16px; }
+
 .numbers { display: grid; gap: 28px; margin-top: 18px; transition: opacity 0.2s; }
 .old { opacity: 0.55; }
 
@@ -206,6 +242,7 @@ ul > :deep(li) { border-bottom: 1px solid var(--line); }
   .tiles { grid-column: 1 / -1; grid-template-columns: repeat(4, 1fr); gap: 16px; }
   .tiles .box { padding: 18px 22px; }
   dd { font-size: 34px; }
+  .asking, .doors { max-width: 560px; }
   .lists { grid-column: 1 / -1; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); margin: 0; }
 }
 </style>

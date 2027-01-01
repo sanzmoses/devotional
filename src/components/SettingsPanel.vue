@@ -5,9 +5,11 @@ import { Check, MonitorSmartphone, Moon, Settings, Sun, X } from 'lucide-vue-nex
 import { GROUPS } from '../data/bible-books.js'
 import { hideDialog, showDialog } from '../composables/dialog.js'
 import { THEMES, isDark } from '../composables/theme.js'
+import { isNaming } from '../composables/naming.js'
 import { settings } from '../composables/settings.js'
-import { isSignedIn } from '../services/admin.js'
+import { isAllowed } from '../services/admin.js'
 import { hasServer } from '../services/supabase.js'
+import { useProgressStore } from '../stores/progress.js'
 
 const MODES = [
   { id: 'light', name: 'Light', icon: Sun },
@@ -16,8 +18,10 @@ const MODES = [
 ]
 
 const route = useRoute()
+const progress = useProgressStore()
 const panel = ref()
 const isClosing = ref(false)
+const problem = ref('')
 
 // The panel slides out before it closes
 async function close() {
@@ -27,6 +31,18 @@ async function close() {
   await Promise.allSettled((panel.value?.getAnimations?.() ?? []).map((animation) => animation.finished))
   isClosing.value = false
   if (panel.value) hideDialog(panel.value)
+}
+
+async function enterName() {
+  await close()
+  isNaming.value = true
+}
+
+async function useAnotherName() {
+  if (!window.confirm(`Use another name on this device? The ticks of ${progress.group.name} come back with that name.`)) return
+  problem.value = ''
+  if (await progress.forgetName()) enterName()
+  else problem.value = 'Your last ticks could not be sent yet. Check your connection, then try again.'
 }
 
 // The phone's back button leaves the page
@@ -75,13 +91,23 @@ watch(() => route.name, close)
         </fieldset>
 
         <fieldset v-if="hasServer">
+          <legend>Your name</legend>
+          <template v-if="progress.group">
+            <p class="who">{{ progress.group.name }}</p>
+            <button type="button" class="text-button" @click="useAnotherName">Use another name</button>
+            <p v-if="problem" role="alert">{{ problem }}</p>
+          </template>
+          <button v-else type="button" class="button" @click="enterName">Enter your name</button>
+        </fieldset>
+
+        <fieldset v-if="hasServer">
           <legend>Visits</legend>
           <label class="switch">
             Count my visits
             <input v-model="settings.countVisits" type="checkbox" role="switch" aria-describedby="visits-note"><i></i>
           </label>
-          <p id="visits-note" class="note">The owner of this app sees what is opened here, when and for how long, and the kind of device and its time zone. Your name shows only if you share your ticks.</p>
-          <RouterLink v-if="isSignedIn" to="/admin" class="button">See who visited</RouterLink>
+          <p id="visits-note" class="note">The owner of this app sees your name, what is opened here, when and for how long, and the kind of device and its time zone.</p>
+          <RouterLink v-if="isAllowed" to="/admin" class="button">See who visited</RouterLink>
         </fieldset>
       </div>
     </div>
@@ -250,6 +276,8 @@ label input {
 .switch input:checked + i::before { transform: translateX(20px); }
 
 .choices .button { margin-top: 14px; }
+legend + .button { margin-top: 0; }
+.who { font-size: 19px; overflow-wrap: anywhere; }
 
 .note { margin-top: 10px; color: var(--soft); font-size: 15px; line-height: 1.35; }
 

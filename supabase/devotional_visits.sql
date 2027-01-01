@@ -5,8 +5,12 @@
 -- and is safe to run again.
 --
 -- What is kept: a random number for each device, the kind of device, what it opened and
--- for how long. A name only shows for readers who share their ticks. No IP address, no
--- email and no exact location. A reader can switch it off in the settings of the app.
+-- for how long, and the name its reader entered. No IP address, no email and no exact
+-- location. A reader can switch it off in the settings of the app.
+--
+-- A name is no secret, so it does not open the page of the admin. That page knows the
+-- devices of the admin, and one of them lets in the next with a tap. The first device,
+-- or one that is all alone, comes in with an email to the account of an admin.
 --
 -- Add an admin (somebody who already has an account in this project):
 --   insert into public.devotional_admins (user_id, note)
@@ -22,6 +26,18 @@ create table if not exists public.devotional_admins (
   user_id  uuid primary key, -- the id in auth.users
   note     text,
   added_at timestamptz not null default now()
+);
+
+-- The devices that can open the page of the admin, and those that ask for it
+create table if not exists public.devotional_admin_devices (
+  id         uuid primary key default gen_random_uuid(),
+  key_hash   text not null unique, -- the device keeps the key itself
+  number     int  not null, -- shows on both screens, so that the admin lets in the right device
+  name       text not null default '',
+  device     text not null default '',
+  browser    text not null default '',
+  asked_at   timestamptz not null default now(),
+  allowed_at timestamptz
 );
 
 -- One browser on one device
@@ -64,10 +80,11 @@ create table if not exists public.devotional_activity (
 
 -- No policies and no grants: only the functions below can reach these tables.
 alter table public.devotional_admins   enable row level security;
+alter table public.devotional_admin_devices enable row level security;
 alter table public.devotional_visitors enable row level security;
 alter table public.devotional_visits   enable row level security;
 alter table public.devotional_activity enable row level security;
-revoke all on public.devotional_admins, public.devotional_visitors, public.devotional_visits, public.devotional_activity
+revoke all on public.devotional_admins, public.devotional_admin_devices, public.devotional_visitors, public.devotional_visits, public.devotional_activity
   from public, anon, authenticated;
 
 -- ---- Recording ---------------------------------------------------------------------
@@ -114,7 +131,7 @@ begin
     return;
   end if;
 
-  -- A name needs the code of its group, so nobody can visit as somebody else.
+  -- The reader of a name, with the code of the group as the app got it
   select r.id into v_reader from public.devotional_readers r
     where r.id = (p_visitor ->> 'reader')::uuid and r.group_code = p_visitor ->> 'code';
 
@@ -161,7 +178,19 @@ $$;
 
 -- ---- Reading, for admins only --------------------------------------------------------
 
-create or replace function public.devotional_check_admin()
+-- These had fewer parameters before January 2027
+drop function if exists public.devotional_admin_overview(timestamptz, text);
+drop function if exists public.devotional_admin_person(uuid, timestamptz);
+drop function if exists public.devotional_check_admin();
+
+create or replace function public.devotional_key_hash(p_key uuid)
+returns text
+language sql
+immutable
+set search_path = ''
+as $$ select encode(sha256(convert_to(p_key::text, 'UTF8')), 'hex') $$;
+
+create or replace function public.devotional_check_admin(p_key uuid)
 returns void
 language plpgsql
 stable
@@ -169,15 +198,58 @@ security definer
 set search_path = ''
 as $$
 begin
-  if not exists (select 1 from public.devotional_admins a where a.user_id = (select auth.uid())) then
-    raise exception 'This account is not an admin of the devotional.';
+  if not exists (select 1 from public.devotional_admin_devices d where d.key_hash = public.devotional_key_hash(p_key) and d.allowed_at is not null)
+     and not exists (select 1 from public.devotional_admins a where a.user_id = (select auth.uid())) then
+    raise exception 'This page is only for the devices of the admin.';
   end if;
 end;
 $$;
 
--- Everything on the admin page, except the visits of one person.
--- A person is a reader with a name, on any number of devices, or else one device.
-create or replace function public.devotional_admin_overview(p_from timestamptz, p_zone text default 'UTC')
+-- A device asks to open the page, or looks whether it may by now (p_ask false).
+-- With the account of an admin, it comes in at once.
+create or replace function public.devotional_admin_enter(
+  p_key uuid, p_ask boolean default true, p_name text default '', p_device text default '', p_browser text default ''
+)
+returns jsonb
+language plpgsql
+security definer
+set search_path = ''
+as $$
+declare
+  v_is_admin boolean := exists (select 1 from public.devotional_admins a where a.user_id = (select auth.uid()));
+  v_device   public.devotional_admin_devices;
+begin
+  if p_key is null then
+    raise exception 'This device has no key.';
+  end if;
+  perform pg_catalog.pg_advisory_xact_lock(pg_catalog.hashtext('devotional admin'));
+  delete from public.devotional_admin_devices d where d.allowed_at is null and d.asked_at < now() - interval '15 minutes';
+
+  select * into v_device from public.devotional_admin_devices d where d.key_hash = public.devotional_key_hash(p_key);
+  if v_device.id is null and p_ask then
+    -- Anyone can ask, so the list stays short.
+    if not v_is_admin and (select count(*) from public.devotional_admin_devices d where d.allowed_at is null) >= 10 then
+      raise exception 'Too many devices are asking right now. Please try again in 15 minutes.';
+    end if;
+    insert into public.devotional_admin_devices (key_hash, number, name, device, browser)
+    values (
+      public.devotional_key_hash(p_key),
+      (select n from generate_series(10, 99) n
+        where n not in (select d.number from public.devotional_admin_devices d where d.allowed_at is null) order by random() limit 1),
+      left(coalesce(p_name, ''), 30), left(coalesce(p_device, ''), 40), left(coalesce(p_browser, ''), 40)
+    )
+    returning * into v_device;
+  end if;
+  if v_is_admin and v_device.allowed_at is null then
+    update public.devotional_admin_devices d set allowed_at = now() where d.id = v_device.id returning * into v_device;
+  end if;
+
+  return jsonb_build_object('id', v_device.id, 'number', v_device.number, 'allowed', v_device.allowed_at is not null);
+end;
+$$;
+
+-- The devices that ask, and those that can open the page
+create or replace function public.devotional_admin_devices_list(p_key uuid)
 returns jsonb
 language plpgsql
 stable
@@ -185,7 +257,52 @@ security definer
 set search_path = ''
 as $$
 begin
-  perform public.devotional_check_admin();
+  perform public.devotional_check_admin(p_key);
+  return (
+    select jsonb_build_object(
+      'asking', coalesce(jsonb_agg(x.row order by x.asked_at) filter (where x.allowed_at is null and x.asked_at > now() - interval '15 minutes'), '[]'::jsonb),
+      'allowed', coalesce(jsonb_agg(x.row order by x.allowed_at) filter (where x.allowed_at is not null), '[]'::jsonb))
+    from (
+      select d.asked_at, d.allowed_at, to_jsonb(d) - 'key_hash' as row from public.devotional_admin_devices d
+    ) x
+  );
+end;
+$$;
+
+-- Let a device in, or turn it away. The second also removes a device that was let in.
+create or replace function public.devotional_admin_decide(p_key uuid, p_device uuid, p_allow boolean)
+returns jsonb
+language plpgsql
+security definer
+set search_path = ''
+as $$
+begin
+  perform public.devotional_check_admin(p_key);
+  if p_allow then
+    update public.devotional_admin_devices d set allowed_at = now()
+      where d.id = p_device and d.allowed_at is null and d.asked_at > now() - interval '15 minutes';
+    if not found then
+      raise exception 'That device no longer asks. Ask again on that device.';
+    end if;
+  else
+    delete from public.devotional_admin_devices d where d.id = p_device;
+  end if;
+  return case when exists (select 1 from public.devotional_admin_devices d where d.key_hash = public.devotional_key_hash(p_key))
+    then public.devotional_admin_devices_list(p_key) end; -- a device can remove itself
+end;
+$$;
+
+-- Everything on the admin page, except the visits of one person.
+-- A person is a reader with a name, on any number of devices, or else one device.
+create or replace function public.devotional_admin_overview(p_from timestamptz, p_zone text default 'UTC', p_key uuid default null)
+returns jsonb
+language plpgsql
+stable
+security definer
+set search_path = ''
+as $$
+begin
+  perform public.devotional_check_admin(p_key);
 
   return (
     with visits as materialized (
@@ -285,7 +402,7 @@ end;
 $$;
 
 -- The visits of one person with what happened in each, newest first
-create or replace function public.devotional_admin_person(p_person uuid, p_before timestamptz default null)
+create or replace function public.devotional_admin_person(p_person uuid, p_before timestamptz default null, p_key uuid default null)
 returns jsonb
 language plpgsql
 stable
@@ -293,7 +410,7 @@ security definer
 set search_path = ''
 as $$
 begin
-  perform public.devotional_check_admin();
+  perform public.devotional_check_admin(p_key);
 
   return coalesce((
     select jsonb_agg(to_jsonb(s) order by s.started_at desc) from (
@@ -314,11 +431,18 @@ $$;
 
 -- Supabase lets everyone call a new function, so close them first.
 revoke all on function public.devotional_record(jsonb, jsonb, jsonb) from public, anon, authenticated;
-revoke all on function public.devotional_check_admin() from public, anon, authenticated;
-revoke all on function public.devotional_admin_overview(timestamptz, text) from public, anon, authenticated;
-revoke all on function public.devotional_admin_person(uuid, timestamptz) from public, anon, authenticated;
+revoke all on function public.devotional_key_hash(uuid) from public, anon, authenticated;
+revoke all on function public.devotional_check_admin(uuid) from public, anon, authenticated;
+revoke all on function public.devotional_admin_enter(uuid, boolean, text, text, text) from public;
+revoke all on function public.devotional_admin_devices_list(uuid) from public;
+revoke all on function public.devotional_admin_decide(uuid, uuid, boolean) from public;
+revoke all on function public.devotional_admin_overview(timestamptz, text, uuid) from public;
+revoke all on function public.devotional_admin_person(uuid, timestamptz, uuid) from public;
 grant execute on function public.devotional_record(jsonb, jsonb, jsonb) to anon, authenticated;
-grant execute on function public.devotional_admin_overview(timestamptz, text) to authenticated;
-grant execute on function public.devotional_admin_person(uuid, timestamptz) to authenticated;
+grant execute on function public.devotional_admin_enter(uuid, boolean, text, text, text) to anon, authenticated;
+grant execute on function public.devotional_admin_devices_list(uuid) to anon, authenticated;
+grant execute on function public.devotional_admin_decide(uuid, uuid, boolean) to anon, authenticated;
+grant execute on function public.devotional_admin_overview(timestamptz, text, uuid) to anon, authenticated;
+grant execute on function public.devotional_admin_person(uuid, timestamptz, uuid) to anon, authenticated;
 
 notify pgrst, 'reload schema';

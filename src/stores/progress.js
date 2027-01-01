@@ -2,7 +2,7 @@ import { computed, ref } from 'vue'
 import { defineStore } from 'pinia'
 import { readingsOn } from '../data/reading-plan.js'
 import { today } from '../composables/today.js'
-import { RefusedError, canShare, joinGroup, startGroup, syncGroup } from '../services/sharing.js'
+import { RefusedError, canShare, enterName, readAlone as leaveGroup, syncGroup } from '../services/sharing.js'
 
 const STORAGE_KEY = 'devotional-progress'
 const SYNC_BATCH = 500
@@ -75,6 +75,9 @@ export const useProgressStore = defineStore('progress', () => {
   })
 
   let syncTimer
+  let isReturning = false
+  const isStill = ({ readerId, code }) => saved.value.group?.readerId === readerId && saved.value.group.code === code
+
   function syncSoon() {
     if (!canShare || !saved.value.group) return
     clearTimeout(syncTimer)
@@ -116,7 +119,7 @@ export const useProgressStore = defineStore('progress', () => {
           return { day, reading, done, at: new Date(at).toISOString() }
         })
         const result = await syncGroup(group, changes, saved.value.since)
-        if (saved.value.group?.readerId !== group.readerId) break // left the group meanwhile
+        if (!isStill(group)) break // another name or group meanwhile
 
         for (const { key, at } of sent) {
           if (saved.value.ticks[key].at === at) delete saved.value.pending[key]
@@ -132,36 +135,49 @@ export const useProgressStore = defineStore('progress', () => {
       syncMessage.value = error instanceof RefusedError
         ? error.message
         : 'Not synced yet. Your ticks are saved on this device.'
+      // The reader changed groups on another device. The name leads to the new one.
+      if (error instanceof RefusedError && /no longer in the reading group/.test(error.message) && !isReturning && isStill(group)) {
+        isReturning = true
+        await enter(group.name, { isMe: true }).then(({ synced }) => synced).catch(() => {})
+        isReturning = false
+      }
     }
   }
 
-  async function enterGroup(request, name) {
-    const { code, reader_id: readerId } = await request
+  /**
+   * The same name on another device is the same reader. Answers { taken, name } if the app should ask whether it is.
+   * The ticks come after the answer, see synced.
+   */
+  async function enter(name, { isMe = false, code } = {}) {
+    const answer = await enterName(name, isMe, code)
+    if (answer.taken) return answer
     Object.assign(saved.value, {
-      group: { code, readerId, name },
+      group: { code: answer.code, readerId: answer.reader_id, name: answer.name },
       pending: Object.fromEntries(Object.keys(saved.value.ticks).map((key) => [key, true])),
       since: null,
       others: [],
     })
     save()
-    await sync()
+    syncState.value = 'idle' // what is still on its way belongs to the earlier name or group
+    isMeeting.value = Boolean(code)
+    return { ...answer, synced: sync().finally(() => { isMeeting.value = false }) }
   }
 
-  const start = (name) => enterGroup(startGroup(name), name)
-  async function join(code, name) {
-    isMeeting.value = true
-    try {
-      await enterGroup(joinGroup(code, name), name)
-    } finally {
-      isMeeting.value = false
-    }
+  async function readAlone() {
+    const { code } = await leaveGroup(saved.value.group)
+    Object.assign(saved.value, { group: { ...saved.value.group, code }, since: null, others: [] })
+    save()
   }
 
-  function leave() {
-    Object.assign(saved.value, { group: null, pending: {}, since: null, others: [] })
+  /** For somebody else on this device. The ticks wait on the server for the name to come back. */
+  async function forgetName() {
+    if (Object.keys(saved.value.pending).length) await sync()
+    if (Object.keys(saved.value.pending).length) return false
+    saved.value = emptyProgress()
     syncState.value = 'idle'
     syncMessage.value = ''
     save()
+    return true
   }
 
   // Another tab changed the ticks
@@ -180,6 +196,6 @@ export const useProgressStore = defineStore('progress', () => {
 
   return {
     group: computed(() => saved.value.group),
-    saveFailed, syncState, syncMessage, isMeeting, members, isRead, isDayRead, readByOthers, setRead, start, join, leave, sync,
+    saveFailed, syncState, syncMessage, isMeeting, members, isRead, isDayRead, readByOthers, setRead, enter, readAlone, forgetName, sync,
   }
 })
