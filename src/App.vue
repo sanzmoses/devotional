@@ -5,7 +5,9 @@ import AppHeader from './components/AppHeader.vue'
 import AudioPlayer from './components/AudioPlayer.vue'
 import BookDetails from './components/BookDetails.vue'
 import MainNav from './components/MainNav.vue'
+import NameDialog from './components/NameDialog.vue'
 import { isWide } from './composables/screen.js'
+import { canShare } from './services/sharing.js'
 import { usePlayerStore } from './stores/player.js'
 
 const route = useRoute()
@@ -33,6 +35,7 @@ window.addEventListener('keydown', noteInput, true)
       <MainNav v-if="!isWide" />
     </div>
     <BookDetails />
+    <NameDialog v-if="canShare" />
   </div>
 </template>
 

@@ -46,6 +46,16 @@ export function recordVisits(router) {
     }
   }
 
+  // Somebody else on this device is another visitor. The visits of a reader with no name yet are theirs once they enter it.
+  const readerName = () => progress.group?.name.toLowerCase()
+  record.name ??= readerName()
+  watch(readerName, (name) => {
+    if (!name) return send()
+    if (record.name && record.name !== name) record = emptyRecord()
+    record.name = name
+    save()
+  })
+
   // ---- What happens in a visit ----
 
   function currentVisit() {

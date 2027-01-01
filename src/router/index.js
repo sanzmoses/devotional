@@ -27,7 +27,7 @@ const router = createRouter({
       path: '/:session(access_token=.*)',
       component: {},
       beforeEnter: ({ params }) => {
-        signInWithLink(params.session)
+        signInWithLink(params.session).catch(() => {}) // the page then asks for another way in
         return { name: 'admin', replace: true }
       },
     },
